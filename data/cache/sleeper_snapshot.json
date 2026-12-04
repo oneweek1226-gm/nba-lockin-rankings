@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T08:10:17+00:00",
+ "fetched_at": "2026-12-04T14:13:50+00:00",
  "league": {
   "avatar": null,
   "bracket_id": null,
@@ -12,9 +12,9 @@
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
-  "last_message_id": "1434143456095109120",
+  "last_message_id": "1434505628616765440",
   "last_message_text_map": null,
-  "last_message_time": 1796288954332,
+  "last_message_time": 1796375302989,
   "last_pinned_message_id": null,
   "last_read_id": null,
   "league_id": "1417917808020361216",
@@ -68,7 +68,7 @@
    "daily_waivers": 1,
    "daily_waivers_days": 5461,
    "daily_waivers_hour": 1,
-   "daily_waivers_last_ran": 3,
+   "daily_waivers_last_ran": 4,
    "disable_adds": 0,
    "draft_rounds": 3,
    "game_mode": 1,
@@ -41358,7 +41358,7 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 6,
+    "waiver_position": 5,
     "wins": 5
    },
    "starters": [
@@ -41390,7 +41390,6 @@
     "1698",
     "1713",
     "1845",
-    "1924",
     "2090",
     "2126",
     "2135",
@@ -41399,11 +41398,10 @@
     "2313",
     "2316",
     "2566",
-    "2728"
+    "2728",
+    "4862"
    ],
-   "reserve": [
-    "1713"
-   ],
+   "reserve": null,
    "roster_id": 4,
    "settings": {
     "fpts": 1572,
@@ -41416,7 +41414,7 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 5,
+    "waiver_position": 6,
     "wins": 3
    },
    "starters": [
@@ -41482,13 +41480,13 @@
    "starters": [
     "4760",
     "4748",
+    "2040",
     "1074",
-    "0",
     "1272",
     "1380",
     "2726",
     "4883",
-    "1913"
+    "2267"
    ],
    "taxi": null
   },
@@ -41545,8 +41543,8 @@
     "2181",
     "1739",
     "2275",
-    "2086",
-    "1803"
+    "2574",
+    "2776"
    ],
    "taxi": null
   }
