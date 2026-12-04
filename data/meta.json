@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T14:13:51+00:00",
-  "generated_at_hkt": "2026-12-04 22:13 HKT",
+  "generated_at_utc": "2026-12-04T16:03:34+00:00",
+  "generated_at_hkt": "2026-12-05 00:03 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -177,7 +177,8 @@
   ],
   "data_sources": [
     "Sleeper API（聯盟、名單、球員位置資格）",
-    "ESPN NBA scoreboard / summary（逐場 Box Score、play-by-play）"
+    "ESPN NBA scoreboard / summary（逐場 Box Score、play-by-play）",
+    "ESPN NBA injuries（球員傷病狀態與 Injury Detail）"
   ],
   "notes": [
     "Hit Rate 使用球員最近 20 場有出賽紀錄；少於 8 場標示小樣本。",
@@ -189,11 +190,11 @@
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
     "games": 325,
-    "new_or_updated_this_run": 14,
+    "new_or_updated_this_run": 0,
     "missing_games": 0,
     "latest_game_date": "2026-12-03"
   },
   "latest_game_date": "2026-12-03",
   "warnings": [],
-  "last_success_hkt": "2026-12-04 22:13 HKT"
+  "last_success_hkt": "2026-12-05 00:03 HKT"
 }

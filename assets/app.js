@@ -23,6 +23,7 @@
     sortKey: "hit30",
     sortDir: "desc",
     hideSmall: false,
+    hideInjured: false,
     expandedId: null,
   };
 
@@ -125,7 +126,7 @@
     const tbody = $("#players-body");
     if (tbody) {
       tbody.innerHTML = `
-        <tr class="empty-row"><td colspan="15">
+        <tr class="empty-row"><td colspan="16">
           <div class="empty-state">
             <div class="empty-icon">!</div>
             <strong>資料載入失敗</strong>
@@ -221,11 +222,16 @@
     return !state.hideSmall || Number(player.sample || 0) >= 8;
   }
 
+  function matchesInjury(player) {
+    return !state.hideInjured || !String(player.injury_status ?? "").trim();
+  }
+
   function filteredPlayers(ignorePosition = false) {
     return state.players.filter((player) => (
       matchesOwnership(player)
       && matchesSearch(player)
       && matchesSmallSample(player)
+      && matchesInjury(player)
       && (ignorePosition || state.position === "ALL" || (player.tabs || []).includes(state.position))
     ));
   }
@@ -245,6 +251,7 @@
       case "hit40": return player.hit40;
       case "prob30": return player.prob30;
       case "prob40": return player.prob40;
+      case "fpmin": return player.fp_per_min_l10;
       case "min": return player.avg_min;
       case "usage": return player.usage_proxy;
       default: return null;
@@ -359,6 +366,7 @@
     state.ownership = "ALL";
     state.position = "ALL";
     state.hideSmall = false;
+    state.hideInjured = false;
     state.expandedId = null;
     const search = $("#search");
     if (search) search.value = "";
@@ -366,6 +374,8 @@
     if (clear) clear.hidden = true;
     const hide = $("#hide-small");
     if (hide) hide.checked = false;
+    const hideInjured = $("#hide-injured");
+    if (hideInjured) hideInjured.checked = false;
     state.sortKey = "hit30";
     state.sortDir = "desc";
     updateSortUI();
@@ -392,7 +402,7 @@
 
     if (!list.length) {
       tbody.innerHTML = `
-        <tr class="empty-row"><td colspan="15">
+        <tr class="empty-row"><td colspan="16">
           <div class="empty-state">
             <div class="empty-icon">0</div>
             <strong>沒有符合條件的球員</strong>
@@ -477,6 +487,7 @@
         <td class="col-rate col-rate-40"><span class="rate rate-40" style="--pct:${pctWidth(player.hit40)}">${hit40}</span></td>
         <td class="col-prob col-key"><span class="prob">${prob30}</span></td>
         <td class="col-prob col-prob40"><span class="prob prob-40">${prob40}</span></td>
+        <td class="col-fpmin"><span class="min-value">${fmtNum(player.fp_per_min_l10, 3)}</span></td>
         <td class="col-min"><span class="min-value">${fmtNum(player.avg_min, 1)}</span></td>
         <td class="col-usage"><span class="usage-value">${fmtNum(player.usage_proxy, 1)}</span></td>
         <td class="col-trend">${sparkline(player.trend)}</td>
@@ -536,7 +547,7 @@
   }
 
   function detailRow(player) {
-    return `<tr class="detail-row" id="detail-${escapeAttr(player.id)}"><td colspan="15">${detailContent(player)}</td></tr>`;
+    return `<tr class="detail-row" id="detail-${escapeAttr(player.id)}"><td colspan="16">${detailContent(player)}</td></tr>`;
   }
 
   function detailContent(player) {
@@ -570,6 +581,7 @@
       summaryCard("3.5G 40+", fmtPct(player.prob40), "1-(1-H)^3.5", "cyan"),
       summaryCard("近 7 平均", fmtNum(last7.avg_fp, 2), `${last7.games ?? 0} 場`),
       summaryCard("MIN L10", fmtNum(player.avg_min, 1), "分鐘"),
+      summaryCard("FP/MIN L10", fmtNum(player.fp_per_min_l10, 3), "每分鐘 FP"),
       summaryCard("USG-P", fmtNum(player.usage_proxy, 1), "球權代理"),
     ].join("");
 
@@ -620,6 +632,7 @@
         </div>
       </div>
       <div class="detail-summary">${summary}</div>
+      ${player.injury_detail ? `<p class="injury-detail"><strong>Injury Detail</strong> · ${escapeHtml(player.injury_detail)}</p>` : ""}
       <p class="detail-note">Hit Rate 以最近 20 場計算；3.5G 機率為 <code>1 − (1 − Hit Rate)<sup>3.5</sup></code>，僅供規劃參考。TF/FF 已按球員技術犯規／惡意犯規計入。</p>
       ${gameRows
         ? `<div class="detail-scroll-hint">左右滑動查看完整逐場數據 →</div>
@@ -702,6 +715,15 @@
     if (hideSmall) {
       hideSmall.addEventListener("change", (event) => {
         state.hideSmall = event.target.checked;
+        renderAll();
+      });
+    }
+
+    const hideInjured = $("#hide-injured");
+    if (hideInjured) {
+      hideInjured.addEventListener("change", (event) => {
+        state.hideInjured = event.target.checked;
+        state.expandedId = null;
         renderAll();
       });
     }

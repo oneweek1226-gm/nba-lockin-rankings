@@ -1,14 +1,16 @@
 from __future__ import annotations
 
 import unittest
+from datetime import date
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from scripts.cache import maybe_compact
+from scripts.espn import fetch_injury_details
 from scripts.names import normalize_name
 from scripts.scoring import compute_fp, hit_rate, weekly_probability
-from scripts.transform import build_game_logs, eligible_tabs, player_positions
+from scripts.transform import build_game_logs, compute_metrics, eligible_tabs, injury_detail_for_player, player_positions
 
 
 class ScoringTests(unittest.TestCase):
@@ -90,6 +92,47 @@ class NameAndPositionTests(unittest.TestCase):
         self.assertEqual(eligible_tabs(["SF", "PF"]), ["SF", "PF", "F", "U"])
         self.assertEqual(eligible_tabs(["C"]), ["C", "U"])
         self.assertEqual(player_positions({"position": "G", "fantasy_positions": []}), ["PG", "SG"])
+
+
+class NewMetricAndInjuryTests(unittest.TestCase):
+    def test_fp_per_min_l10_uses_average_fp_over_average_minutes(self):
+        games = [
+            {"fp": 12.345, "min": 30},
+            {"fp": 18.0, "min": 30},
+        ]
+        metrics = compute_metrics(games, date(2026, 12, 4))
+        self.assertEqual(metrics["fp_per_min_l10"], 0.506)
+
+    def test_fp_per_min_is_null_for_missing_or_zero_minutes(self):
+        self.assertIsNone(compute_metrics([], date(2026, 12, 4))["fp_per_min_l10"])
+        self.assertIsNone(compute_metrics([{"fp": 15, "min": 0}], date(2026, 12, 4))["fp_per_min_l10"])
+
+    def test_injury_comments_and_espn_id_link_are_parsed(self):
+        payload = {"injuries": [{"injuries": [{
+            "status": "Out",
+            "shortComment": "Will miss two games.",
+            "athlete": {"displayName": "Test Player", "links": [
+                {"href": "https://www.espn.com/nba/player/_/id/1234567/test-player"}
+            ]},
+        }, {
+            "status": "Day-To-Day",
+            "longComment": "An ankle sprain was noted.",
+            "returnDate": "2026-12-08",
+            "athlete": {"uid": "s:40~l:46~a:7654321"},
+        }]}]}
+        with patch("scripts.espn.get_json", return_value=payload):
+            details = fetch_injury_details()
+        self.assertEqual(details["1234567"], "Out — Will miss two games.")
+        self.assertEqual(details["7654321"], "Day-To-Day — An ankle sprain was noted. (預計回歸 2026-12-08)")
+
+    def test_injury_fetch_failure_returns_none(self):
+        with patch("scripts.espn.get_json", return_value=None):
+            self.assertIsNone(fetch_injury_details())
+
+    def test_injury_detail_is_mapped_through_espn_id(self):
+        details = {"1234567": "Out — test note"}
+        self.assertEqual(injury_detail_for_player("sleeper-1", {"sleeper-1": "1234567"}, details), "Out — test note")
+        self.assertEqual(injury_detail_for_player("sleeper-2", {"sleeper-2": "7654321"}, details), "")
 
     def test_zero_minute_dnp_is_not_a_game_log(self):
         game = {

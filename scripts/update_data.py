@@ -39,7 +39,7 @@ from .config import (
     SMALL_SAMPLE_GAMES,
     WEEKLY_GAMES,
 )
-from .espn import fetch_games, fetch_scoreboard
+from .espn import fetch_games, fetch_injury_details, fetch_scoreboard
 from .sleeper import (
     fetch_sleeper,
     league_context,
@@ -249,6 +249,19 @@ def main(argv: list[str] | None = None) -> int:
         mapping, unmatched = map_players(game_list, players, aliases)
         log.info("Mapped %s ESPN players; %s unmatched", len(mapping), len(unmatched))
 
+        injury_details = fetch_injury_details()
+        if injury_details is None:
+            warnings.append("ESPN 傷病資料抓取失敗；保留上次已發佈的 Injury Detail")
+            try:
+                previous = json.loads((DATA_DIR / "players.json").read_text(encoding="utf-8"))
+                injury_details = {
+                    str(player.get("espn_id")): str(player.get("injury_detail") or "")
+                    for player in previous.get("players", [])
+                    if player.get("espn_id") and player.get("injury_detail")
+                }
+            except (OSError, json.JSONDecodeError, AttributeError, TypeError):
+                injury_details = {}
+
         latest_game = parse_date(max((g.get("date") for g in game_list), default=None))
         reference = max(today_et, latest_game) if latest_game else today_et
 
@@ -261,7 +274,7 @@ def main(argv: list[str] | None = None) -> int:
             "latest_game_date": latest_game.isoformat() if latest_game else None,
         }
         payload, meta, csv_rows = build_public_data(
-            game_list, players, league, state, context, mapping, unmatched,
+            game_list, players, league, state, context, mapping, injury_details, unmatched,
             warnings, reference, cache_stats,
         )
         if not payload["players"]:

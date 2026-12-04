@@ -239,6 +239,7 @@ def compute_metrics(games: list[dict[str, Any]], reference: date) -> dict[str, A
         return _avg1(values)
 
     last10_fps = [float(g.get("fp") or 0) for g in last10]
+    last10_minutes = [float(g.get("min") or 0) for g in last10]
     season_fps = [float(g.get("fp") or 0) for g in ordered]
     season_mins = [float(g.get("min") or 0) for g in ordered]
 
@@ -254,6 +255,7 @@ def compute_metrics(games: list[dict[str, Any]], reference: date) -> dict[str, A
         "season_avg_fp": _avg(season_fps),
         "season_avg_min": _avg1(season_mins),
         "last10_avg_fp": _avg(last10_fps),
+        "fp_per_min_l10": round(sum(last10_fps) / sum(last10_minutes), 3) if sum(last10_minutes) > 0 else None,
         "max_fp": _max(season_fps),
         "last10_max_fp": _max(last10_fps),
         "avg_min": _avg1([float(g.get("min") or 0) for g in last10]),
@@ -353,6 +355,16 @@ def _fmt_num(value: float | None, digits: int = 1) -> str:
     return "" if value is None else f"{value:.{digits}f}"
 
 
+def injury_detail_for_player(
+    sleeper_id: str,
+    sleeper_to_espn: dict[str, str],
+    injury_details: dict[str, str],
+) -> str:
+    """Resolve a Sleeper player to the ESPN-keyed injury-detail lookup."""
+    espn_id = sleeper_to_espn.get(str(sleeper_id))
+    return injury_details.get(str(espn_id), "") if espn_id else ""
+
+
 def build_public_data(
     games: list[dict[str, Any]],
     players: dict[str, dict[str, Any]],
@@ -360,6 +372,7 @@ def build_public_data(
     state: dict[str, Any],
     context: dict[str, Any],
     mapping: dict[str, str],
+    injury_details: dict[str, str],
     unmatched: list[dict[str, Any]],
     warnings: list[str],
     reference: date,
@@ -419,6 +432,7 @@ def build_public_data(
             "tabs": eligible_tabs(positions),
             "status": player.get("status"),
             "injury_status": player.get("injury_status"),
+            "injury_detail": injury_detail_for_player(str(pid), sleeper_to_espn, injury_details),
             "active": player.get("active"),
             "number": player.get("number"),
             "depth_chart_order": player.get("depth_chart_order"),
@@ -491,6 +505,7 @@ def build_public_data(
         "data_sources": [
             "Sleeper API（聯盟、名單、球員位置資格）",
             "ESPN NBA scoreboard / summary（逐場 Box Score、play-by-play）",
+            "ESPN NBA injuries（球員傷病狀態與 Injury Detail）",
         ],
         "notes": [
             "Hit Rate 使用球員最近 20 場有出賽紀錄；少於 8 場標示小樣本。",
@@ -522,6 +537,7 @@ def build_public_data(
             "Positions": p["position_label"],
             "Status": "FA" if p["roster"].get("is_free_agent") else (p.get("status") or ""),
             "Injury": p.get("injury_status") or "",
+            "Injury Detail": p.get("injury_detail") or "",
             "Fantasy Team": p["roster"].get("team_name") or "",
             "Slot": p["roster"].get("slot") or "",
             "GP": p["gp"],
@@ -536,6 +552,7 @@ def build_public_data(
             "3.5G 30+ Prob %": _fmt_pct(p.get("prob30")),
             "3.5G 40+ Prob %": _fmt_pct(p.get("prob40")),
             "Avg MIN (L10)": _fmt_num(p.get("avg_min"), 1),
+            "FP/MIN (L10)": _fmt_num(p.get("fp_per_min_l10"), 3),
             "Usage Proxy (L10)": _fmt_num(p.get("usage_proxy"), 1),
             "Last Game": p.get("last_game_date") or "",
             "Sleeper ID": p["id"],
@@ -552,11 +569,11 @@ def write_outputs(payload: dict[str, Any], meta: dict[str, Any], csv_rows: list[
     csv_path = DATA_DIR / "fantasy_rankings.csv"
     tmp = csv_path.with_suffix(".csv.tmp")
     fieldnames = list(csv_rows[0].keys()) if csv_rows else [
-        "Rank", "Player", "NBA Team", "Positions", "Status", "Injury",
+        "Rank", "Player", "NBA Team", "Positions", "Status", "Injury", "Injury Detail",
         "Fantasy Team", "Slot", "GP", "Sample (L20)", "Avg FP", "L7 Avg FP",
         "L14 Avg FP", "Max FP", "Hit 24%", "Hit 30%", "Hit 40%",
         "3.5G 30+ Prob %", "3.5G 40+ Prob %", "Avg MIN (L10)",
-        "Usage Proxy (L10)", "Last Game", "Sleeper ID", "ESPN ID", "Updated (HKT)",
+        "FP/MIN (L10)", "Usage Proxy (L10)", "Last Game", "Sleeper ID", "ESPN ID", "Updated (HKT)",
     ]
     with tmp.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=fieldnames, lineterminator="\n")

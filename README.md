@@ -16,11 +16,12 @@
 
 - **每日自動更新**：GitHub Actions `30 7 * * *`（UTC）= HKT 15:30；亦可手動觸發或整季回填。
 - **精確計分**：PTS、3PM、REB、AST、STL、BLK、TO、TF、FF，加上 DD／TD／40+／50+／15AST／20REB 全部疊加。
-- **核心指標**：24+／30+／40+ Hit Rate（最近 20 場）、3.5 場達標機率、L7／L14 平均與最高 FP、L10 平均 MIN、球權代理指標。
+- **核心指標**：24+／30+／40+ Hit Rate（最近 20 場）、3.5 場達標機率、L7／L14 平均與最高 FP、L10 平均 MIN、FP/MIN、球權代理指標。
+- **傷病資料**：可一鍵排除 Injury 狀態非空的球員；展開球員資料可查看 ESPN 傷病簡述，CSV 同步提供 `Injury Detail`。
 - **歸屬篩選**：全部、FA／Waivers、Team iamgm、其餘五隊。
 - **位置分頁**：ALL／PG／SG／G／SF／PF／F／C／U；多位置球員會在各對應分頁重複出現，並顯示完整位置標籤。
 - **搜尋與排序**：姓名搜尋、多維排序、null 值排最後、穩定 tie-break。
-- **逐場明細**：桌面 inline 展開、手機底部彈層；最近 10 場日期、對手、結果、MIN、PTS／3PM／REB／AST／STL／BLK／TO、Bonus 拆解、最終 FP，日期可連到 ESPN 比賽頁。
+- **逐場明細**：桌面 inline 展開、手機底部彈層；最近 10 場日期、對手、結果、MIN、PTS／3PM／REB／AST／STL／BLK／TO、Bonus 拆解、最終 FP 及 Injury Detail，日期可連到 ESPN 比賽頁。
 - **狀態列**：最後更新 HKT、League ID、CSV 下載與複製 raw 連結。
 - **防呆**：無比賽、個別 API 失敗、欄位缺失、快取損壞都不中斷整批；保留既有資料並寫入日誌。
 
@@ -43,7 +44,7 @@
 ```mermaid
 flowchart LR
     A[Sleeper API<br/>league / rosters / users / players] --> C[Python 管線]
-    B[ESPN scoreboard + summary<br/>Box Score / play-by-play] --> C
+    B[ESPN scoreboard + summary + injuries<br/>Box Score / play-by-play / injury notes] --> C
     C --> D[data/cache/*.jsonl<br/>逐場快取、缺漏清單]
     C --> E[data/players.json]
     C --> F[data/fantasy_rankings.csv]
@@ -117,6 +118,7 @@ TD          +2.0
 | L7 / L14 平均 FP | 以 ET 比賽日期計的日曆窗口：`[reference - (N-1) 天, reference]` |
 | L7 / L14 最高 FP | 同一日曆窗口內最高單場 FP |
 | 場均 MIN（L10） | 最近 10 場實際出賽的平均上場分鐘 |
+| FP/MIN（L10） | 最近 10 場總 FP ÷ 最近 10 場總分鐘；等同 L10 場均 FP ÷ L10 場均 MIN，四捨五入至 3 位；無分鐘資料時為空值 |
 | 球權代理指標（L10） | `FGA + 0.44 × FTA + TO + AST` 的最近 10 場平均；**不是**官方 USG% |
 | 本季平均 / 單場最高 | 所有實際出賽的平均 FP／最高 FP |
 | 預設排名 | Hit30 降序 → Hit40 降序 → L14 平均 FP 降序 → 姓名 |
@@ -153,7 +155,7 @@ nba-lockin/
 │  ├─ http.py                              # requests session + retry
 │  ├─ scoring.py                           # FP、Hit Rate、3.5 場機率
 │  ├─ sleeper.py                           # Sleeper 抓取、snapshot、名單格位
-│  ├─ espn.py                              # scoreboard、summary、TF/FF 解析
+│  ├─ espn.py                              # scoreboard、summary、傷病資料、TF/FF 解析
 │  ├─ cache.py                             # JSONL 快取、原子寫入
 │  ├─ names.py                             # 姓名正規化
 │  ├─ transform.py                         # 球員映射、滾動指標、排名、輸出

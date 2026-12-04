@@ -23,10 +23,68 @@ log = logging.getLogger(__name__)
 
 SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
 SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary"
+INJURIES_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 
 
 def _now() -> str:
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+
+
+def _injury_espn_id(athlete: dict[str, Any]) -> str | None:
+    """Extract an ESPN athlete id from fields observed in public injury records."""
+    value = athlete.get("id")
+    if value:
+        return str(value)
+    uid = str(athlete.get("uid") or "")
+    match = re.search(r"(?:^|~)a:(\d+)(?:$|~)", uid)
+    if match:
+        return match.group(1)
+    for link in athlete.get("links") or []:
+        href = str((link or {}).get("href") or "")
+        match = re.search(r"/id/(\d+)(?:/|$)", href)
+        if match:
+            return match.group(1)
+    return None
+
+
+def _injury_detail(record: dict[str, Any]) -> str:
+    status = str(record.get("status") or "").strip()
+    comment = str(record.get("shortComment") or "").strip()
+    if not comment:
+        comment = str(record.get("longComment") or "").strip()
+        return_date = record.get("returnDate")
+        if isinstance(return_date, str) and return_date.strip():
+            comment = f"{comment} (預計回歸 {return_date.strip()})" if comment else f"預計回歸 {return_date.strip()}"
+    detail = f"{status} — {comment}" if status and comment else status or comment
+    return " ".join(detail.split())[:320]
+
+
+def fetch_injury_details() -> dict[str, str] | None:
+    """Fetch concise injury notes keyed by ESPN athlete id; None means failure."""
+    try:
+        data = get_json(INJURIES_URL)
+        if not isinstance(data, dict) or not isinstance(data.get("injuries"), list):
+            log.warning("ESPN injury payload is missing the injuries list")
+            return None
+        details: dict[str, str] = {}
+        for team in data["injuries"]:
+            if not isinstance(team, dict):
+                continue
+            for record in team.get("injuries") or []:
+                if not isinstance(record, dict):
+                    continue
+                athlete = record.get("athlete") or {}
+                if not isinstance(athlete, dict):
+                    continue
+                espn_id = _injury_espn_id(athlete)
+                detail = _injury_detail(record)
+                if espn_id and detail:
+                    details[espn_id] = detail
+        log.info("ESPN injury report: %s athlete records parsed", len(details))
+        return details
+    except Exception:
+        log.exception("Unexpected error parsing ESPN injury report")
+        return None
 
 
 def _num(value: Any) -> int:

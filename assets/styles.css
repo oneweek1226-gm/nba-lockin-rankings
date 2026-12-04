@@ -780,7 +780,7 @@ tbody tr.player-row:hover td.col-player { background: #121924; }
 tbody tr.player-row.is-expanded td.col-rank,
 tbody tr.player-row.is-expanded td.col-player { background: #141c16; }
 
-.col-gp, .col-l14, .col-max, .col-rate, .col-prob, .col-min, .col-usage {
+.col-gp, .col-l14, .col-max, .col-rate, .col-prob, .col-fpmin, .col-min, .col-usage {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
@@ -791,6 +791,7 @@ tbody tr.player-row.is-expanded td.col-player { background: #141c16; }
 .col-rate { width: 62px; }
 .col-prob { width: 82px; }
 .col-min { width: 56px; }
+.col-fpmin { width: 70px; }
 .col-usage { width: 64px; }
 .col-trend { width: 100px; }
 .col-expand { width: 38px; text-align: center; }
@@ -1208,6 +1209,19 @@ tr.is-expanded .expand-btn { color: var(--lime); border-color: rgba(201, 246, 91
   margin: 0 0 10px;
 }
 
+.injury-detail {
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border: 1px solid rgba(255, 149, 110, .2);
+  border-radius: 7px;
+  background: rgba(255, 149, 110, .045);
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.injury-detail strong { color: var(--orange); font-family: var(--font-mono); }
+
 .detail-scroll-hint {
   display: none;
   margin: 0 0 7px;
@@ -1513,7 +1527,7 @@ body.modal-open { overflow: hidden; }
   .col-rank { display: none; }
   .col-player { left: 0; min-width: 190px; max-width: 210px; }
   .player-name { max-width: 172px; font-size: 12px; }
-  .col-max, .col-min, .col-usage, .col-prob40, .col-rate.col-rate-24, .col-rate.col-rate-40 { display: none; }
+  .col-max, .col-fpmin, .col-min, .col-usage, .col-prob40, .col-rate.col-rate-24, .col-rate.col-rate-40 { display: none; }
   .col-trend { width: 92px; }
   .sparkline { width: 78px; }
   .detail { padding: 14px 12px 16px; }
@@ -1540,7 +1554,7 @@ body.modal-open { overflow: hidden; }
   .tab-count { display: none; }
   table { min-width: 100%; table-layout: fixed; }
   .col-gp, .col-rate.col-rate-24, .col-rate.col-rate-40 { display: none; }
-  .col-roster, .col-l14, .col-trend, .col-max, .col-min, .col-usage, .col-prob40 { display: none; }
+  .col-roster, .col-l14, .col-trend, .col-max, .col-fpmin, .col-min, .col-usage, .col-prob40 { display: none; }
   .col-player { min-width: 0; width: auto; max-width: none; }
   .player-name { max-width: 200px; }
   .col-rate-30 { width: 45px; }

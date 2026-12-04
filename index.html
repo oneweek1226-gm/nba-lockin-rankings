@@ -119,6 +119,7 @@
             <option value="max">單場最高分</option>
             <option value="avg">本季平均</option>
             <option value="gp">出賽場數</option>
+            <option value="fpmin">FP/MIN (L10)</option>
             <option value="min">場均上場時間</option>
             <option value="usage">球權參與</option>
             <option value="name">球員姓名</option>
@@ -132,6 +133,11 @@
           <input type="checkbox" id="hide-small">
           <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
           <span>隱藏小樣本 <small>(&lt;8 場)</small></span>
+        </label>
+        <label class="switch">
+          <input type="checkbox" id="hide-injured">
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span>排除受傷球員</span>
         </label>
       </div>
 
@@ -175,6 +181,7 @@
               <th class="col-rate col-rate-40 sortable" data-sort="hit40" scope="col" title="最近 20 場中 FP ≥ 40 的比例">40+</th>
               <th class="col-prob col-key sortable" data-sort="prob30" scope="col" title="1-(1-30+ Hit%)^3.5">3.5G 30+</th>
               <th class="col-prob col-prob40 sortable" data-sort="prob40" scope="col" title="1-(1-40+ Hit%)^3.5">3.5G 40+</th>
+              <th class="col-fpmin sortable" data-sort="fpmin" scope="col" title="近 10 場平均 FP ÷ 近 10 場平均分鐘">FP/MIN</th>
               <th class="col-min sortable" data-sort="min" scope="col" title="近 10 場平均上場時間">MIN</th>
               <th class="col-usage sortable" data-sort="usage" scope="col" title="FGA + 0.44×FTA + TO + AST，近 10 場平均">USG-P</th>
               <th class="col-trend" scope="col">近 10 場</th>
@@ -182,7 +189,7 @@
             </tr>
           </thead>
           <tbody id="players-body">
-            <tr class="loading-row"><td colspan="15"><div class="loading"><span class="spinner"></span>正在載入排名資料…</div></td></tr>
+            <tr class="loading-row"><td colspan="16"><div class="loading"><span class="spinner"></span>正在載入排名資料…</div></td></tr>
           </tbody>
         </table>
       </div>
