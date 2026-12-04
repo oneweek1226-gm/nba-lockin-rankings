@@ -20,7 +20,6 @@ from .config import (
     RECENT_WINDOWS,
     SCORING,
     SLEEPER_TEAM_NAMES,
-    SMALL_SAMPLE_GAMES,
     USER_TZ,
     VALID_POSITIONS,
     WEEKLY_GAMES,
@@ -251,7 +250,6 @@ def compute_metrics(games: list[dict[str, Any]], reference: date) -> dict[str, A
         "hit40": round(h40, 4) if h40 is not None else None,
         "prob30": round(weekly_probability(h30), 4) if h30 is not None else None,
         "prob40": round(weekly_probability(h40), 4) if h40 is not None else None,
-        "small_sample": len(sample) < SMALL_SAMPLE_GAMES,
         "season_avg_fp": _avg(season_fps),
         "season_avg_min": _avg1(season_mins),
         "last10_avg_fp": _avg(last10_fps),
@@ -355,6 +353,47 @@ def _fmt_num(value: float | None, digits: int = 1) -> str:
     return "" if value is None else f"{value:.{digits}f}"
 
 
+def small_sample_threshold(highest_gp: int | float) -> float:
+    """Dynamic small-sample cutoff: max(8, 40% of league max GP), capped at 15."""
+    return round(min(15.0, max(8.0, float(highest_gp or 0) * 0.4)), 1)
+
+
+def build_daily_watch(players: list[dict[str, Any]], latest_game_date: str | None) -> dict[str, Any]:
+    """Select 30+ FP players and FA/Waivers 24+ FP from the latest game date."""
+    entries: list[dict[str, Any]] = []
+    if latest_game_date:
+        for player in players:
+            game = next((row for row in (player.get("last10") or [])
+                         if row.get("date") == latest_game_date), None)
+            if not game:
+                continue
+            fp = float(game.get("fp") or 0)
+            is_fa = bool((player.get("roster") or {}).get("is_free_agent"))
+            if fp < 30 and not (is_fa and fp >= 24):
+                continue
+            avg_min = player.get("avg_min")
+            minutes = float(game.get("min") or 0)
+            entries.append({
+                "id": str(player.get("id") or ""),
+                "name": player.get("name") or "",
+                "team": player.get("team") or "",
+                "position_label": player.get("position_label") or "",
+                "is_free_agent": is_fa,
+                "watch_type": "FA / Waivers · 24+" if is_fa and fp >= 24 else "30+ FP",
+                "fp": round(fp, 1),
+                "min": round(minutes, 1),
+                "avg_min_l10": avg_min,
+                "min_delta": round(minutes - float(avg_min), 1) if avg_min is not None else None,
+            })
+    entries.sort(key=lambda row: (-row["fp"], row["name"]))
+    return {
+        "schema_version": 1,
+        "latest_game_date": latest_game_date,
+        "thresholds": {"regular_fp": 30, "free_agent_fp": 24},
+        "players": entries,
+    }
+
+
 def injury_detail_for_player(
     sleeper_id: str,
     sleeper_to_espn: dict[str, str],
@@ -377,7 +416,7 @@ def build_public_data(
     warnings: list[str],
     reference: date,
     cache_stats: dict[str, Any],
-) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]]]:
+) -> tuple[dict[str, Any], dict[str, Any], list[dict[str, Any]], dict[str, Any]]:
     logs = build_game_logs(games, mapping)
     teams = context["teams"]
     player_roster = context["player_roster"]
@@ -451,8 +490,12 @@ def build_public_data(
         return (-h30, -h40, -l14, p.get("name") or "")
 
     public_players.sort(key=rank_key)
+    highest_gp = max((int(player.get("gp") or 0) for player in public_players), default=0)
+    sample_cutoff = small_sample_threshold(highest_gp)
     for index, player in enumerate(public_players, start=1):
         player["rank"] = index
+        player["small_sample"] = int(player.get("gp") or 0) < sample_cutoff
+        player["small_sample_threshold"] = sample_cutoff
 
     fa_count = sum(1 for p in public_players if p["roster"].get("is_free_agent"))
     rostered_count = len(public_players) - fa_count
@@ -495,7 +538,9 @@ def build_public_data(
         },
         "window": {
             "hit_rate_games": HIT_RATE_WINDOW,
-            "small_sample_threshold": SMALL_SAMPLE_GAMES,
+            "small_sample_threshold": sample_cutoff,
+            "small_sample_max_threshold": 15,
+            "league_max_gp": highest_gp,
             "weekly_games": WEEKLY_GAMES,
             "recent_days": list(RECENT_WINDOWS),
             "detail_games": LAST_GAMES_DETAIL,
@@ -508,7 +553,7 @@ def build_public_data(
             "ESPN NBA injuries（球員傷病狀態與 Injury Detail）",
         ],
         "notes": [
-            "Hit Rate 使用球員最近 20 場有出賽紀錄；少於 8 場標示小樣本。",
+            "小樣本標記為 GP < min(15, max(8, 聯盟最高 GP × 0.4))；Hit Rate 仍使用最近 20 場有出賽紀錄。",
             "3.5 場達標機率為 1-(1-hit_rate)^3.5，屬規劃參考，非實際保證。",
             "TF/FF 由 ESPN play-by-play 解析；教練與團隊技術犯規不計入球員。",
             "Usage Proxy = 場均（FGA + 0.44×FTA + TO + AST），為球權參與代理，不是官方 USG%。",
@@ -525,6 +570,7 @@ def build_public_data(
         "season": meta["league"]["season"],
         "players": public_players,
     }
+    daily_watch = build_daily_watch(public_players, latest_game)
 
     csv_rows = []
     for p in public_players:
@@ -559,13 +605,19 @@ def build_public_data(
             "ESPN ID": p.get("espn_id") or "",
             "Updated (HKT)": generated_hkt,
         })
-    return payload, meta, csv_rows
+    return payload, meta, csv_rows, daily_watch
 
 
-def write_outputs(payload: dict[str, Any], meta: dict[str, Any], csv_rows: list[dict[str, Any]]) -> None:
+def write_outputs(
+    payload: dict[str, Any],
+    meta: dict[str, Any],
+    csv_rows: list[dict[str, Any]],
+    daily_watch: dict[str, Any],
+) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     write_json_atomic(DATA_DIR / "players.json", payload, indent=1)
     write_json_atomic(DATA_DIR / "meta.json", meta, indent=2)
+    write_json_atomic(DATA_DIR / "daily_watch.json", daily_watch, indent=2)
     csv_path = DATA_DIR / "fantasy_rankings.csv"
     tmp = csv_path.with_suffix(".csv.tmp")
     fieldnames = list(csv_rows[0].keys()) if csv_rows else [

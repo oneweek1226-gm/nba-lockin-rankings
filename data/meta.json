@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T16:19:58+00:00",
-  "generated_at_hkt": "2026-12-05 00:19 HKT",
+  "generated_at_utc": "2026-12-04T16:49:32+00:00",
+  "generated_at_hkt": "2026-12-05 00:49 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -136,7 +136,9 @@
   },
   "window": {
     "hit_rate_games": 20,
-    "small_sample_threshold": 8,
+    "small_sample_threshold": 9.2,
+    "small_sample_max_threshold": 15,
+    "league_max_gp": 23,
     "weekly_games": 3.5,
     "recent_days": [
       7,
@@ -181,7 +183,7 @@
     "ESPN NBA injuries（球員傷病狀態與 Injury Detail）"
   ],
   "notes": [
-    "Hit Rate 使用球員最近 20 場有出賽紀錄；少於 8 場標示小樣本。",
+    "小樣本標記為 GP < min(15, max(8, 聯盟最高 GP × 0.4))；Hit Rate 仍使用最近 20 場有出賽紀錄。",
     "3.5 場達標機率為 1-(1-hit_rate)^3.5，屬規劃參考，非實際保證。",
     "TF/FF 由 ESPN play-by-play 解析；教練與團隊技術犯規不計入球員。",
     "Usage Proxy = 場均（FGA + 0.44×FTA + TO + AST），為球權參與代理，不是官方 USG%。"
@@ -190,11 +192,11 @@
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
     "games": 325,
-    "new_or_updated_this_run": 14,
+    "new_or_updated_this_run": 0,
     "missing_games": 0,
     "latest_game_date": "2026-12-03"
   },
   "latest_game_date": "2026-12-03",
   "warnings": [],
-  "last_success_hkt": "2026-12-05 00:19 HKT"
+  "last_success_hkt": "2026-12-05 00:49 HKT"
 }

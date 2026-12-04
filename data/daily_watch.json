@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "latest_game_date": "2026-12-03",
+  "thresholds": {
+    "regular_fp": 30,
+    "free_agent_fp": 24
+  },
+  "players": [
+    {
+      "id": "1846",
+      "name": "Bam Adebayo",
+      "team": "MIA",
+      "position_label": "PF/C",
+      "is_free_agent": false,
+      "watch_type": "30+ FP",
+      "fp": 37.5,
+      "min": 35.0,
+      "avg_min_l10": 33.8,
+      "min_delta": 1.2
+    },
+    {
+      "id": "1272",
+      "name": "Anthony Davis",
+      "team": "WAS",
+      "position_label": "PF/C",
+      "is_free_agent": false,
+      "watch_type": "30+ FP",
+      "fp": 34.5,
+      "min": 37.0,
+      "avg_min_l10": 35.7,
+      "min_delta": 1.3
+    },
+    {
+      "id": "1380",
+      "name": "Giannis Antetokounmpo",
+      "team": "MIA",
+      "position_label": "PF/C",
+      "is_free_agent": false,
+      "watch_type": "30+ FP",
+      "fp": 32.0,
+      "min": 34.0,
+      "avg_min_l10": 32.0,
+      "min_delta": 2.0
+    },
+    {
+      "id": "2181",
+      "name": "Deni Avdija",
+      "team": "POR",
+      "position_label": "SG/SF/PF",
+      "is_free_agent": false,
+      "watch_type": "30+ FP",
+      "fp": 31.0,
+      "min": 33.0,
+      "avg_min_l10": 32.2,
+      "min_delta": 0.8
+    },
+    {
+      "id": "4866",
+      "name": "AJ Dybantsa",
+      "team": "WAS",
+      "position_label": "SF/PF",
+      "is_free_agent": false,
+      "watch_type": "30+ FP",
+      "fp": 30.0,
+      "min": 35.0,
+      "avg_min_l10": 35.9,
+      "min_delta": -0.9
+    },
+    {
+      "id": "2053",
+      "name": "Jaxson Hayes",
+      "team": "UTA",
+      "position_label": "PF/C",
+      "is_free_agent": true,
+      "watch_type": "FA / Waivers · 24+",
+      "fp": 28.0,
+      "min": 25.0,
+      "avg_min_l10": 22.0,
+      "min_delta": 3.0
+    },
+    {
+      "id": "2613",
+      "name": "Toumani Camara",
+      "team": "POR",
+      "position_label": "SG/SF/PF",
+      "is_free_agent": true,
+      "watch_type": "FA / Waivers · 24+",
+      "fp": 27.0,
+      "min": 34.0,
+      "avg_min_l10": 32.7,
+      "min_delta": 1.3
+    },
+    {
+      "id": "4758",
+      "name": "Ace Bailey",
+      "team": "UTA",
+      "position_label": "SF/PF",
+      "is_free_agent": true,
+      "watch_type": "FA / Waivers · 24+",
+      "fp": 25.0,
+      "min": 38.0,
+      "avg_min_l10": 30.0,
+      "min_delta": 8.0
+    }
+  ]
+}

@@ -17,6 +17,8 @@
 - **每日自動更新**：GitHub Actions `30 7 * * *`（UTC）= HKT 15:30；亦可手動觸發或整季回填。
 - **精確計分**：PTS、3PM、REB、AST、STL、BLK、TO、TF、FF，加上 DD／TD／40+／50+／15AST／20REB 全部疊加。
 - **核心指標**：24+／30+／40+ Hit Rate（最近 20 場）、3.5 場達標機率、L7／L14 平均與最高 FP、L10 平均 MIN、FP/MIN、球權代理指標。
+- **快速門檻**：可按近 10 場平均 MIN（≥18／22／26）與 GP（≥5／10／15）篩選；小樣本門檻動態取 `min(15, max(8, 聯盟最高 GP × 0.4))`。
+- **Latest Game Watch**：頁面上方折疊顯示最新比賽日 30+ FP 球員，以及 FA／Waivers 的 24+ FP 球員，附 FP、MIN 與 `該場 MIN − L10 Avg MIN`；同時輸出 `data/daily_watch.json`。
 - **傷病資料**：可一鍵排除 Injury 狀態非空的球員；展開球員資料可查看 ESPN 傷病簡述，CSV 同步提供 `Injury Detail`。
 - **歸屬篩選**：全部、FA／Waivers、Team iamgm、其餘五隊。
 - **位置分頁**：ALL／PG／SG／G／SF／PF／F／C／U；多位置球員會在各對應分頁重複出現，並顯示完整位置標籤。
@@ -25,7 +27,7 @@
 - **狀態列**：最後更新 HKT、League ID、CSV 下載與複製 raw 連結。
 - **防呆**：無比賽、個別 API 失敗、欄位缺失、快取損壞都不中斷整批；保留既有資料並寫入日誌。
 
-### 本次本機驗證快照（2026-12-04 16:10 HKT）
+### 本次本機驗證快照（2026-12-05 00:49 HKT）
 
 | 項目 | 數值 |
 |---|---:|
@@ -34,7 +36,10 @@
 | 公開球員 | 485 人（90 名單 + 395 FA） |
 | 逐場快取 | 325 場（2026-10-20 至 2026-12-03） |
 | ESPN 球員對應 | 490 人，0 未對應 |
-| 小樣本（<8 場） | 100 人 |
+| 最新快取賽事 | 2026-12-03（NBA ET 日期） |
+| 聯盟最高 GP / 小樣本門檻 | 23 / GP < 9.2（`min(15, max(8, 23 × 0.4))`） |
+| 小樣本球員 | 122 人 |
+| Latest Game Watch | 8 人 |
 | 更新警告 | 0 |
 
 ---
@@ -49,7 +54,9 @@ flowchart LR
     C --> E[data/players.json]
     C --> F[data/fantasy_rankings.csv]
     C --> G[data/meta.json]
+    C --> W[data/daily_watch.json]
     E --> H[靜態前端<br/>index.html + assets/]
+    W --> H
     F --> I[Google Sheets<br/>IMPORTDATA]
     H --> J[GitHub Pages / Vercel]
 ```
@@ -113,7 +120,9 @@ TD          +2.0
 | GP | 有上場時間 `MIN > 0` 的逐場紀錄數；DNP／0 分鐘不計入 GP、Hit Rate 或平均 |
 | Sample | `min(GP, 20)`，即最近 20 場實際出賽樣本 |
 | Hit 24% / 30% / 40% | 樣本中 `FP >= 24 / 30 / 40` 的場次比例 |
-| 小樣本 | `Sample < 8`；前端顯示 badge，可用「隱藏小樣本」過濾 |
+| 小樣本 | `GP < min(15, max(8, 聯盟最高 GP × 0.4))`；前端顯示 badge，可用「隱藏小樣本」過濾 |
+| Min AVG MIN / Min GP | 以前端欄位 `avg_min`（近 10 場場均分鐘）及 `gp` 套用所選下限 |
+| Latest Game Watch | 最新日期逐場紀錄中，所有 FP ≥30 球員及 FA／Waivers 且 FP ≥24 球員；MIN Δ = 該場 MIN − `avg_min` |
 | 3.5G 30+ / 40+ Prob | `1 - (1 - hit_rate) ^ 3.5`；以百分比顯示；無樣本顯示 `—` |
 | L7 / L14 平均 FP | 以 ET 比賽日期計的日曆窗口：`[reference - (N-1) 天, reference]` |
 | L7 / L14 最高 FP | 同一日曆窗口內最高單場 FP |
@@ -144,6 +153,7 @@ nba-lockin/
 ├─ data/
 │  ├─ players.json                         # 前端主要資料（含 last10）
 │  ├─ fantasy_rankings.csv                 # Google Sheets IMPORTDATA
+│  ├─ daily_watch.json                      # 最新賽事達標球員觀察榜
 │  ├─ meta.json                            # 聯盟、更新時間、警告、快取統計
 │  └─ cache/
 │     ├─ games_2026.jsonl                  # append-only 逐場快取
@@ -257,12 +267,12 @@ CSV 是 UTF-8、25 欄，第一列是標題。若只想看有足夠樣本的球�
 ```gs
 =QUERY(
   IMPORTDATA("https://raw.githubusercontent.com/<帳號>/<repo>/main/data/fantasy_rankings.csv"),
-  "select Col1, Col2, Col3, Col4, Col10, Col15, Col16, Col17, Col18 where Col10 >= 8 order by Col16 desc",
+  "select Col2, Col10, Col15, Col17, Col21, Col22 where Col10 >= 10 order by Col17 desc",
   1
 )
 ```
 
-欄位對應：A Rank、B Player、C NBA Team、D Positions、E Status、F Injury、G Fantasy Team、H Slot、I GP、J Sample (L20)、K Avg FP、L L7 Avg FP、M L14 Avg FP、N Max FP、O Hit 24%、P Hit 30%、Q Hit 40%、R 3.5G 30+ Prob %、S 3.5G 40+ Prob %、T Avg MIN (L10)、U Usage Proxy (L10)、V Last Game、W Sleeper ID、X ESPN ID、Y Updated (HKT)。
+欄位對應：A Rank、B Player、C NBA Team、D Positions、E Status、F Injury、G Injury Detail、H Fantasy Team、I Slot、J GP、K Sample (L20)、L Avg FP、M L7 Avg FP、N L14 Avg FP、O Max FP、P Hit 24%、Q Hit 30%、R Hit 40%、S 3.5G 30+ Prob %、T 3.5G 40+ Prob %、U Avg MIN (L10)、V FP/MIN (L10)、W Usage Proxy (L10)、X Last Game、Y Sleeper ID、Z ESPN ID、AA Updated (HKT)。上例的 `GP >= 10` 是示範用戶自行選擇的下限；動態小樣本門檻請參考 `data/meta.json` 的 `window.small_sample_threshold`（每次資料更新可能改變）。
 
 注意事項：
 
@@ -288,7 +298,7 @@ CSV 是 UTF-8、25 欄，第一列是標題。若只想看有足夠樣本的球�
 6. 個別 Box Score 失敗：寫入 `missing_2026.json`，下次自動重試；不影響其他比賽。
 7. 以 Sleeper player ID 對應 ESPN 球員；姓名正規化、alias 覆寫、未對應清單。
 8. 排除 0 分鐘 DNP，計算逐場 FP、滾動指標、排名。
-9. 原子寫入 `players.json`、`meta.json`、`fantasy_rankings.csv`；最後寫 `unmatched_players.json`。
+9. 原子寫入 `players.json`、`meta.json`、`daily_watch.json`、`fantasy_rankings.csv`；最後寫 `unmatched_players.json`。
 
 防呆行為：
 
@@ -432,7 +442,7 @@ ESPN 的 team abbreviation 與 Sleeper 不完全相同；程式已映射 `GS→G
 
 ### `data/fantasy_rankings.csv`
 
-25 欄，UTF-8，第一列標題；適合 `IMPORTDATA` 或 Excel。`Updated (HKT)` 每次更新都會變。
+27 欄，UTF-8，第一列標題；含 `Injury Detail`、`FP/MIN (L10)`，適合 `IMPORTDATA` 或 Excel。`Updated (HKT)` 每次更新都會變。JSON 與 CSV 不改變既有計分公式。
 
 ---
 

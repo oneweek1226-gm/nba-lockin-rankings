@@ -10,7 +10,10 @@ from scripts.cache import maybe_compact
 from scripts.espn import fetch_injury_details
 from scripts.names import normalize_name
 from scripts.scoring import compute_fp, hit_rate, weekly_probability
-from scripts.transform import build_game_logs, compute_metrics, eligible_tabs, injury_detail_for_player, player_positions
+from scripts.transform import (
+    build_daily_watch, build_game_logs, compute_metrics, eligible_tabs,
+    injury_detail_for_player, player_positions, small_sample_threshold,
+)
 
 
 class ScoringTests(unittest.TestCase):
@@ -147,6 +150,38 @@ class NewMetricAndInjuryTests(unittest.TestCase):
         self.assertNotIn("s-dnp", logs)
         self.assertEqual(logs["s-played"][0]["min"], 30)
         self.assertEqual(logs["s-played"][0]["pts"], 12)
+
+
+class DynamicSampleAndWatchTests(unittest.TestCase):
+    def test_dynamic_small_sample_threshold_floor_ratio_and_cap(self):
+        self.assertEqual(small_sample_threshold(0), 8)
+        self.assertEqual(small_sample_threshold(20), 8)
+        self.assertEqual(small_sample_threshold(30), 12)
+        self.assertEqual(small_sample_threshold(37), 14.8)
+        self.assertEqual(small_sample_threshold(40), 15)
+        self.assertEqual(small_sample_threshold(80), 15)
+
+    def test_watch_includes_30_plus_and_free_agent_24_plus_only_on_latest_date(self):
+        date_latest = "2026-12-04"
+        players = [
+            {"id": "rostered", "name": "Rostered 30", "team": "LAL", "avg_min": 30,
+             "roster": {"is_free_agent": False}, "last10": [{"date": date_latest, "fp": 30, "min": 36}]},
+            {"id": "fa24", "name": "Free Agent 24", "team": "BOS", "avg_min": 20,
+             "roster": {"is_free_agent": True}, "last10": [{"date": date_latest, "fp": 24, "min": 25}]},
+            {"id": "rostered24", "name": "Rostered 24", "team": "NYK", "avg_min": 28,
+             "roster": {"is_free_agent": False}, "last10": [{"date": date_latest, "fp": 29.9, "min": 30}]},
+            {"id": "fa23", "name": "Free Agent 23", "team": "MIA", "avg_min": 10,
+             "roster": {"is_free_agent": True}, "last10": [{"date": date_latest, "fp": 23.9, "min": 12}]},
+            {"id": "old30", "name": "Old Game 30", "team": "CHI", "avg_min": 30,
+             "roster": {"is_free_agent": False}, "last10": [{"date": "2026-12-03", "fp": 35, "min": 40}]},
+        ]
+        watch = build_daily_watch(players, date_latest)
+        self.assertEqual({p["id"] for p in watch["players"]}, {"rostered", "fa24"})
+        rostered = next(p for p in watch["players"] if p["id"] == "rostered")
+        free_agent = next(p for p in watch["players"] if p["id"] == "fa24")
+        self.assertEqual(rostered["min_delta"], 6)
+        self.assertEqual(free_agent["min_delta"], 5)
+        self.assertEqual(watch["latest_game_date"], date_latest)
 
 
 class CacheGuardTests(unittest.TestCase):

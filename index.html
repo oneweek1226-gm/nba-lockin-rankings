@@ -98,6 +98,16 @@
       </article>
     </section>
 
+    <section class="daily-watch card" aria-label="昨日爆發榜">
+      <details id="daily-watch-panel">
+        <summary>
+          <span class="watch-title">昨日爆發榜 <small>Latest Game Watch</small></span>
+          <span class="watch-summary-meta"><strong id="daily-watch-date">—</strong><span id="daily-watch-count">載入中</span></span>
+        </summary>
+        <div class="watch-content" id="daily-watch-content"><p class="watch-empty">正在載入最新賽事資料…</p></div>
+      </details>
+    </section>
+
     <section class="controls card" aria-label="篩選與排序">
       <div class="control-row">
         <label class="searchbox" for="search">
@@ -132,12 +142,32 @@
         <label class="switch">
           <input type="checkbox" id="hide-small">
           <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-          <span>隱藏小樣本 <small>(&lt;8 場)</small></span>
+          <span>隱藏小樣本 <small id="small-sample-label">(動態門檻)</small></span>
         </label>
         <label class="switch">
           <input type="checkbox" id="hide-injured">
           <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
           <span>排除受傷球員</span>
+        </label>
+      </div>
+
+      <div class="filter-row numeric-filter-row" aria-label="最低數據門檻">
+        <span class="filter-label">門檻</span>
+        <label class="filter-select" for="min-avg-min">Min AVG MIN
+          <select id="min-avg-min">
+            <option value="0">全部</option>
+            <option value="18">≥18m</option>
+            <option value="22">≥22m</option>
+            <option value="26">≥26m</option>
+          </select>
+        </label>
+        <label class="filter-select" for="min-gp">Min GP
+          <select id="min-gp">
+            <option value="0">全部</option>
+            <option value="5">≥5</option>
+            <option value="10">≥10</option>
+            <option value="15">≥15</option>
+          </select>
         </label>
       </div>
 
@@ -216,7 +246,7 @@
           <div>
             <h2>核心指標</h2>
             <ul class="legend-list">
-              <li><strong>Hit Rate</strong>：最近 20 場有出賽紀錄中，FP 達門檻的比例；少於 8 場標示小樣本。</li>
+              <li><strong>Hit Rate</strong>：最近 20 場有出賽紀錄中，FP 達門檻的比例；GP 低於 min(15, max(8, 聯盟最高 GP × 0.4)) 標示小樣本。</li>
               <li><strong>3.5G 機率</strong>：<code>1 − (1 − Hit Rate)<sup>3.5</sup></code>，以單週 3.5 場獨立出賽估算，僅供規劃參考。</li>
               <li><strong>L7 / L14</strong>：以 ET 比賽日期回推 7 / 14 個日曆天內的平均 FP。</li>
               <li><strong>USG-P</strong>：<code>FGA + 0.44×FTA + TO + AST</code> 的近 10 場平均，是球權參與代理指標，不是官方 USG%。</li>

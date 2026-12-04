@@ -17,6 +17,7 @@
   const state = {
     meta: null,
     players: [],
+    dailyWatch: null,
     search: "",
     ownership: "ALL",
     position: "ALL",
@@ -24,6 +25,8 @@
     sortDir: "desc",
     hideSmall: false,
     hideInjured: false,
+    minAvgMin: 0,
+    minGp: 0,
     expandedId: null,
   };
 
@@ -107,14 +110,17 @@
   async function init() {
     bindEvents();
     try {
-      const [meta, payload] = await Promise.all([
+      const [meta, payload, dailyWatch] = await Promise.all([
         fetchJson("data/meta.json"),
         fetchJson("data/players.json"),
+        fetchJson("data/daily_watch.json").catch(() => ({ players: [], latest_game_date: null })),
       ]);
       state.meta = meta;
       state.players = Array.isArray(payload.players) ? payload.players : [];
+      state.dailyWatch = dailyWatch;
       if (!state.players.length) throw new Error("players.json 沒有球員資料");
       renderHeader();
+      renderDailyWatch();
       renderAll();
     } catch (error) {
       console.error(error);
@@ -146,6 +152,11 @@
     const league = meta.league || {};
     const counts = meta.counts || {};
     const latest = meta.latest_game_date ? formatDate(meta.latest_game_date) : "—";
+    const sampleLabel = $("#small-sample-label");
+    if (sampleLabel) {
+      const cutoff = meta.window?.small_sample_threshold;
+      sampleLabel.textContent = cutoff === undefined ? "(動態門檻)" : `(GP < ${fmtNum(cutoff, 1)} 場)`;
+    }
 
     $("#league-name").textContent = league.name || "NBA Lock-In";
     $("#league-tags").innerHTML = [
@@ -190,6 +201,41 @@
     $("#footer-updated").textContent = `更新 ${meta.generated_at_hkt || "—"}`;
   }
 
+  function renderDailyWatch() {
+    const data = state.dailyWatch || {};
+    const entries = Array.isArray(data.players) ? data.players : [];
+    const date = data.latest_game_date;
+    const dateEl = $("#daily-watch-date");
+    const countEl = $("#daily-watch-count");
+    const content = $("#daily-watch-content");
+    if (dateEl) dateEl.textContent = date ? formatDate(date) : "尚無賽事資料";
+    if (countEl) countEl.textContent = `${entries.length} 人`;
+    if (!content) return;
+    if (!entries.length) {
+      content.innerHTML = '<p class="watch-empty">最新比賽日沒有符合 30+ FP，或 FA / Waivers 24+ FP 的球員。</p>';
+      return;
+    }
+    const rows = entries.map((player) => {
+      const delta = player.min_delta;
+      const deltaText = delta === null || delta === undefined
+        ? "—"
+        : `${Number(delta) > 0 ? "+" : ""}${fmtNum(delta, 1)}`;
+      const deltaClass = delta > 0 ? "is-positive" : delta < 0 ? "is-negative" : "";
+      return `<tr>
+        <td class="watch-player">${escapeHtml(player.name)}</td>
+        <td>${escapeHtml(player.team || "—")}</td>
+        <td><span class="watch-type ${player.is_free_agent ? "is-fa" : ""}">${escapeHtml(player.watch_type || "—")}</span></td>
+        <td class="num">${fmtNum(player.fp, 1)}</td>
+        <td class="num">${fmtNum(player.min, 1)}</td>
+        <td class="num ${deltaClass}">${deltaText}</td>
+      </tr>`;
+    }).join("");
+    content.innerHTML = `<div class="watch-table-wrap"><table class="watch-table">
+      <thead><tr><th>球員</th><th>NBA</th><th>達標類型</th><th>FP</th><th>MIN</th><th>MIN Δ vs L10</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table></div><p class="watch-note">MIN Δ = 最新賽事 MIN − 該球員近 10 場平均 MIN。日期：${escapeHtml(date || "—")}。</p>`;
+  }
+
   /* ---------------------------------------------------------------- filters */
   function matchesOwnership(player) {
     const roster = player.roster || {};
@@ -219,11 +265,20 @@
   }
 
   function matchesSmallSample(player) {
-    return !state.hideSmall || Number(player.sample || 0) >= 8;
+    return !state.hideSmall || !player.small_sample;
   }
 
   function matchesInjury(player) {
     return !state.hideInjured || !String(player.injury_status ?? "").trim();
+  }
+
+  function matchesMinAvgMin(player) {
+    return state.minAvgMin <= 0 || (player.avg_min !== null && player.avg_min !== undefined
+      && Number(player.avg_min) >= state.minAvgMin);
+  }
+
+  function matchesMinGp(player) {
+    return state.minGp <= 0 || Number(player.gp || 0) >= state.minGp;
   }
 
   function filteredPlayers(ignorePosition = false) {
@@ -232,6 +287,8 @@
       && matchesSearch(player)
       && matchesSmallSample(player)
       && matchesInjury(player)
+      && matchesMinAvgMin(player)
+      && matchesMinGp(player)
       && (ignorePosition || state.position === "ALL" || (player.tabs || []).includes(state.position))
     ));
   }
@@ -367,6 +424,8 @@
     state.position = "ALL";
     state.hideSmall = false;
     state.hideInjured = false;
+    state.minAvgMin = 0;
+    state.minGp = 0;
     state.expandedId = null;
     const search = $("#search");
     if (search) search.value = "";
@@ -376,6 +435,10 @@
     if (hide) hide.checked = false;
     const hideInjured = $("#hide-injured");
     if (hideInjured) hideInjured.checked = false;
+    const minAvgMin = $("#min-avg-min");
+    if (minAvgMin) minAvgMin.value = "0";
+    const minGp = $("#min-gp");
+    if (minGp) minGp.value = "0";
     state.sortKey = "hit30";
     state.sortDir = "desc";
     updateSortUI();
@@ -406,7 +469,7 @@
           <div class="empty-state">
             <div class="empty-icon">0</div>
             <strong>沒有符合條件的球員</strong>
-            <p>試試清除搜尋、切換位置分頁，或關閉「隱藏小樣本」。</p>
+            <p>試試調低 MIN／GP 門檻、清除搜尋，或重設篩選條件。</p>
             <button type="button" class="btn btn-primary" data-reset>重設篩選</button>
           </div>
         </td></tr>`;
@@ -424,7 +487,10 @@
     const resultCount = $("#result-count");
     if (resultCount) resultCount.textContent = countText;
     const footCount = $("#table-foot-count");
-    if (footCount) footCount.textContent = `顯示 ${countText}${state.hideSmall ? " · 已隱藏 <8 場樣本" : ""}`;
+    if (footCount) {
+      const cutoff = state.players[0]?.small_sample_threshold;
+      footCount.textContent = `顯示 ${countText}${state.hideSmall ? ` · 已隱藏 GP < ${fmtNum(cutoff, 1)} 小樣本` : ""}`;
+    }
   }
 
   function rowHtml(player, includeDetail = true) {
@@ -463,7 +529,7 @@
               <div class="player-sub">
                 <span class="team-abbr">${escapeHtml(player.team || "FA")}</span>
                 <span class="pos-label">${escapeHtml(player.position_label || "—")}</span>
-                ${player.small_sample ? `<span class="sample-badge" title="Hit Rate 樣本 ${player.sample || 0} 場，少於 8 場">小樣本</span>` : ""}
+        ${player.small_sample ? `<span class="sample-badge" title="GP ${player.gp || 0}，低於動態樣本門檻 ${fmtNum(player.small_sample_threshold, 1)}">小樣本</span>` : ""}
                 <span class="mobile-l14">L14 ${l14} · ${player.gp ?? 0}G</span>
               </div>
             </div>
@@ -723,6 +789,24 @@
     if (hideInjured) {
       hideInjured.addEventListener("change", (event) => {
         state.hideInjured = event.target.checked;
+        state.expandedId = null;
+        renderAll();
+      });
+    }
+
+    const minAvgMin = $("#min-avg-min");
+    if (minAvgMin) {
+      minAvgMin.addEventListener("change", (event) => {
+        state.minAvgMin = Number(event.target.value) || 0;
+        state.expandedId = null;
+        renderAll();
+      });
+    }
+
+    const minGp = $("#min-gp");
+    if (minGp) {
+      minGp.addEventListener("change", (event) => {
+        state.minGp = Number(event.target.value) || 0;
         state.expandedId = null;
         renderAll();
       });

@@ -31,7 +31,6 @@ NBA_TZ = "America/New_York"
 # ---------------------------------------------------------------------------
 HIT_RATE_WINDOW = 20          # last N player games for hit-rate samples
 WEEKLY_GAMES = 3.5            # Lock-In weekly benchmark from the spec
-SMALL_SAMPLE_GAMES = 8        # fewer than this => show a small-sample flag
 RECENT_WINDOWS = (7, 14)      # calendar-day windows (ET game dates)
 LAST_GAMES_DETAIL = 10        # rows shown in the expandable game log
 

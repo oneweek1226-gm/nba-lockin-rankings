@@ -29,15 +29,10 @@ from .cache import (
 )
 from .config import (
     DATA_DIR,
-    HIT_RATE_WINDOW,
-    LAST_GAMES_DETAIL,
     LEAGUE_ID,
     LOG_DIR,
     MAX_WORKERS,
     NBA_TZ,
-    RECENT_WINDOWS,
-    SMALL_SAMPLE_GAMES,
-    WEEKLY_GAMES,
 )
 from .espn import fetch_games, fetch_injury_details, fetch_scoreboard
 from .sleeper import (
@@ -273,7 +268,7 @@ def main(argv: list[str] | None = None) -> int:
             "missing_games": len(missing_rows),
             "latest_game_date": latest_game.isoformat() if latest_game else None,
         }
-        payload, meta, csv_rows = build_public_data(
+        payload, meta, csv_rows, daily_watch = build_public_data(
             game_list, players, league, state, context, mapping, injury_details, unmatched,
             warnings, reference, cache_stats,
         )
@@ -281,7 +276,7 @@ def main(argv: list[str] | None = None) -> int:
             log.error("No players built; refusing to overwrite existing data")
             return 1
 
-        write_outputs(payload, meta, csv_rows)
+        write_outputs(payload, meta, csv_rows, daily_watch)
         write_unmatched(unmatched)
 
         log.info("Wrote %s players (%s FA), %s games, %s warnings",

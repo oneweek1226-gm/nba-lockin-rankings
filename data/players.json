@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-04T16:19:58+00:00",
+ "generated_at_utc": "2026-12-04T16:49:32+00:00",
  "season": "2026",
  "players": [
   {
@@ -41,7 +41,6 @@
    "hit40": 0.6,
    "prob30": 0.9987,
    "prob40": 0.9595,
-   "small_sample": false,
    "season_avg_fp": 42.31,
    "season_avg_min": 31.0,
    "last10_avg_fp": 43.35,
@@ -437,7 +436,9 @@
     53.5,
     41.5
    ],
-   "rank": 1
+   "rank": 1,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1658",
@@ -477,7 +478,6 @@
    "hit40": 0.2,
    "prob30": 0.9922,
    "prob40": 0.5421,
-   "small_sample": false,
    "season_avg_fp": 35.38,
    "season_avg_min": 37.0,
    "last10_avg_fp": 34.3,
@@ -873,7 +873,9 @@
     38.0,
     36.5
    ],
-   "rank": 2
+   "rank": 2,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1380",
@@ -916,7 +918,6 @@
    "hit40": 0.2,
    "prob30": 0.9922,
    "prob40": 0.5421,
-   "small_sample": false,
    "season_avg_fp": 34.2,
    "season_avg_min": 32.5,
    "last10_avg_fp": 34.7,
@@ -1312,7 +1313,9 @@
     29.5,
     32.0
    ],
-   "rank": 3
+   "rank": 3,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1970",
@@ -1353,7 +1356,6 @@
    "hit40": 0.3,
    "prob30": 0.9852,
    "prob40": 0.713,
-   "small_sample": false,
    "season_avg_fp": 35.88,
    "season_avg_min": 36.4,
    "last10_avg_fp": 31.65,
@@ -1749,7 +1751,9 @@
     21.0,
     57.0
    ],
-   "rank": 4
+   "rank": 4,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1613",
@@ -1792,7 +1796,6 @@
    "hit40": 0.05,
    "prob30": 0.9595,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 30.75,
    "season_avg_min": 32.6,
    "last10_avg_fp": 32.8,
@@ -2188,7 +2191,9 @@
     32.5,
     30.5
    ],
-   "rank": 5
+   "rank": 5,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2289",
@@ -2231,7 +2236,6 @@
    "hit40": 0.0667,
    "prob30": 0.9306,
    "prob40": 0.2145,
-   "small_sample": false,
    "season_avg_fp": 29.17,
    "season_avg_min": 34.9,
    "last10_avg_fp": 30.3,
@@ -2627,7 +2631,9 @@
     40.5,
     36.5
    ],
-   "rank": 6
+   "rank": 6,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1272",
@@ -2670,7 +2676,6 @@
    "hit40": 0.0,
    "prob30": 0.9269,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 29.05,
    "season_avg_min": 34.5,
    "last10_avg_fp": 29.7,
@@ -3066,7 +3071,9 @@
     34.0,
     34.5
    ],
-   "rank": 7
+   "rank": 7,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2133",
@@ -3109,7 +3116,6 @@
    "hit40": 0.5,
    "prob30": 0.9116,
    "prob40": 0.9116,
-   "small_sample": true,
    "season_avg_fp": 29.88,
    "season_avg_min": 33.8,
    "last10_avg_fp": 29.88,
@@ -3283,7 +3289,9 @@
     14.0,
     40.0
    ],
-   "rank": 8
+   "rank": 8,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1308",
@@ -3327,7 +3335,6 @@
    "hit40": 0.0,
    "prob30": 0.9116,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 25.75,
    "season_avg_min": 26.0,
    "last10_avg_fp": 25.75,
@@ -3427,7 +3434,9 @@
     30.5,
     21.0
    ],
-   "rank": 9
+   "rank": 9,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2458",
@@ -3468,7 +3477,6 @@
    "hit40": 0.0,
    "prob30": 0.9116,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 25.5,
    "season_avg_min": 33.5,
    "last10_avg_fp": 25.5,
@@ -3568,7 +3576,9 @@
     33.0,
     18.0
    ],
-   "rank": 10
+   "rank": 10,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4760",
@@ -3614,7 +3624,6 @@
    "hit40": 0.2,
    "prob30": 0.8766,
    "prob40": 0.5421,
-   "small_sample": false,
    "season_avg_fp": 29.98,
    "season_avg_min": 34.0,
    "last10_avg_fp": 29.1,
@@ -4010,7 +4019,9 @@
     29.5,
     42.5
    ],
-   "rank": 11
+   "rank": 11,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2308",
@@ -4053,7 +4064,6 @@
    "hit40": 0.15,
    "prob30": 0.8327,
    "prob40": 0.4338,
-   "small_sample": false,
    "season_avg_fp": 29.27,
    "season_avg_min": 33.2,
    "last10_avg_fp": 28.0,
@@ -4449,7 +4459,9 @@
     29.0,
     28.5
    ],
-   "rank": 12
+   "rank": 12,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2304",
@@ -4492,7 +4504,6 @@
    "hit40": 0.1,
    "prob30": 0.8327,
    "prob40": 0.3084,
-   "small_sample": false,
    "season_avg_fp": 27.32,
    "season_avg_min": 36.2,
    "last10_avg_fp": 29.4,
@@ -4888,7 +4899,9 @@
     29.0,
     30.5
    ],
-   "rank": 13
+   "rank": 13,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1085",
@@ -4929,7 +4942,6 @@
    "hit40": 0.1,
    "prob30": 0.8327,
    "prob40": 0.3084,
-   "small_sample": false,
    "season_avg_fp": 24.35,
    "season_avg_min": 26.5,
    "last10_avg_fp": 24.35,
@@ -5325,7 +5337,9 @@
     20.5,
     1.0
    ],
-   "rank": 14
+   "rank": 14,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2267",
@@ -5366,7 +5380,6 @@
    "hit40": 0.0667,
    "prob30": 0.8327,
    "prob40": 0.2145,
-   "small_sample": false,
    "season_avg_fp": 28.13,
    "season_avg_min": 34.9,
    "last10_avg_fp": 28.65,
@@ -5762,7 +5775,9 @@
     25.5,
     22.0
    ],
-   "rank": 15
+   "rank": 15,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2161",
@@ -5805,7 +5820,6 @@
    "hit40": 0.0,
    "prob30": 0.8327,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 25.3,
    "season_avg_min": 29.6,
    "last10_avg_fp": 25.3,
@@ -6016,7 +6030,9 @@
     31.0,
     15.0
    ],
-   "rank": 16
+   "rank": 16,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1747",
@@ -6057,7 +6073,6 @@
    "hit40": 0.1053,
    "prob30": 0.7998,
    "prob40": 0.3225,
-   "small_sample": false,
    "season_avg_fp": 26.89,
    "season_avg_min": 36.6,
    "last10_avg_fp": 27.0,
@@ -6453,7 +6468,9 @@
     18.0,
     30.0
    ],
-   "rank": 17
+   "rank": 17,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1822",
@@ -6496,7 +6513,6 @@
    "hit40": 0.05,
    "prob30": 0.7786,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 28.25,
    "season_avg_min": 34.6,
    "last10_avg_fp": 28.65,
@@ -6892,7 +6908,9 @@
     32.0,
     25.5
    ],
-   "rank": 18
+   "rank": 18,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1957",
@@ -6933,7 +6951,6 @@
    "hit40": 0.05,
    "prob30": 0.7786,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 28.02,
    "season_avg_min": 34.2,
    "last10_avg_fp": 28.85,
@@ -7329,7 +7346,9 @@
     27.5,
     38.5
    ],
-   "rank": 19
+   "rank": 19,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2284",
@@ -7372,7 +7391,6 @@
    "hit40": 0.0556,
    "prob30": 0.7581,
    "prob40": 0.1813,
-   "small_sample": false,
    "season_avg_fp": 27.19,
    "season_avg_min": 34.1,
    "last10_avg_fp": 27.15,
@@ -7768,7 +7786,9 @@
     28.5,
     20.5
    ],
-   "rank": 20
+   "rank": 20,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2455",
@@ -7811,7 +7831,6 @@
    "hit40": 0.0,
    "prob30": 0.7581,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 23.0,
    "season_avg_min": 30.0,
    "last10_avg_fp": 23.0,
@@ -7948,7 +7967,9 @@
     33.0,
     13.0
    ],
-   "rank": 21
+   "rank": 21,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1511",
@@ -7988,7 +8009,6 @@
    "hit40": 0.0625,
    "prob30": 0.7306,
    "prob40": 0.2022,
-   "small_sample": false,
    "season_avg_fp": 25.28,
    "season_avg_min": 31.9,
    "last10_avg_fp": 26.05,
@@ -8384,7 +8404,9 @@
     27.5,
     31.0
    ],
-   "rank": 22
+   "rank": 22,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2181",
@@ -8430,7 +8452,6 @@
    "hit40": 0.05,
    "prob30": 0.6346,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 25.9,
    "season_avg_min": 32.2,
    "last10_avg_fp": 27.7,
@@ -8826,7 +8847,9 @@
     32.0,
     31.0
    ],
-   "rank": 23
+   "rank": 23,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1845",
@@ -8869,7 +8892,6 @@
    "hit40": 0.0,
    "prob30": 0.6346,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.71,
    "season_avg_min": 33.6,
    "last10_avg_fp": 25.85,
@@ -9265,7 +9287,9 @@
     18.0,
     28.0
    ],
-   "rank": 24
+   "rank": 24,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2449",
@@ -9311,7 +9335,6 @@
    "hit40": 0.0,
    "prob30": 0.6346,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.12,
    "season_avg_min": 32.1,
    "last10_avg_fp": 25.3,
@@ -9707,7 +9730,9 @@
     20.0,
     25.0
    ],
-   "rank": 25
+   "rank": 25,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1583",
@@ -9747,7 +9772,6 @@
    "hit40": 0.0,
    "prob30": 0.6346,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 19.88,
    "season_avg_min": 20.2,
    "last10_avg_fp": 19.88,
@@ -9921,7 +9945,9 @@
     17.0,
     7.5
    ],
-   "rank": 26
+   "rank": 26,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1924",
@@ -9964,7 +9990,6 @@
    "hit40": 0.0,
    "prob30": 0.6346,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 16.0,
    "season_avg_min": 26.0,
    "last10_avg_fp": 16.0,
@@ -10138,7 +10163,9 @@
     9.5,
     8.0
    ],
-   "rank": 27
+   "rank": 27,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1846",
@@ -10181,7 +10208,6 @@
    "hit40": 0.05,
    "prob30": 0.5421,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 26.07,
    "season_avg_min": 33.5,
    "last10_avg_fp": 27.25,
@@ -10577,7 +10603,9 @@
     17.0,
     37.5
    ],
-   "rank": 28
+   "rank": 28,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2313",
@@ -10620,7 +10648,6 @@
    "hit40": 0.05,
    "prob30": 0.5421,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 20.38,
    "season_avg_min": 28.6,
    "last10_avg_fp": 23.75,
@@ -11016,7 +11043,9 @@
     21.0,
     19.0
    ],
-   "rank": 29
+   "rank": 29,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1739",
@@ -11059,7 +11088,6 @@
    "hit40": 0.05,
    "prob30": 0.5421,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 24.98,
    "season_avg_min": 32.5,
    "last10_avg_fp": 24.45,
@@ -11455,7 +11483,9 @@
     11.0,
     22.5
    ],
-   "rank": 30
+   "rank": 30,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2728",
@@ -11495,7 +11525,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.14,
    "season_avg_min": 27.3,
    "last10_avg_fp": 26.55,
@@ -11891,7 +11920,9 @@
     33.5,
     24.5
    ],
-   "rank": 31
+   "rank": 31,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2722",
@@ -11937,7 +11968,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.43,
    "season_avg_min": 30.7,
    "last10_avg_fp": 26.7,
@@ -12333,7 +12363,9 @@
     25.0,
     38.0
    ],
-   "rank": 32
+   "rank": 32,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2441",
@@ -12373,7 +12405,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.64,
    "season_avg_min": 31.6,
    "last10_avg_fp": 23.25,
@@ -12769,7 +12800,9 @@
     23.0,
     20.5
    ],
-   "rank": 33
+   "rank": 33,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4891",
@@ -12812,7 +12845,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 23.17,
    "season_avg_min": 36.7,
    "last10_avg_fp": 21.65,
@@ -13208,7 +13240,9 @@
     28.0,
     24.5
    ],
-   "rank": 34
+   "rank": 34,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2126",
@@ -13249,7 +13283,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 23.95,
    "season_avg_min": 35.3,
    "last10_avg_fp": 22.45,
@@ -13645,7 +13678,9 @@
     24.5,
     38.5
    ],
-   "rank": 35
+   "rank": 35,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1698",
@@ -13691,7 +13726,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 20.5,
    "season_avg_min": 29.8,
    "last10_avg_fp": 20.5,
@@ -13902,7 +13936,9 @@
     17.0,
     34.0
    ],
-   "rank": 36
+   "rank": 36,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4862",
@@ -13945,7 +13981,6 @@
    "hit40": 0.0,
    "prob30": 0.5421,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.3,
    "season_avg_min": 30.7,
    "last10_avg_fp": 21.3,
@@ -14341,7 +14376,9 @@
     16.0,
     13.5
    ],
-   "rank": 37
+   "rank": 37,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4873",
@@ -14384,7 +14421,6 @@
    "hit40": 0.0,
    "prob30": 0.5165,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.19,
    "season_avg_min": 30.8,
    "last10_avg_fp": 23.2,
@@ -14780,7 +14816,9 @@
     31.5,
     18.0
    ],
-   "rank": 38
+   "rank": 38,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1054",
@@ -14823,7 +14861,6 @@
    "hit40": 0.0,
    "prob30": 0.4932,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.94,
    "season_avg_min": 31.2,
    "last10_avg_fp": 21.65,
@@ -15219,7 +15256,9 @@
     14.0,
     22.5
    ],
-   "rank": 39
+   "rank": 39,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2090",
@@ -15262,7 +15301,6 @@
    "hit40": 0.0556,
    "prob30": 0.4717,
    "prob40": 0.1813,
-   "small_sample": false,
    "season_avg_fp": 20.83,
    "season_avg_min": 29.3,
    "last10_avg_fp": 18.95,
@@ -15658,7 +15696,9 @@
     18.0,
     18.0
    ],
-   "rank": 40
+   "rank": 40,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1074",
@@ -15704,7 +15744,6 @@
    "hit40": 0.0,
    "prob30": 0.4717,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.25,
    "season_avg_min": 30.2,
    "last10_avg_fp": 20.9,
@@ -16100,7 +16139,9 @@
     12.5,
     18.0
    ],
-   "rank": 41
+   "rank": 41,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2086",
@@ -16143,7 +16184,6 @@
    "hit40": 0.05,
    "prob30": 0.4338,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 21.31,
    "season_avg_min": 31.8,
    "last10_avg_fp": 21.65,
@@ -16539,7 +16579,9 @@
     19.5,
     20.0
    ],
-   "rank": 42
+   "rank": 42,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2566",
@@ -16583,7 +16625,6 @@
    "hit40": 0.05,
    "prob30": 0.4338,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 21.75,
    "season_avg_min": 29.7,
    "last10_avg_fp": 22.75,
@@ -16979,7 +17020,9 @@
     18.0,
     18.5
    ],
-   "rank": 43
+   "rank": 43,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2726",
@@ -17022,7 +17065,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.61,
    "season_avg_min": 20.7,
    "last10_avg_fp": 22.5,
@@ -17418,7 +17460,9 @@
     36.0,
     34.0
    ],
-   "rank": 44
+   "rank": 44,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2275",
@@ -17458,7 +17502,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.43,
    "season_avg_min": 24.7,
    "last10_avg_fp": 21.55,
@@ -17854,7 +17897,9 @@
     16.5,
     21.0
    ],
-   "rank": 45
+   "rank": 45,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1648",
@@ -17897,7 +17942,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.45,
    "season_avg_min": 34.8,
    "last10_avg_fp": 21.0,
@@ -18293,7 +18337,9 @@
     14.5,
     26.0
    ],
-   "rank": 46
+   "rank": 46,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4864",
@@ -18336,7 +18382,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.07,
    "season_avg_min": 32.0,
    "last10_avg_fp": 21.25,
@@ -18732,7 +18777,9 @@
     24.5,
     22.0
    ],
-   "rank": 47
+   "rank": 47,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1967",
@@ -18773,7 +18820,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.98,
    "season_avg_min": 34.6,
    "last10_avg_fp": 22.15,
@@ -19169,7 +19215,9 @@
     23.0,
     16.0
    ],
-   "rank": 48
+   "rank": 48,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2255",
@@ -19212,7 +19260,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.24,
    "season_avg_min": 32.4,
    "last10_avg_fp": 18.55,
@@ -19608,7 +19655,9 @@
     9.0,
     12.0
    ],
-   "rank": 49
+   "rank": 49,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2580",
@@ -19651,7 +19700,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.95,
    "season_avg_min": 34.2,
    "last10_avg_fp": 20.65,
@@ -20047,7 +20095,9 @@
     21.0,
     13.0
    ],
-   "rank": 50
+   "rank": 50,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2036",
@@ -20090,7 +20140,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.88,
    "season_avg_min": 31.9,
    "last10_avg_fp": 22.4,
@@ -20486,7 +20535,9 @@
     24.0,
     9.0
    ],
-   "rank": 51
+   "rank": 51,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2136",
@@ -20529,7 +20580,6 @@
    "hit40": 0.0,
    "prob30": 0.4338,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.64,
    "season_avg_min": 31.0,
    "last10_avg_fp": 20.15,
@@ -20925,7 +20975,9 @@
     28.0,
     13.0
    ],
-   "rank": 52
+   "rank": 52,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2001",
@@ -20971,7 +21023,6 @@
    "hit40": 0.0,
    "prob30": 0.417,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.82,
    "season_avg_min": 34.1,
    "last10_avg_fp": 21.25,
@@ -21367,7 +21418,9 @@
     13.0,
     24.0
    ],
-   "rank": 53
+   "rank": 53,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1711",
@@ -21413,7 +21466,6 @@
    "hit40": 0.0,
    "prob30": 0.3733,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.19,
    "season_avg_min": 33.2,
    "last10_avg_fp": 22.6,
@@ -21809,7 +21861,9 @@
     20.5,
     5.0
    ],
-   "rank": 54
+   "rank": 54,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2590",
@@ -21855,7 +21909,6 @@
    "hit40": 0.0,
    "prob30": 0.3733,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.78,
    "season_avg_min": 31.9,
    "last10_avg_fp": 18.35,
@@ -22251,7 +22304,9 @@
     8.5,
     18.5
    ],
-   "rank": 55
+   "rank": 55,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1752",
@@ -22294,7 +22349,6 @@
    "hit40": 0.0,
    "prob30": 0.3733,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.69,
    "season_avg_min": 30.9,
    "last10_avg_fp": 20.69,
@@ -22616,7 +22670,9 @@
     31.0,
     23.0
    ],
-   "rank": 56
+   "rank": 56,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1362",
@@ -22662,7 +22718,6 @@
    "hit40": 0.0,
    "prob30": 0.3547,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 24.38,
    "season_avg_min": 32.6,
    "last10_avg_fp": 23.45,
@@ -23058,7 +23113,9 @@
     25.0,
     23.0
    ],
-   "rank": 57
+   "rank": 57,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1803",
@@ -23102,7 +23159,6 @@
    "hit40": 0.0,
    "prob30": 0.3547,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.88,
    "season_avg_min": 31.4,
    "last10_avg_fp": 16.85,
@@ -23498,7 +23554,9 @@
     19.5,
     21.0
    ],
-   "rank": 58
+   "rank": 58,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4866",
@@ -23541,7 +23599,6 @@
    "hit40": 0.0,
    "prob30": 0.3378,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.33,
    "season_avg_min": 34.4,
    "last10_avg_fp": 23.0,
@@ -23937,7 +23994,9 @@
     17.5,
     30.0
    ],
-   "rank": 59
+   "rank": 59,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2156",
@@ -23980,7 +24039,6 @@
    "hit40": 0.0,
    "prob30": 0.3378,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.28,
    "season_avg_min": 25.9,
    "last10_avg_fp": 22.55,
@@ -24376,7 +24434,9 @@
     18.0,
     22.5
    ],
-   "rank": 60
+   "rank": 60,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2568",
@@ -24422,7 +24482,6 @@
    "hit40": 0.0,
    "prob30": 0.3378,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.31,
    "season_avg_min": 31.6,
    "last10_avg_fp": 14.95,
@@ -24818,7 +24877,9 @@
     24.0,
     9.0
    ],
-   "rank": 61
+   "rank": 61,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4750",
@@ -24861,7 +24922,6 @@
    "hit40": 0.05,
    "prob30": 0.3084,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 19.65,
    "season_avg_min": 31.3,
    "last10_avg_fp": 21.75,
@@ -25257,7 +25317,9 @@
     16.5,
     32.0
    ],
-   "rank": 62
+   "rank": 62,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1240",
@@ -25298,7 +25360,6 @@
    "hit40": 0.05,
    "prob30": 0.3084,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 21.4,
    "season_avg_min": 33.8,
    "last10_avg_fp": 23.2,
@@ -25694,7 +25755,9 @@
     22.0,
     22.5
    ],
-   "rank": 63
+   "rank": 63,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2054",
@@ -25737,7 +25800,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.62,
    "season_avg_min": 33.1,
    "last10_avg_fp": 23.2,
@@ -26133,7 +26195,9 @@
     36.0,
     30.0
    ],
-   "rank": 64
+   "rank": 64,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2135",
@@ -26176,7 +26240,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.11,
    "season_avg_min": 33.7,
    "last10_avg_fp": 24.3,
@@ -26572,7 +26635,9 @@
     23.0,
     24.0
    ],
-   "rank": 65
+   "rank": 65,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4737",
@@ -26615,7 +26680,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.25,
    "season_avg_min": 34.0,
    "last10_avg_fp": 22.2,
@@ -27011,7 +27075,9 @@
     23.0,
     26.5
    ],
-   "rank": 66
+   "rank": 66,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4748",
@@ -27055,7 +27121,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.45,
    "season_avg_min": 29.0,
    "last10_avg_fp": 22.4,
@@ -27451,7 +27516,9 @@
     22.0,
     16.0
    ],
-   "rank": 67
+   "rank": 67,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1988",
@@ -27497,7 +27564,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.07,
    "season_avg_min": 33.5,
    "last10_avg_fp": 19.45,
@@ -27893,7 +27959,9 @@
     27.0,
     26.5
    ],
-   "rank": 68
+   "rank": 68,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2301",
@@ -27934,7 +28002,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.31,
    "season_avg_min": 35.9,
    "last10_avg_fp": 23.45,
@@ -28330,7 +28397,9 @@
     22.5,
     28.0
    ],
-   "rank": 69
+   "rank": 69,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2445",
@@ -28373,7 +28442,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.8,
    "season_avg_min": 32.4,
    "last10_avg_fp": 16.2,
@@ -28769,7 +28837,9 @@
     26.0,
     14.0
    ],
-   "rank": 70
+   "rank": 70,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1913",
@@ -28812,7 +28882,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.12,
    "season_avg_min": 29.3,
    "last10_avg_fp": 18.65,
@@ -29208,7 +29277,9 @@
     19.0,
     16.0
    ],
-   "rank": 71
+   "rank": 71,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4880",
@@ -29251,7 +29322,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.88,
    "season_avg_min": 19.5,
    "last10_avg_fp": 14.15,
@@ -29647,7 +29717,9 @@
     17.0,
     30.0
    ],
-   "rank": 72
+   "rank": 72,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2733",
@@ -29690,7 +29762,6 @@
    "hit40": 0.0,
    "prob30": 0.3084,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.45,
    "season_avg_min": 26.5,
    "last10_avg_fp": 16.3,
@@ -30086,7 +30157,9 @@
     12.0,
     12.5
    ],
-   "rank": 73
+   "rank": 73,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2125",
@@ -30130,7 +30203,6 @@
    "hit40": 0.0,
    "prob30": 0.2836,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.82,
    "season_avg_min": 23.5,
    "last10_avg_fp": 16.2,
@@ -30526,7 +30598,9 @@
     39.0,
     15.5
    ],
-   "rank": 74
+   "rank": 74,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2720",
@@ -30566,7 +30640,6 @@
    "hit40": 0.0,
    "prob30": 0.2836,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.77,
    "season_avg_min": 21.9,
    "last10_avg_fp": 13.8,
@@ -30962,7 +31035,9 @@
     6.0,
     11.0
    ],
-   "rank": 75
+   "rank": 75,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2259",
@@ -31005,7 +31080,6 @@
    "hit40": 0.0,
    "prob30": 0.2625,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 22.5,
    "season_avg_min": 32.1,
    "last10_avg_fp": 21.65,
@@ -31401,7 +31475,9 @@
     12.5,
     15.0
    ],
-   "rank": 76
+   "rank": 76,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1998",
@@ -31444,7 +31520,6 @@
    "hit40": 0.0,
    "prob30": 0.2443,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.73,
    "season_avg_min": 23.6,
    "last10_avg_fp": 19.05,
@@ -31840,7 +31915,9 @@
     20.5,
     21.5
    ],
-   "rank": 77
+   "rank": 77,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2482",
@@ -31886,7 +31963,6 @@
    "hit40": 0.0,
    "prob30": 0.2443,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.69,
    "season_avg_min": 15.8,
    "last10_avg_fp": 10.05,
@@ -32282,7 +32358,9 @@
     25.0,
     10.0
    ],
-   "rank": 78
+   "rank": 78,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1450",
@@ -32325,7 +32403,6 @@
    "hit40": 0.0,
    "prob30": 0.2285,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.57,
    "season_avg_min": 26.4,
    "last10_avg_fp": 17.3,
@@ -32721,7 +32798,9 @@
     23.0,
     24.5
    ],
-   "rank": 79
+   "rank": 79,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2749",
@@ -32761,7 +32840,6 @@
    "hit40": 0.0,
    "prob30": 0.2145,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.9,
    "season_avg_min": 14.9,
    "last10_avg_fp": 10.0,
@@ -33157,7 +33235,9 @@
     6.0,
     30.0
    ],
-   "rank": 80
+   "rank": 80,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2316",
@@ -33200,7 +33280,6 @@
    "hit40": 0.0,
    "prob30": 0.2022,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.53,
    "season_avg_min": 35.9,
    "last10_avg_fp": 20.4,
@@ -33596,7 +33675,9 @@
     13.5,
     17.5
    ],
-   "rank": 81
+   "rank": 81,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1994",
@@ -33636,7 +33717,6 @@
    "hit40": 0.0,
    "prob30": 0.2022,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.91,
    "season_avg_min": 20.4,
    "last10_avg_fp": 15.45,
@@ -34032,7 +34112,9 @@
     16.0,
     4.0
    ],
-   "rank": 82
+   "rank": 82,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2474",
@@ -34072,7 +34154,6 @@
    "hit40": 0.0,
    "prob30": 0.1912,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.0,
    "season_avg_min": 30.5,
    "last10_avg_fp": 20.4,
@@ -34468,7 +34549,9 @@
     19.5,
     20.0
    ],
-   "rank": 83
+   "rank": 83,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4888",
@@ -34511,7 +34594,6 @@
    "hit40": 0.0,
    "prob30": 0.1912,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.32,
    "season_avg_min": 22.4,
    "last10_avg_fp": 19.6,
@@ -34907,7 +34989,9 @@
     33.0,
     21.0
    ],
-   "rank": 84
+   "rank": 84,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2157",
@@ -34950,7 +35034,6 @@
    "hit40": 0.0556,
    "prob30": 0.1813,
    "prob40": 0.1813,
-   "small_sample": false,
    "season_avg_fp": 21.72,
    "season_avg_min": 32.5,
    "last10_avg_fp": 22.7,
@@ -35346,7 +35429,9 @@
     24.5,
     21.0
    ],
-   "rank": 85
+   "rank": 85,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1831",
@@ -35389,7 +35474,6 @@
    "hit40": 0.0,
    "prob30": 0.1813,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.64,
    "season_avg_min": 34.1,
    "last10_avg_fp": 20.8,
@@ -35785,7 +35869,9 @@
     17.0,
     37.5
    ],
-   "rank": 86
+   "rank": 86,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4754",
@@ -35831,7 +35917,6 @@
    "hit40": 0.0,
    "prob30": 0.1813,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.06,
    "season_avg_min": 30.9,
    "last10_avg_fp": 19.75,
@@ -36227,7 +36312,9 @@
     24.0,
     19.5
    ],
-   "rank": 87
+   "rank": 87,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1131",
@@ -36267,7 +36354,6 @@
    "hit40": 0.0,
    "prob30": 0.1813,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.31,
    "season_avg_min": 13.7,
    "last10_avg_fp": 10.6,
@@ -36663,7 +36749,9 @@
     11.0,
     4.0
    ],
-   "rank": 88
+   "rank": 88,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2152",
@@ -36706,7 +36794,6 @@
    "hit40": 0.0,
    "prob30": 0.1813,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.14,
    "season_avg_min": 22.7,
    "last10_avg_fp": 11.25,
@@ -37102,7 +37189,9 @@
     21.0,
     2.0
    ],
-   "rank": 89
+   "rank": 89,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1787",
@@ -37142,7 +37231,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.13,
    "season_avg_min": 28.1,
    "last10_avg_fp": 21.3,
@@ -37538,7 +37626,9 @@
     21.5,
     29.0
    ],
-   "rank": 90
+   "rank": 90,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2179",
@@ -37579,7 +37669,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.58,
    "season_avg_min": 28.5,
    "last10_avg_fp": 21.65,
@@ -37975,7 +38064,9 @@
     17.5,
     26.0
    ],
-   "rank": 91
+   "rank": 91,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1707",
@@ -38016,7 +38107,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.66,
    "season_avg_min": 20.2,
    "last10_avg_fp": 16.9,
@@ -38412,7 +38502,9 @@
     5.0,
     20.0
    ],
-   "rank": 92
+   "rank": 92,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1595",
@@ -38452,7 +38544,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.03,
    "season_avg_min": 26.2,
    "last10_avg_fp": 16.85,
@@ -38848,7 +38939,9 @@
     17.0,
     10.5
    ],
-   "rank": 93
+   "rank": 93,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2143",
@@ -38894,7 +38987,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.68,
    "season_avg_min": 34.5,
    "last10_avg_fp": 20.35,
@@ -39290,7 +39382,9 @@
     20.5,
     20.5
    ],
-   "rank": 94
+   "rank": 94,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2617",
@@ -39333,7 +39427,6 @@
    "hit40": 0.0,
    "prob30": 0.1724,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.05,
    "season_avg_min": 14.5,
    "last10_avg_fp": 11.4,
@@ -39729,7 +39822,9 @@
     5.0,
     6.0
    ],
-   "rank": 95
+   "rank": 95,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2581",
@@ -39775,7 +39870,6 @@
    "hit40": 0.05,
    "prob30": 0.1643,
    "prob40": 0.1643,
-   "small_sample": false,
    "season_avg_fp": 12.13,
    "season_avg_min": 19.7,
    "last10_avg_fp": 16.35,
@@ -40171,7 +40265,9 @@
     19.0,
     17.0
    ],
-   "rank": 96
+   "rank": 96,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1945",
@@ -40212,7 +40308,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.45,
    "season_avg_min": 34.1,
    "last10_avg_fp": 21.75,
@@ -40608,7 +40703,9 @@
     28.5,
     19.5
    ],
-   "rank": 97
+   "rank": 97,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2714",
@@ -40652,7 +40749,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.41,
    "season_avg_min": 33.7,
    "last10_avg_fp": 20.75,
@@ -41048,7 +41144,9 @@
     17.0,
     25.5
    ],
-   "rank": 98
+   "rank": 98,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1350",
@@ -41088,7 +41186,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.69,
    "season_avg_min": 29.5,
    "last10_avg_fp": 18.8,
@@ -41484,7 +41581,9 @@
     24.5,
     24.5
    ],
-   "rank": 99
+   "rank": 99,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1433",
@@ -41527,7 +41626,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.18,
    "season_avg_min": 33.3,
    "last10_avg_fp": 19.15,
@@ -41923,7 +42021,9 @@
     10.5,
     26.0
    ],
-   "rank": 100
+   "rank": 100,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1535",
@@ -41966,7 +42066,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.02,
    "season_avg_min": 33.6,
    "last10_avg_fp": 22.25,
@@ -42362,7 +42461,9 @@
     21.0,
     21.0
    ],
-   "rank": 101
+   "rank": 101,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1883",
@@ -42402,7 +42503,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.18,
    "season_avg_min": 32.5,
    "last10_avg_fp": 17.95,
@@ -42798,7 +42898,9 @@
     22.5,
     18.5
    ],
-   "rank": 102
+   "rank": 102,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1716",
@@ -42841,7 +42943,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 21.67,
    "season_avg_min": 32.0,
    "last10_avg_fp": 19.95,
@@ -43237,7 +43338,9 @@
     27.5,
     25.5
    ],
-   "rank": 103
+   "rank": 103,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4751",
@@ -43280,7 +43383,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.13,
    "season_avg_min": 22.0,
    "last10_avg_fp": 18.9,
@@ -43676,7 +43778,9 @@
     12.0,
     24.0
    ],
-   "rank": 104
+   "rank": 104,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2146",
@@ -43722,7 +43826,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.57,
    "season_avg_min": 30.9,
    "last10_avg_fp": 19.5,
@@ -44118,7 +44221,9 @@
     39.0,
     19.5
    ],
-   "rank": 105
+   "rank": 105,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2574",
@@ -44164,7 +44269,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 20.17,
    "season_avg_min": 32.8,
    "last10_avg_fp": 21.05,
@@ -44560,7 +44664,9 @@
     19.0,
     10.5
    ],
-   "rank": 106
+   "rank": 106,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1934",
@@ -44600,7 +44706,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.89,
    "season_avg_min": 26.3,
    "last10_avg_fp": 20.55,
@@ -44996,7 +45101,9 @@
     20.0,
     14.0
    ],
-   "rank": 107
+   "rank": 107,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4882",
@@ -45039,7 +45146,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.43,
    "season_avg_min": 31.3,
    "last10_avg_fp": 19.0,
@@ -45435,7 +45541,9 @@
     25.5,
     28.5
    ],
-   "rank": 108
+   "rank": 108,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4883",
@@ -45478,7 +45586,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.35,
    "season_avg_min": 23.3,
    "last10_avg_fp": 18.8,
@@ -45874,7 +45981,9 @@
     10.5,
     17.5
    ],
-   "rank": 109
+   "rank": 109,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1265",
@@ -45917,7 +46026,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.09,
    "season_avg_min": 28.1,
    "last10_avg_fp": 19.35,
@@ -46313,7 +46421,9 @@
     14.5,
     11.0
    ],
-   "rank": 110
+   "rank": 110,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4747",
@@ -46353,7 +46463,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.22,
    "season_avg_min": 18.0,
    "last10_avg_fp": 15.25,
@@ -46749,7 +46858,9 @@
     19.0,
     33.5
    ],
-   "rank": 111
+   "rank": 111,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2302",
@@ -46789,7 +46900,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.88,
    "season_avg_min": 23.6,
    "last10_avg_fp": 17.8,
@@ -47185,7 +47295,9 @@
     8.0,
     9.0
    ],
-   "rank": 112
+   "rank": 112,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1178",
@@ -47225,7 +47337,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.81,
    "season_avg_min": 24.2,
    "last10_avg_fp": 17.3,
@@ -47621,7 +47732,9 @@
     8.0,
     33.0
    ],
-   "rank": 113
+   "rank": 113,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2055",
@@ -47667,7 +47780,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.21,
    "season_avg_min": 31.4,
    "last10_avg_fp": 18.85,
@@ -48063,7 +48175,9 @@
     14.5,
     13.5
    ],
-   "rank": 114
+   "rank": 114,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2764",
@@ -48106,7 +48220,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.69,
    "season_avg_min": 23.4,
    "last10_avg_fp": 12.65,
@@ -48502,7 +48615,9 @@
     12.0,
     27.5
    ],
-   "rank": 115
+   "rank": 115,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1809",
@@ -48545,7 +48660,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.17,
    "season_avg_min": 25.6,
    "last10_avg_fp": 14.1,
@@ -48941,7 +49055,9 @@
     22.5,
     10.0
    ],
-   "rank": 116
+   "rank": 116,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2422",
@@ -48984,7 +49100,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.43,
    "season_avg_min": 25.0,
    "last10_avg_fp": 15.05,
@@ -49380,7 +49495,9 @@
     5.0,
     20.0
    ],
-   "rank": 117
+   "rank": 117,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2131",
@@ -49423,7 +49540,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.26,
    "season_avg_min": 30.4,
    "last10_avg_fp": 18.15,
@@ -49819,7 +49935,9 @@
     9.0,
     24.5
    ],
-   "rank": 118
+   "rank": 118,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2776",
@@ -49862,7 +49980,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.17,
    "season_avg_min": 31.0,
    "last10_avg_fp": 16.05,
@@ -50258,7 +50375,9 @@
     8.0,
     18.0
    ],
-   "rank": 119
+   "rank": 119,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1941",
@@ -50302,7 +50421,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.32,
    "season_avg_min": 27.0,
    "last10_avg_fp": 13.65,
@@ -50698,7 +50816,9 @@
     12.0,
     14.0
    ],
-   "rank": 120
+   "rank": 120,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2258",
@@ -50742,7 +50862,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.2,
    "season_avg_min": 28.5,
    "last10_avg_fp": 16.5,
@@ -51138,7 +51257,9 @@
     10.5,
     14.0
    ],
-   "rank": 121
+   "rank": 121,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4768",
@@ -51184,7 +51305,6 @@
    "hit40": 0.0,
    "prob30": 0.1643,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.38,
    "season_avg_min": 20.1,
    "last10_avg_fp": 11.35,
@@ -51580,7 +51700,9 @@
     6.0,
     2.0
    ],
-   "rank": 122
+   "rank": 122,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2285",
@@ -51624,7 +51746,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.43,
    "season_avg_min": 33.1,
    "last10_avg_fp": 21.35,
@@ -52020,7 +52141,9 @@
     27.0,
     16.0
    ],
-   "rank": 123
+   "rank": 123,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1444",
@@ -52063,7 +52186,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 19.06,
    "season_avg_min": 30.0,
    "last10_avg_fp": 19.0,
@@ -52459,7 +52581,9 @@
     19.5,
     29.0
    ],
-   "rank": 124
+   "rank": 124,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1718",
@@ -52499,7 +52623,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.63,
    "season_avg_min": 25.4,
    "last10_avg_fp": 18.6,
@@ -52895,7 +53018,9 @@
     13.5,
     23.0
    ],
-   "rank": 125
+   "rank": 125,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2020",
@@ -52938,7 +53063,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.47,
    "season_avg_min": 30.4,
    "last10_avg_fp": 18.2,
@@ -53334,7 +53458,9 @@
     23.0,
     17.0
    ],
-   "rank": 126
+   "rank": 126,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2835",
@@ -53377,7 +53503,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.4,
    "season_avg_min": 28.8,
    "last10_avg_fp": 19.5,
@@ -53773,7 +53898,9 @@
     26.5,
     18.5
    ],
-   "rank": 127
+   "rank": 127,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4758",
@@ -53816,7 +53943,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.09,
    "season_avg_min": 30.7,
    "last10_avg_fp": 17.7,
@@ -54212,7 +54338,9 @@
     24.5,
     25.0
    ],
-   "rank": 128
+   "rank": 128,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1972",
@@ -54255,7 +54383,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.24,
    "season_avg_min": 23.2,
    "last10_avg_fp": 15.7,
@@ -54651,7 +54778,9 @@
     23.0,
     15.0
    ],
-   "rank": 129
+   "rank": 129,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4755",
@@ -54694,7 +54823,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.97,
    "season_avg_min": 23.9,
    "last10_avg_fp": 16.95,
@@ -55090,7 +55218,9 @@
     22.0,
     18.0
    ],
-   "rank": 130
+   "rank": 130,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2564",
@@ -55133,7 +55263,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.97,
    "season_avg_min": 32.8,
    "last10_avg_fp": 16.95,
@@ -55529,7 +55658,9 @@
     15.5,
     22.0
    ],
-   "rank": 131
+   "rank": 131,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1801",
@@ -55572,7 +55703,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.44,
    "season_avg_min": 20.8,
    "last10_avg_fp": 13.95,
@@ -55968,7 +56098,9 @@
     20.5,
     15.5
    ],
-   "rank": 132
+   "rank": 132,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2457",
@@ -56012,7 +56144,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.29,
    "season_avg_min": 33.4,
    "last10_avg_fp": 20.05,
@@ -56408,7 +56539,9 @@
     17.0,
     8.5
    ],
-   "rank": 133
+   "rank": 133,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2454",
@@ -56451,7 +56584,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.31,
    "season_avg_min": 27.7,
    "last10_avg_fp": 15.55,
@@ -56847,7 +56979,9 @@
     12.0,
     21.5
    ],
-   "rank": 134
+   "rank": 134,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1697",
@@ -56887,7 +57021,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.79,
    "season_avg_min": 25.0,
    "last10_avg_fp": 17.75,
@@ -57283,7 +57416,9 @@
     10.5,
     13.0
    ],
-   "rank": 135
+   "rank": 135,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2028",
@@ -57326,7 +57461,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.2,
    "season_avg_min": 22.0,
    "last10_avg_fp": 15.4,
@@ -57722,7 +57856,9 @@
     29.0,
     11.0
    ],
-   "rank": 136
+   "rank": 136,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2128",
@@ -57765,7 +57901,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.07,
    "season_avg_min": 25.9,
    "last10_avg_fp": 18.7,
@@ -58161,7 +58296,9 @@
     15.5,
     22.5
    ],
-   "rank": 137
+   "rank": 137,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1799",
@@ -58204,7 +58341,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 16.07,
    "season_avg_min": 28.0,
    "last10_avg_fp": 17.0,
@@ -58600,7 +58736,9 @@
     20.0,
     28.0
    ],
-   "rank": 138
+   "rank": 138,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2711",
@@ -58643,7 +58781,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.06,
    "season_avg_min": 29.7,
    "last10_avg_fp": 16.1,
@@ -59039,7 +59176,9 @@
     13.0,
     28.0
    ],
-   "rank": 139
+   "rank": 139,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1604",
@@ -59082,7 +59221,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.97,
    "season_avg_min": 25.2,
    "last10_avg_fp": 16.95,
@@ -59478,7 +59616,9 @@
     20.0,
     17.5
    ],
-   "rank": 140
+   "rank": 140,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2772",
@@ -59524,7 +59664,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.65,
    "season_avg_min": 28.9,
    "last10_avg_fp": 16.6,
@@ -59920,7 +60059,9 @@
     21.5,
     11.0
    ],
-   "rank": 141
+   "rank": 141,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2007",
@@ -59961,7 +60102,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.05,
    "season_avg_min": 32.3,
    "last10_avg_fp": 19.05,
@@ -60357,7 +60497,9 @@
     25.5,
     15.5
    ],
-   "rank": 142
+   "rank": 142,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1830",
@@ -60400,7 +60542,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.07,
    "season_avg_min": 29.7,
    "last10_avg_fp": 17.95,
@@ -60796,7 +60937,9 @@
     16.0,
     19.0
    ],
-   "rank": 143
+   "rank": 143,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2145",
@@ -60842,7 +60985,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.02,
    "season_avg_min": 20.2,
    "last10_avg_fp": 16.65,
@@ -61238,7 +61380,9 @@
     17.0,
     13.5
    ],
-   "rank": 144
+   "rank": 144,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1717",
@@ -61279,7 +61423,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.53,
    "season_avg_min": 30.1,
    "last10_avg_fp": 18.0,
@@ -61675,7 +61818,9 @@
     17.0,
     19.5
    ],
-   "rank": 145
+   "rank": 145,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2752",
@@ -61721,7 +61866,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.96,
    "season_avg_min": 23.7,
    "last10_avg_fp": 18.25,
@@ -62117,7 +62261,9 @@
     16.0,
     17.0
    ],
-   "rank": 146
+   "rank": 146,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2265",
@@ -62157,7 +62303,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.37,
    "season_avg_min": 17.1,
    "last10_avg_fp": 14.95,
@@ -62553,7 +62698,9 @@
     22.5,
     13.5
    ],
-   "rank": 147
+   "rank": 147,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2494",
@@ -62599,7 +62746,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.91,
    "season_avg_min": 27.8,
    "last10_avg_fp": 15.55,
@@ -62995,7 +63141,9 @@
     24.0,
     10.0
    ],
-   "rank": 148
+   "rank": 148,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2463",
@@ -63036,7 +63184,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.83,
    "season_avg_min": 25.5,
    "last10_avg_fp": 16.85,
@@ -63432,7 +63579,9 @@
     29.0,
     12.0
    ],
-   "rank": 149
+   "rank": 149,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2029",
@@ -63477,7 +63626,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.74,
    "season_avg_min": 30.5,
    "last10_avg_fp": 15.9,
@@ -63873,7 +64021,9 @@
     13.0,
     24.5
    ],
-   "rank": 150
+   "rank": 150,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1975",
@@ -63919,7 +64069,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.5,
    "season_avg_min": 28.2,
    "last10_avg_fp": 16.2,
@@ -64315,7 +64464,9 @@
     22.0,
     21.0
    ],
-   "rank": 151
+   "rank": 151,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2303",
@@ -64358,7 +64509,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.63,
    "season_avg_min": 16.2,
    "last10_avg_fp": 14.15,
@@ -64754,7 +64904,9 @@
     21.5,
     26.0
    ],
-   "rank": 152
+   "rank": 152,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2306",
@@ -64797,7 +64949,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.34,
    "season_avg_min": 31.6,
    "last10_avg_fp": 16.35,
@@ -65193,7 +65344,9 @@
     22.0,
     18.0
    ],
-   "rank": 153
+   "rank": 153,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1602",
@@ -65234,7 +65387,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.06,
    "season_avg_min": 14.0,
    "last10_avg_fp": 12.06,
@@ -65593,7 +65745,9 @@
     11.0,
     22.0
    ],
-   "rank": 154
+   "rank": 154,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2613",
@@ -65639,7 +65793,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.98,
    "season_avg_min": 30.7,
    "last10_avg_fp": 16.45,
@@ -66035,7 +66188,9 @@
     21.0,
     27.0
    ],
-   "rank": 155
+   "rank": 155,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2492",
@@ -66078,7 +66233,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 16.2,
    "season_avg_min": 18.2,
    "last10_avg_fp": 16.2,
@@ -66289,7 +66443,9 @@
     23.0,
     22.0
    ],
-   "rank": 156
+   "rank": 156,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2461",
@@ -66332,7 +66488,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.42,
    "season_avg_min": 32.7,
    "last10_avg_fp": 16.95,
@@ -66728,7 +66883,9 @@
     10.0,
     25.0
    ],
-   "rank": 157
+   "rank": 157,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2091",
@@ -66774,7 +66931,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.59,
    "season_avg_min": 29.6,
    "last10_avg_fp": 15.05,
@@ -67170,7 +67326,9 @@
     19.5,
     13.0
    ],
-   "rank": 158
+   "rank": 158,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2620",
@@ -67213,7 +67371,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.89,
    "season_avg_min": 24.7,
    "last10_avg_fp": 15.3,
@@ -67609,7 +67766,9 @@
     17.5,
     17.0
    ],
-   "rank": 159
+   "rank": 159,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1946",
@@ -67652,7 +67811,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.39,
    "season_avg_min": 21.7,
    "last10_avg_fp": 16.5,
@@ -68048,7 +68206,9 @@
     10.0,
     14.5
    ],
-   "rank": 160
+   "rank": 160,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1081",
@@ -68094,7 +68254,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.55,
    "season_avg_min": 24.9,
    "last10_avg_fp": 15.95,
@@ -68490,7 +68649,9 @@
     21.0,
     14.5
    ],
-   "rank": 161
+   "rank": 161,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1997",
@@ -68530,7 +68691,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.86,
    "season_avg_min": 22.7,
    "last10_avg_fp": 13.65,
@@ -68926,7 +69086,9 @@
     4.0,
     14.5
    ],
-   "rank": 162
+   "rank": 162,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1328",
@@ -68966,7 +69128,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 10.92,
    "season_avg_min": 16.2,
    "last10_avg_fp": 10.92,
@@ -69214,7 +69375,9 @@
     7.0,
     15.5
    ],
-   "rank": 163
+   "rank": 163,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4868",
@@ -69257,7 +69420,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.53,
    "season_avg_min": 16.3,
    "last10_avg_fp": 12.25,
@@ -69653,7 +69815,9 @@
     12.0,
     11.0
    ],
-   "rank": 164
+   "rank": 164,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1526",
@@ -69697,7 +69861,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 18.28,
    "season_avg_min": 32.9,
    "last10_avg_fp": 17.85,
@@ -70093,7 +70256,9 @@
     11.5,
     19.0
    ],
-   "rank": 165
+   "rank": 165,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1907",
@@ -70137,7 +70302,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.57,
    "season_avg_min": 20.0,
    "last10_avg_fp": 11.7,
@@ -70533,7 +70697,9 @@
     5.0,
     11.0
    ],
-   "rank": 166
+   "rank": 166,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2305",
@@ -70574,7 +70740,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.38,
    "season_avg_min": 28.8,
    "last10_avg_fp": 15.1,
@@ -70970,7 +71135,9 @@
     20.0,
     8.5
    ],
-   "rank": 167
+   "rank": 167,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4871",
@@ -71013,7 +71180,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.79,
    "season_avg_min": 24.4,
    "last10_avg_fp": 12.65,
@@ -71409,7 +71575,9 @@
     12.0,
     24.5
    ],
-   "rank": 168
+   "rank": 168,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4928",
@@ -71452,7 +71620,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.5,
    "season_avg_min": 9.9,
    "last10_avg_fp": 6.5,
@@ -71737,7 +71904,9 @@
     5.0,
     15.0
    ],
-   "rank": 169
+   "rank": 169,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2040",
@@ -71780,7 +71949,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 15.71,
    "season_avg_min": 26.7,
    "last10_avg_fp": 15.71,
@@ -72065,7 +72233,9 @@
     13.5,
     9.0
    ],
-   "rank": 170
+   "rank": 170,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2447",
@@ -72109,7 +72279,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.14,
    "season_avg_min": 23.8,
    "last10_avg_fp": 15.2,
@@ -72505,7 +72674,9 @@
     8.0,
     24.5
    ],
-   "rank": 171
+   "rank": 171,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1736",
@@ -72548,7 +72719,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.62,
    "season_avg_min": 28.1,
    "last10_avg_fp": 13.0,
@@ -72944,7 +73114,9 @@
     13.5,
     25.5
    ],
-   "rank": 172
+   "rank": 172,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2587",
@@ -72990,7 +73162,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.45,
    "season_avg_min": 16.8,
    "last10_avg_fp": 10.95,
@@ -73386,7 +73557,9 @@
     20.0,
     10.5
    ],
-   "rank": 173
+   "rank": 173,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2309",
@@ -73430,7 +73603,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.97,
    "season_avg_min": 27.4,
    "last10_avg_fp": 15.1,
@@ -73826,7 +73998,9 @@
     15.5,
     14.5
    ],
-   "rank": 174
+   "rank": 174,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2142",
@@ -73869,7 +74043,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.86,
    "season_avg_min": 27.9,
    "last10_avg_fp": 14.75,
@@ -74265,7 +74438,9 @@
     11.5,
     15.0
    ],
-   "rank": 175
+   "rank": 175,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2050",
@@ -74308,7 +74483,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.26,
    "season_avg_min": 34.1,
    "last10_avg_fp": 15.9,
@@ -74704,7 +74878,9 @@
     8.5,
     9.0
    ],
-   "rank": 176
+   "rank": 176,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2095",
@@ -74748,7 +74924,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.29,
    "season_avg_min": 25.4,
    "last10_avg_fp": 12.2,
@@ -75144,7 +75319,9 @@
     17.5,
     6.0
    ],
-   "rank": 177
+   "rank": 177,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2583",
@@ -75190,7 +75367,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.6,
    "season_avg_min": 27.5,
    "last10_avg_fp": 14.8,
@@ -75586,7 +75762,9 @@
     25.5,
     8.0
    ],
-   "rank": 178
+   "rank": 178,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2053",
@@ -75629,7 +75807,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.29,
    "season_avg_min": 23.6,
    "last10_avg_fp": 14.6,
@@ -76025,7 +76202,9 @@
     19.0,
     28.0
    ],
-   "rank": 179
+   "rank": 179,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1899",
@@ -76069,7 +76248,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.23,
    "season_avg_min": 27.7,
    "last10_avg_fp": 13.4,
@@ -76465,7 +76643,9 @@
     14.5,
     14.5
    ],
-   "rank": 180
+   "rank": 180,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2444",
@@ -76509,7 +76689,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.52,
    "season_avg_min": 25.9,
    "last10_avg_fp": 13.55,
@@ -76905,7 +77084,9 @@
     13.0,
     9.0
    ],
-   "rank": 181
+   "rank": 181,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2139",
@@ -76949,7 +77130,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.09,
    "season_avg_min": 23.6,
    "last10_avg_fp": 12.3,
@@ -77345,7 +77525,9 @@
     23.0,
     20.0
    ],
-   "rank": 182
+   "rank": 182,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2737",
@@ -77386,7 +77568,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.74,
    "season_avg_min": 24.1,
    "last10_avg_fp": 13.6,
@@ -77782,7 +77963,9 @@
     7.0,
     7.0
    ],
-   "rank": 183
+   "rank": 183,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1691",
@@ -77825,7 +78008,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.4,
    "season_avg_min": 25.2,
    "last10_avg_fp": 12.7,
@@ -78221,7 +78403,9 @@
     9.0,
     9.5
    ],
-   "rank": 184
+   "rank": 184,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2716",
@@ -78267,7 +78451,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.0,
    "season_avg_min": 24.2,
    "last10_avg_fp": 14.5,
@@ -78663,7 +78846,9 @@
     13.0,
     14.0
    ],
-   "rank": 185
+   "rank": 185,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1585",
@@ -78706,7 +78891,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.74,
    "season_avg_min": 28.7,
    "last10_avg_fp": 13.55,
@@ -79102,7 +79286,9 @@
     13.0,
     4.0
    ],
-   "rank": 186
+   "rank": 186,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2012",
@@ -79145,7 +79331,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.21,
    "season_avg_min": 22.4,
    "last10_avg_fp": 13.3,
@@ -79541,7 +79726,9 @@
     9.0,
     4.5
    ],
-   "rank": 187
+   "rank": 187,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2456",
@@ -79584,7 +79771,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.71,
    "season_avg_min": 31.1,
    "last10_avg_fp": 14.55,
@@ -79980,7 +80166,9 @@
     15.5,
     17.0
    ],
-   "rank": 188
+   "rank": 188,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4889",
@@ -80023,7 +80211,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.73,
    "season_avg_min": 19.7,
    "last10_avg_fp": 11.35,
@@ -80419,7 +80606,9 @@
     15.0,
     8.0
    ],
-   "rank": 189
+   "rank": 189,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1792",
@@ -80465,7 +80654,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.57,
    "season_avg_min": 29.1,
    "last10_avg_fp": 12.9,
@@ -80861,7 +81049,9 @@
     14.0,
     11.0
    ],
-   "rank": 190
+   "rank": 190,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2144",
@@ -80905,7 +81095,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.5,
    "season_avg_min": 28.2,
    "last10_avg_fp": 13.1,
@@ -81301,7 +81490,9 @@
     10.5,
     13.0
    ],
-   "rank": 191
+   "rank": 191,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2488",
@@ -81344,7 +81535,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.61,
    "season_avg_min": 19.1,
    "last10_avg_fp": 11.25,
@@ -81740,7 +81930,9 @@
     3.0,
     20.0
    ],
-   "rank": 192
+   "rank": 192,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2771",
@@ -81780,7 +81972,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.61,
    "season_avg_min": 23.9,
    "last10_avg_fp": 13.45,
@@ -82176,7 +82367,9 @@
     15.0,
     6.0
    ],
-   "rank": 193
+   "rank": 193,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1959",
@@ -82220,7 +82413,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.69,
    "season_avg_min": 27.0,
    "last10_avg_fp": 15.7,
@@ -82616,7 +82808,9 @@
     11.0,
     18.0
    ],
-   "rank": 194
+   "rank": 194,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2571",
@@ -82659,7 +82853,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.86,
    "season_avg_min": 22.0,
    "last10_avg_fp": 12.9,
@@ -83055,7 +83248,9 @@
     13.5,
     14.0
    ],
-   "rank": 195
+   "rank": 195,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2464",
@@ -83099,7 +83294,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.09,
    "season_avg_min": 14.2,
    "last10_avg_fp": 8.7,
@@ -83495,7 +83689,9 @@
     15.0,
     23.5
    ],
-   "rank": 196
+   "rank": 196,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2766",
@@ -83538,7 +83734,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.75,
    "season_avg_min": 10.5,
    "last10_avg_fp": 9.6,
@@ -83934,7 +84129,9 @@
     8.5,
     4.0
    ],
-   "rank": 197
+   "rank": 197,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1887",
@@ -83974,7 +84171,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.97,
    "season_avg_min": 17.7,
    "last10_avg_fp": 12.3,
@@ -84370,7 +84566,9 @@
     14.5,
     11.0
    ],
-   "rank": 198
+   "rank": 198,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1257",
@@ -84413,7 +84611,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.64,
    "season_avg_min": 16.8,
    "last10_avg_fp": 11.15,
@@ -84809,7 +85006,9 @@
     11.0,
     13.0
    ],
-   "rank": 199
+   "rank": 199,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2017",
@@ -84853,7 +85052,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.89,
    "season_avg_min": 23.9,
    "last10_avg_fp": 14.35,
@@ -85249,7 +85447,9 @@
     15.0,
     7.0
    ],
-   "rank": 200
+   "rank": 200,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2753",
@@ -85293,7 +85493,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.39,
    "season_avg_min": 26.2,
    "last10_avg_fp": 12.65,
@@ -85689,7 +85888,9 @@
     7.0,
     15.0
    ],
-   "rank": 201
+   "rank": 201,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4761",
@@ -85729,7 +85930,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.95,
    "season_avg_min": 18.8,
    "last10_avg_fp": 10.75,
@@ -86125,7 +86325,9 @@
     11.5,
     19.5
    ],
-   "rank": 202
+   "rank": 202,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2299",
@@ -86171,7 +86373,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.62,
    "season_avg_min": 25.3,
    "last10_avg_fp": 12.5,
@@ -86567,7 +86768,9 @@
     8.5,
     13.5
    ],
-   "rank": 203
+   "rank": 203,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2723",
@@ -86611,7 +86814,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 14.5,
    "season_avg_min": 31.1,
    "last10_avg_fp": 13.3,
@@ -87007,7 +87209,9 @@
     12.5,
     7.5
    ],
-   "rank": 204
+   "rank": 204,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4885",
@@ -87050,7 +87254,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.82,
    "season_avg_min": 18.0,
    "last10_avg_fp": 9.45,
@@ -87446,7 +87649,9 @@
     10.0,
     8.0
    ],
-   "rank": 205
+   "rank": 205,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2622",
@@ -87492,7 +87697,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.59,
    "season_avg_min": 25.7,
    "last10_avg_fp": 12.7,
@@ -87888,7 +88092,9 @@
     6.0,
     9.0
    ],
-   "rank": 206
+   "rank": 206,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2233",
@@ -87934,7 +88140,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.42,
    "season_avg_min": 24.0,
    "last10_avg_fp": 12.65,
@@ -88330,7 +88535,9 @@
     7.5,
     10.0
    ],
-   "rank": 207
+   "rank": 207,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2286",
@@ -88374,7 +88581,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.9,
    "season_avg_min": 25.5,
    "last10_avg_fp": 12.1,
@@ -88770,7 +88976,9 @@
     12.0,
     9.0
    ],
-   "rank": 208
+   "rank": 208,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2713",
@@ -88813,7 +89021,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.43,
    "season_avg_min": 27.9,
    "last10_avg_fp": 13.4,
@@ -89209,7 +89416,9 @@
     15.0,
     11.0
    ],
-   "rank": 209
+   "rank": 209,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1589",
@@ -89252,7 +89461,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.1,
    "season_avg_min": 18.9,
    "last10_avg_fp": 11.45,
@@ -89648,7 +89856,9 @@
     13.0,
     15.0
    ],
-   "rank": 210
+   "rank": 210,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4744",
@@ -89691,7 +89901,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.53,
    "season_avg_min": 22.8,
    "last10_avg_fp": 11.85,
@@ -90087,7 +90296,9 @@
     12.0,
     9.0
    ],
-   "rank": 211
+   "rank": 211,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2059",
@@ -90133,7 +90344,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.07,
    "season_avg_min": 19.2,
    "last10_avg_fp": 11.5,
@@ -90529,7 +90739,9 @@
     13.0,
     3.0
    ],
-   "rank": 212
+   "rank": 212,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2341",
@@ -90573,7 +90785,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.71,
    "season_avg_min": 20.8,
    "last10_avg_fp": 13.5,
@@ -90969,7 +91180,9 @@
     1.0,
     17.0
    ],
-   "rank": 213
+   "rank": 213,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4895",
@@ -91015,7 +91228,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.34,
    "season_avg_min": 22.8,
    "last10_avg_fp": 12.95,
@@ -91411,7 +91623,9 @@
     14.0,
     8.0
    ],
-   "rank": 214
+   "rank": 214,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2010",
@@ -91451,7 +91665,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.39,
    "season_avg_min": 15.2,
    "last10_avg_fp": 11.9,
@@ -91847,7 +92060,9 @@
     17.0,
     6.5
    ],
-   "rank": 215
+   "rank": 215,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1950",
@@ -91887,7 +92102,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.25,
    "season_avg_min": 16.6,
    "last10_avg_fp": 12.15,
@@ -92283,7 +92497,9 @@
     9.0,
     15.0
    ],
-   "rank": 216
+   "rank": 216,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1082",
@@ -92326,7 +92542,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.06,
    "season_avg_min": 25.7,
    "last10_avg_fp": 11.95,
@@ -92722,7 +92937,9 @@
     7.0,
     14.0
    ],
-   "rank": 217
+   "rank": 217,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1640",
@@ -92765,7 +92982,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.17,
    "season_avg_min": 19.6,
    "last10_avg_fp": 11.8,
@@ -93161,7 +93377,9 @@
     19.0,
     6.0
    ],
-   "rank": 218
+   "rank": 218,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2768",
@@ -93205,7 +93423,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.72,
    "season_avg_min": 28.0,
    "last10_avg_fp": 11.8,
@@ -93601,7 +93818,9 @@
     7.0,
     4.0
    ],
-   "rank": 219
+   "rank": 219,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1872",
@@ -93642,7 +93861,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.8,
    "season_avg_min": 29.4,
    "last10_avg_fp": 13.45,
@@ -94038,7 +94256,9 @@
     18.0,
     18.5
    ],
-   "rank": 220
+   "rank": 220,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2521",
@@ -94081,7 +94301,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.05,
    "season_avg_min": 21.0,
    "last10_avg_fp": 12.2,
@@ -94477,7 +94696,9 @@
     9.0,
     17.0
    ],
-   "rank": 221
+   "rank": 221,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1779",
@@ -94520,7 +94741,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.33,
    "season_avg_min": 16.7,
    "last10_avg_fp": 9.35,
@@ -94916,7 +95136,9 @@
     7.5,
     15.0
    ],
-   "rank": 222
+   "rank": 222,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2719",
@@ -94959,7 +95181,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.71,
    "season_avg_min": 19.6,
    "last10_avg_fp": 11.45,
@@ -95355,7 +95576,9 @@
     13.0,
     11.0
    ],
-   "rank": 223
+   "rank": 223,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2296",
@@ -95398,7 +95621,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.61,
    "season_avg_min": 21.8,
    "last10_avg_fp": 11.35,
@@ -95794,7 +96016,9 @@
     17.0,
     13.0
    ],
-   "rank": 224
+   "rank": 224,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2867",
@@ -95840,7 +96064,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.44,
    "season_avg_min": 11.8,
    "last10_avg_fp": 7.44,
@@ -96199,7 +96422,9 @@
     13.0,
     2.5
    ],
-   "rank": 225
+   "rank": 225,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2159",
@@ -96242,7 +96467,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.71,
    "season_avg_min": 18.5,
    "last10_avg_fp": 10.65,
@@ -96638,7 +96862,9 @@
     11.0,
     6.0
    ],
-   "rank": 226
+   "rank": 226,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4777",
@@ -96678,7 +96904,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.84,
    "season_avg_min": 17.9,
    "last10_avg_fp": 11.65,
@@ -97074,7 +97299,9 @@
     15.0,
     12.0
    ],
-   "rank": 227
+   "rank": 227,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4753",
@@ -97117,7 +97344,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.32,
    "season_avg_min": 13.2,
    "last10_avg_fp": 8.25,
@@ -97513,7 +97739,9 @@
     17.5,
     12.0
    ],
-   "rank": 228
+   "rank": 228,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2329",
@@ -97556,7 +97784,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.75,
    "season_avg_min": 21.1,
    "last10_avg_fp": 11.15,
@@ -97952,7 +98179,9 @@
     8.0,
     16.0
    ],
-   "rank": 229
+   "rank": 229,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1200",
@@ -97993,7 +98222,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.94,
    "season_avg_min": 9.9,
    "last10_avg_fp": 7.94,
@@ -98352,7 +98580,9 @@
     10.0,
     3.0
    ],
-   "rank": 230
+   "rank": 230,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2397",
@@ -98393,7 +98623,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.0,
    "season_avg_min": 15.7,
    "last10_avg_fp": 10.15,
@@ -98789,7 +99018,9 @@
     12.0,
     12.0
    ],
-   "rank": 231
+   "rank": 231,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2836",
@@ -98832,7 +99063,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.31,
    "season_avg_min": 16.3,
    "last10_avg_fp": 10.05,
@@ -99228,7 +99458,9 @@
     10.5,
     10.0
    ],
-   "rank": 232
+   "rank": 232,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2718",
@@ -99268,7 +99500,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.32,
    "season_avg_min": 19.9,
    "last10_avg_fp": 12.1,
@@ -99664,7 +99895,9 @@
     7.5,
     8.0
    ],
-   "rank": 233
+   "rank": 233,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2724",
@@ -99705,7 +99938,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.56,
    "season_avg_min": 15.6,
    "last10_avg_fp": 8.15,
@@ -100101,7 +100333,9 @@
     16.5,
     5.0
    ],
-   "rank": 234
+   "rank": 234,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1486",
@@ -100141,7 +100375,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.65,
    "season_avg_min": 12.9,
    "last10_avg_fp": 8.05,
@@ -100537,7 +100770,9 @@
     7.0,
     3.0
    ],
-   "rank": 235
+   "rank": 235,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2325",
@@ -100578,7 +100813,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.25,
    "season_avg_min": 18.9,
    "last10_avg_fp": 10.25,
@@ -100974,7 +101208,9 @@
     16.0,
     8.0
    ],
-   "rank": 236
+   "rank": 236,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2468",
@@ -101018,7 +101254,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.5,
    "season_avg_min": 17.5,
    "last10_avg_fp": 8.1,
@@ -101414,7 +101649,9 @@
     18.0,
     7.0
    ],
-   "rank": 237
+   "rank": 237,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4876",
@@ -101457,7 +101694,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.41,
    "season_avg_min": 22.7,
    "last10_avg_fp": 9.85,
@@ -101853,7 +102089,9 @@
     6.0,
     13.5
    ],
-   "rank": 238
+   "rank": 238,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4743",
@@ -101898,7 +102136,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.38,
    "season_avg_min": 23.2,
    "last10_avg_fp": 11.2,
@@ -102294,7 +102531,9 @@
     10.0,
     23.5
    ],
-   "rank": 239
+   "rank": 239,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2477",
@@ -102337,7 +102576,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.58,
    "season_avg_min": 15.7,
    "last10_avg_fp": 11.25,
@@ -102733,7 +102971,9 @@
     5.5,
     11.0
    ],
-   "rank": 240
+   "rank": 240,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1925",
@@ -102776,7 +103016,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.73,
    "season_avg_min": 14.9,
    "last10_avg_fp": 8.7,
@@ -103172,7 +103411,9 @@
     19.0,
     6.0
    ],
-   "rank": 241
+   "rank": 241,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2576",
@@ -103216,7 +103457,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.15,
    "season_avg_min": 14.5,
    "last10_avg_fp": 8.9,
@@ -103612,7 +103852,9 @@
     21.5,
     2.0
    ],
-   "rank": 242
+   "rank": 242,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2065",
@@ -103655,7 +103897,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.2,
    "season_avg_min": 23.7,
    "last10_avg_fp": 11.55,
@@ -104051,7 +104292,9 @@
     15.0,
     5.0
    ],
-   "rank": 243
+   "rank": 243,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2032",
@@ -104094,7 +104337,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.77,
    "season_avg_min": 20.7,
    "last10_avg_fp": 11.65,
@@ -104490,7 +104732,9 @@
     10.0,
     5.0
    ],
-   "rank": 244
+   "rank": 244,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2863",
@@ -104530,7 +104774,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.09,
    "season_avg_min": 5.2,
    "last10_avg_fp": 4.4,
@@ -104926,7 +105169,9 @@
     2.0,
     19.0
    ],
-   "rank": 245
+   "rank": 245,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2266",
@@ -104970,7 +105215,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.46,
    "season_avg_min": 13.3,
    "last10_avg_fp": 9.75,
@@ -105366,7 +105610,9 @@
     0.0,
     11.0
    ],
-   "rank": 246
+   "rank": 246,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2589",
@@ -105412,7 +105658,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 10.38,
    "season_avg_min": 19.2,
    "last10_avg_fp": 10.38,
@@ -105586,7 +105831,9 @@
     14.0,
     11.0
    ],
-   "rank": 247
+   "rank": 247,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1999",
@@ -105629,7 +105876,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.5,
    "season_avg_min": 24.7,
    "last10_avg_fp": 11.6,
@@ -106025,7 +106271,9 @@
     11.0,
     7.0
    ],
-   "rank": 248
+   "rank": 248,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4915",
@@ -106068,7 +106316,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.18,
    "season_avg_min": 19.3,
    "last10_avg_fp": 12.0,
@@ -106464,7 +106711,9 @@
     11.0,
     16.0
    ],
-   "rank": 249
+   "rank": 249,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2120",
@@ -106508,7 +106757,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.86,
    "season_avg_min": 24.7,
    "last10_avg_fp": 13.1,
@@ -106904,7 +107152,9 @@
     12.0,
     7.0
    ],
-   "rank": 250
+   "rank": 250,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2122",
@@ -106944,7 +107194,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.29,
    "season_avg_min": 10.0,
    "last10_avg_fp": 8.45,
@@ -107340,7 +107589,9 @@
     9.0,
     7.0
    ],
-   "rank": 251
+   "rank": 251,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4780",
@@ -107383,7 +107634,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.27,
    "season_avg_min": 19.9,
    "last10_avg_fp": 13.1,
@@ -107779,7 +108029,9 @@
     15.0,
     6.5
    ],
-   "rank": 252
+   "rank": 252,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2260",
@@ -107819,7 +108071,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.78,
    "season_avg_min": 16.6,
    "last10_avg_fp": 11.8,
@@ -108215,7 +108466,9 @@
     14.0,
     16.5
    ],
-   "rank": 253
+   "rank": 253,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4896",
@@ -108258,7 +108511,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.58,
    "season_avg_min": 17.2,
    "last10_avg_fp": 12.0,
@@ -108654,7 +108906,9 @@
     0.0,
     21.0
    ],
-   "rank": 254
+   "rank": 254,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1525",
@@ -108700,7 +108954,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.21,
    "season_avg_min": 25.3,
    "last10_avg_fp": 11.9,
@@ -109096,7 +109349,9 @@
     7.0,
     9.5
    ],
-   "rank": 255
+   "rank": 255,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2712",
@@ -109142,7 +109397,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.12,
    "season_avg_min": 24.3,
    "last10_avg_fp": 10.35,
@@ -109538,7 +109792,9 @@
     14.0,
     12.0
    ],
-   "rank": 256
+   "rank": 256,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2119",
@@ -109581,7 +109837,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.29,
    "season_avg_min": 20.1,
    "last10_avg_fp": 9.2,
@@ -109977,7 +110232,9 @@
     10.0,
     8.0
    ],
-   "rank": 257
+   "rank": 257,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2280",
@@ -110021,7 +110278,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.89,
    "season_avg_min": 22.5,
    "last10_avg_fp": 8.3,
@@ -110417,7 +110673,9 @@
     12.0,
     19.5
    ],
-   "rank": 258
+   "rank": 258,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4875",
@@ -110460,7 +110718,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.13,
    "season_avg_min": 13.5,
    "last10_avg_fp": 8.1,
@@ -110856,7 +111113,9 @@
     10.0,
     13.5
    ],
-   "rank": 259
+   "rank": 259,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2582",
@@ -110899,7 +111158,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.94,
    "season_avg_min": 17.6,
    "last10_avg_fp": 11.05,
@@ -111295,7 +111553,9 @@
     15.0,
     12.0
    ],
-   "rank": 260
+   "rank": 260,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2480",
@@ -111340,7 +111600,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.17,
    "season_avg_min": 12.2,
    "last10_avg_fp": 6.65,
@@ -111736,7 +111995,9 @@
     1.5,
     7.0
    ],
-   "rank": 261
+   "rank": 261,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2278",
@@ -111779,7 +112040,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 9.75,
    "season_avg_min": 17.5,
    "last10_avg_fp": 9.75,
@@ -111879,7 +112139,9 @@
     7.0,
     12.5
    ],
-   "rank": 262
+   "rank": 262,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4881",
@@ -111922,7 +112184,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.02,
    "season_avg_min": 21.3,
    "last10_avg_fp": 10.4,
@@ -112318,7 +112579,9 @@
     8.0,
     21.5
    ],
-   "rank": 263
+   "rank": 263,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2644",
@@ -112361,7 +112624,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.28,
    "season_avg_min": 18.6,
    "last10_avg_fp": 10.2,
@@ -112757,7 +113019,9 @@
     8.0,
     21.0
    ],
-   "rank": 264
+   "rank": 264,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1141",
@@ -112800,7 +113064,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.83,
    "season_avg_min": 24.0,
    "last10_avg_fp": 10.2,
@@ -113196,7 +113459,9 @@
     11.5,
     8.0
    ],
-   "rank": 265
+   "rank": 265,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2061",
@@ -113237,7 +113502,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 10.29,
    "season_avg_min": 21.3,
    "last10_avg_fp": 10.29,
@@ -113522,7 +113786,9 @@
     11.0,
     17.0
    ],
-   "rank": 266
+   "rank": 266,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2322",
@@ -113565,7 +113831,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.47,
    "season_avg_min": 12.1,
    "last10_avg_fp": 7.6,
@@ -113961,7 +114226,9 @@
     7.0,
     3.0
    ],
-   "rank": 267
+   "rank": 267,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4869",
@@ -114004,7 +114271,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.5,
    "season_avg_min": 11.5,
    "last10_avg_fp": 7.5,
@@ -114326,7 +114592,9 @@
     5.5,
     18.0
    ],
-   "rank": 268
+   "rank": 268,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4783",
@@ -114369,7 +114637,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.75,
    "season_avg_min": 18.3,
    "last10_avg_fp": 7.7,
@@ -114765,7 +115032,9 @@
     4.0,
     6.0
    ],
-   "rank": 269
+   "rank": 269,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4736",
@@ -114808,7 +115077,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.6,
    "season_avg_min": 13.2,
    "last10_avg_fp": 7.7,
@@ -115204,7 +115472,9 @@
     11.5,
     13.0
    ],
-   "rank": 270
+   "rank": 270,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2831",
@@ -115249,7 +115519,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.79,
    "season_avg_min": 19.6,
    "last10_avg_fp": 9.35,
@@ -115645,7 +115914,9 @@
     7.5,
     13.0
    ],
-   "rank": 271
+   "rank": 271,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1961",
@@ -115689,7 +115960,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 15.61,
    "season_avg_min": 29.6,
    "last10_avg_fp": 15.55,
@@ -116085,7 +116355,9 @@
     11.0,
     7.5
    ],
-   "rank": 272
+   "rank": 272,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1892",
@@ -116128,7 +116400,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.9,
    "season_avg_min": 17.9,
    "last10_avg_fp": 9.5,
@@ -116524,7 +116795,9 @@
     0.0,
     10.5
    ],
-   "rank": 273
+   "rank": 273,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1432",
@@ -116564,7 +116837,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 8.21,
    "season_avg_min": 13.7,
    "last10_avg_fp": 8.21,
@@ -116849,7 +117121,9 @@
     17.0,
     4.5
    ],
-   "rank": 274
+   "rank": 274,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1759",
@@ -116889,7 +117163,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.17,
    "season_avg_min": 15.2,
    "last10_avg_fp": 7.75,
@@ -117285,7 +117558,9 @@
     9.5,
     6.0
    ],
-   "rank": 275
+   "rank": 275,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2256",
@@ -117328,7 +117603,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.34,
    "season_avg_min": 17.3,
    "last10_avg_fp": 8.15,
@@ -117724,7 +117998,9 @@
     4.0,
     15.0
    ],
-   "rank": 276
+   "rank": 276,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2615",
@@ -117768,7 +118044,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.12,
    "season_avg_min": 9.8,
    "last10_avg_fp": 6.12,
@@ -117942,7 +118217,9 @@
     13.5,
     4.0
    ],
-   "rank": 277
+   "rank": 277,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2565",
@@ -117985,7 +118262,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.45,
    "season_avg_min": 24.7,
    "last10_avg_fp": 10.7,
@@ -118381,7 +118657,9 @@
     3.0,
     5.0
    ],
-   "rank": 278
+   "rank": 278,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2621",
@@ -118424,7 +118702,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.12,
    "season_avg_min": 13.6,
    "last10_avg_fp": 7.4,
@@ -118820,7 +119097,9 @@
     4.0,
     8.5
    ],
-   "rank": 279
+   "rank": 279,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4921",
@@ -118863,7 +119142,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.0,
    "season_avg_min": 17.8,
    "last10_avg_fp": 7.8,
@@ -119259,7 +119537,9 @@
     9.0,
     15.0
    ],
-   "rank": 280
+   "rank": 280,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4757",
@@ -119300,7 +119580,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.93,
    "season_avg_min": 17.9,
    "last10_avg_fp": 8.5,
@@ -119696,7 +119975,9 @@
     7.0,
     2.0
    ],
-   "rank": 281
+   "rank": 281,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1797",
@@ -119736,7 +120017,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.12,
    "season_avg_min": 14.5,
    "last10_avg_fp": 11.3,
@@ -120132,7 +120412,9 @@
     11.0,
     12.0
    ],
-   "rank": 282
+   "rank": 282,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4778",
@@ -120176,7 +120458,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.9,
    "season_avg_min": 25.9,
    "last10_avg_fp": 10.35,
@@ -120572,7 +120853,9 @@
     2.5,
     9.0
    ],
-   "rank": 283
+   "rank": 283,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4752",
@@ -120616,7 +120899,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.61,
    "season_avg_min": 14.3,
    "last10_avg_fp": 7.7,
@@ -121012,7 +121294,9 @@
     16.5,
     6.0
    ],
-   "rank": 284
+   "rank": 284,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2721",
@@ -121055,7 +121339,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.45,
    "season_avg_min": 18.6,
    "last10_avg_fp": 8.9,
@@ -121451,7 +121734,9 @@
     22.0,
     2.0
    ],
-   "rank": 285
+   "rank": 285,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4853",
@@ -121495,7 +121780,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 8.08,
    "season_avg_min": 15.3,
    "last10_avg_fp": 8.08,
@@ -121743,7 +122027,9 @@
     10.0,
     6.0
    ],
-   "rank": 286
+   "rank": 286,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1983",
@@ -121786,7 +122072,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.7,
    "season_avg_min": 22.0,
    "last10_avg_fp": 8.65,
@@ -122182,7 +122467,9 @@
     1.0,
     9.0
    ],
-   "rank": 287
+   "rank": 287,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4821",
@@ -122225,7 +122512,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.73,
    "season_avg_min": 15.9,
    "last10_avg_fp": 5.7,
@@ -122621,7 +122907,9 @@
     8.0,
     8.0
    ],
-   "rank": 288
+   "rank": 288,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4920",
@@ -122664,7 +122952,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.3,
    "season_avg_min": 17.3,
    "last10_avg_fp": 5.3,
@@ -123060,7 +123347,9 @@
     4.0,
     3.0
    ],
-   "rank": 289
+   "rank": 289,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2009",
@@ -123103,7 +123392,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 8.0,
    "season_avg_min": 13.0,
    "last10_avg_fp": 8.0,
@@ -123166,7 +123454,9 @@
    "trend": [
     8.0
    ],
-   "rank": 290
+   "rank": 290,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1548",
@@ -123209,7 +123499,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.55,
    "season_avg_min": 7.5,
    "last10_avg_fp": 4.5,
@@ -123605,7 +123894,9 @@
     0.0,
     8.0
    ],
-   "rank": 291
+   "rank": 291,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2703",
@@ -123648,7 +123939,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.6,
    "season_avg_min": 6.4,
    "last10_avg_fp": 2.6,
@@ -123859,7 +124149,9 @@
     1.0,
     8.0
    ],
-   "rank": 292
+   "rank": 292,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2358",
@@ -123899,7 +124191,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.38,
    "season_avg_min": 8.8,
    "last10_avg_fp": 6.35,
@@ -124295,7 +124586,9 @@
     4.0,
     10.5
    ],
-   "rank": 293
+   "rank": 293,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2118",
@@ -124336,7 +124629,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.29,
    "season_avg_min": 19.8,
    "last10_avg_fp": 7.9,
@@ -124732,7 +125024,9 @@
     11.0,
     4.0
    ],
-   "rank": 294
+   "rank": 294,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2657",
@@ -124777,7 +125071,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 7.92,
    "season_avg_min": 17.7,
    "last10_avg_fp": 7.92,
@@ -125025,7 +125318,9 @@
     11.0,
     10.0
    ],
-   "rank": 295
+   "rank": 295,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2710",
@@ -125068,7 +125363,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.95,
    "season_avg_min": 14.8,
    "last10_avg_fp": 7.25,
@@ -125464,7 +125758,9 @@
     6.0,
     16.0
    ],
-   "rank": 296
+   "rank": 296,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1546",
@@ -125510,7 +125806,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.28,
    "season_avg_min": 21.9,
    "last10_avg_fp": 7.7,
@@ -125906,7 +126201,9 @@
     8.0,
     5.5
    ],
-   "rank": 297
+   "rank": 297,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4738",
@@ -125949,7 +126246,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.2,
    "season_avg_min": 19.6,
    "last10_avg_fp": 8.35,
@@ -126345,7 +126641,9 @@
     6.5,
     17.0
    ],
-   "rank": 298
+   "rank": 298,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2736",
@@ -126388,7 +126686,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.36,
    "season_avg_min": 13.2,
    "last10_avg_fp": 6.8,
@@ -126784,7 +127081,9 @@
     10.0,
     6.5
    ],
-   "rank": 299
+   "rank": 299,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1726",
@@ -126830,7 +127129,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.26,
    "season_avg_min": 14.1,
    "last10_avg_fp": 6.9,
@@ -127226,7 +127524,9 @@
     3.0,
     5.0
    ],
-   "rank": 300
+   "rank": 300,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2432",
@@ -127269,7 +127569,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.55,
    "season_avg_min": 19.7,
    "last10_avg_fp": 6.6,
@@ -127665,7 +127964,9 @@
     5.5,
     10.0
    ],
-   "rank": 301
+   "rank": 301,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4782",
@@ -127711,7 +128012,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.95,
    "season_avg_min": 11.3,
    "last10_avg_fp": 5.25,
@@ -128107,7 +128407,9 @@
     3.0,
     12.0
    ],
-   "rank": 302
+   "rank": 302,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2417",
@@ -128151,7 +128453,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.6,
    "season_avg_min": 15.9,
    "last10_avg_fp": 5.6,
@@ -128547,7 +128848,9 @@
     16.0,
     14.0
    ],
-   "rank": 303
+   "rank": 303,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4746",
@@ -128588,7 +128891,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.5,
    "season_avg_min": 6.5,
    "last10_avg_fp": 4.5,
@@ -128688,7 +128990,9 @@
     2.0,
     7.0
    ],
-   "rank": 304
+   "rank": 304,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1541",
@@ -128728,7 +129032,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.69,
    "season_avg_min": 13.1,
    "last10_avg_fp": 9.69,
@@ -129050,7 +129353,9 @@
     8.0,
     6.0
    ],
-   "rank": 305
+   "rank": 305,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2008",
@@ -129093,7 +129398,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.73,
    "season_avg_min": 26.7,
    "last10_avg_fp": 11.25,
@@ -129489,7 +129793,9 @@
     3.0,
     11.0
    ],
-   "rank": 306
+   "rank": 306,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4807",
@@ -129532,7 +129838,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.43,
    "season_avg_min": 14.8,
    "last10_avg_fp": 7.7,
@@ -129928,7 +130233,9 @@
     20.0,
     3.0
    ],
-   "rank": 307
+   "rank": 307,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2563",
@@ -129971,7 +130278,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.97,
    "season_avg_min": 17.6,
    "last10_avg_fp": 7.3,
@@ -130367,7 +130673,9 @@
     10.0,
     3.0
    ],
-   "rank": 308
+   "rank": 308,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2748",
@@ -130410,7 +130718,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.09,
    "season_avg_min": 7.4,
    "last10_avg_fp": 3.4,
@@ -130806,7 +131113,9 @@
     5.5,
     16.5
    ],
-   "rank": 309
+   "rank": 309,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4820",
@@ -130849,7 +131158,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 9.0,
    "season_avg_min": 12.1,
    "last10_avg_fp": 9.0,
@@ -131134,7 +131442,9 @@
     4.0,
     7.0
    ],
-   "rank": 310
+   "rank": 310,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4922",
@@ -131177,7 +131487,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.25,
    "season_avg_min": 17.0,
    "last10_avg_fp": 6.85,
@@ -131573,7 +131882,9 @@
     21.0,
     7.0
    ],
-   "rank": 311
+   "rank": 311,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1777",
@@ -131619,7 +131930,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.0,
    "season_avg_min": 17.4,
    "last10_avg_fp": 8.1,
@@ -132015,7 +132325,9 @@
     12.0,
     5.0
    ],
-   "rank": 312
+   "rank": 312,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1986",
@@ -132055,7 +132367,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.0,
    "season_avg_min": 12.2,
    "last10_avg_fp": 8.3,
@@ -132451,7 +132762,9 @@
     9.5,
     4.0
    ],
-   "rank": 313
+   "rank": 313,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4756",
@@ -132491,7 +132804,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.2,
    "season_avg_min": 12.6,
    "last10_avg_fp": 6.2,
@@ -132702,7 +133014,9 @@
     6.0,
     2.0
    ],
-   "rank": 314
+   "rank": 314,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2058",
@@ -132742,7 +133056,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.71,
    "season_avg_min": 7.3,
    "last10_avg_fp": 4.71,
@@ -133027,7 +133340,9 @@
     4.0,
     14.0
    ],
-   "rank": 315
+   "rank": 315,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2573",
@@ -133070,7 +133385,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.83,
    "season_avg_min": 8.0,
    "last10_avg_fp": 4.83,
@@ -133207,7 +133521,9 @@
     2.0,
     6.5
    ],
-   "rank": 316
+   "rank": 316,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2335",
@@ -133247,7 +133563,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.24,
    "season_avg_min": 15.4,
    "last10_avg_fp": 6.8,
@@ -133643,7 +133958,9 @@
     10.0,
     8.5
    ],
-   "rank": 317
+   "rank": 317,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4764",
@@ -133687,7 +134004,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.83,
    "season_avg_min": 11.9,
    "last10_avg_fp": 6.25,
@@ -134083,7 +134399,9 @@
     11.0,
     7.0
    ],
-   "rank": 318
+   "rank": 318,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2578",
@@ -134127,7 +134445,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.59,
    "season_avg_min": 15.0,
    "last10_avg_fp": 7.55,
@@ -134523,7 +134840,9 @@
     3.0,
     5.0
    ],
-   "rank": 319
+   "rank": 319,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2732",
@@ -134569,7 +134888,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.75,
    "season_avg_min": 10.4,
    "last10_avg_fp": 4.75,
@@ -134965,7 +135283,9 @@
     8.0,
     1.0
    ],
-   "rank": 320
+   "rank": 320,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1866",
@@ -135005,7 +135325,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.19,
    "season_avg_min": 11.4,
    "last10_avg_fp": 6.75,
@@ -135401,7 +135720,9 @@
     10.0,
     5.0
    ],
-   "rank": 321
+   "rank": 321,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1321",
@@ -135447,7 +135768,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.17,
    "season_avg_min": 21.4,
    "last10_avg_fp": 7.8,
@@ -135843,7 +136163,9 @@
     10.0,
     1.0
    ],
-   "rank": 322
+   "rank": 322,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1871",
@@ -135889,7 +136211,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.69,
    "season_avg_min": 12.1,
    "last10_avg_fp": 5.95,
@@ -136285,7 +136606,9 @@
     8.0,
     8.0
    ],
-   "rank": 323
+   "rank": 323,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1620",
@@ -136328,7 +136651,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.81,
    "season_avg_min": 12.2,
    "last10_avg_fp": 6.1,
@@ -136724,7 +137046,9 @@
     12.0,
     5.5
    ],
-   "rank": 324
+   "rank": 324,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2597",
@@ -136764,7 +137088,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.3,
    "season_avg_min": 8.7,
    "last10_avg_fp": 8.15,
@@ -137160,7 +137483,9 @@
     6.5,
     5.0
    ],
-   "rank": 325
+   "rank": 325,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2608",
@@ -137204,7 +137529,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.03,
    "season_avg_min": 14.6,
    "last10_avg_fp": 6.8,
@@ -137600,7 +137924,9 @@
     14.5,
     6.0
    ],
-   "rank": 326
+   "rank": 326,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4808",
@@ -137643,7 +137969,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.5,
    "season_avg_min": 11.6,
    "last10_avg_fp": 4.5,
@@ -137928,7 +138253,9 @@
     11.5,
     5.0
    ],
-   "rank": 327
+   "rank": 327,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2585",
@@ -137973,7 +138300,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.84,
    "season_avg_min": 12.6,
    "last10_avg_fp": 7.45,
@@ -138369,7 +138695,9 @@
     4.0,
     2.0
    ],
-   "rank": 328
+   "rank": 328,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1728",
@@ -138412,7 +138740,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.5,
    "season_avg_min": 4.0,
    "last10_avg_fp": 2.5,
@@ -138660,7 +138987,9 @@
     1.0,
     6.0
    ],
-   "rank": 329
+   "rank": 329,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4906",
@@ -138703,7 +139032,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.43,
    "season_avg_min": 14.1,
    "last10_avg_fp": 6.43,
@@ -138988,7 +139316,9 @@
     4.0,
     6.0
    ],
-   "rank": 330
+   "rank": 330,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4793",
@@ -139028,7 +139358,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.0,
    "season_avg_min": 11.0,
    "last10_avg_fp": 6.0,
@@ -139091,7 +139420,9 @@
    "trend": [
     6.0
    ],
-   "rank": 331
+   "rank": 331,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4773",
@@ -139137,7 +139468,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.92,
    "season_avg_min": 18.7,
    "last10_avg_fp": 9.05,
@@ -139533,7 +139863,9 @@
     4.0,
     8.0
    ],
-   "rank": 332
+   "rank": 332,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4787",
@@ -139579,7 +139911,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.9,
    "season_avg_min": 19.2,
    "last10_avg_fp": 6.25,
@@ -139975,7 +140306,9 @@
     2.0,
     17.0
    ],
-   "rank": 333
+   "rank": 333,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2747",
@@ -140015,7 +140348,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.36,
    "season_avg_min": 11.4,
    "last10_avg_fp": 4.75,
@@ -140411,7 +140743,9 @@
     6.0,
     9.5
    ],
-   "rank": 334
+   "rank": 334,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2281",
@@ -140454,7 +140788,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.67,
    "season_avg_min": 12.5,
    "last10_avg_fp": 6.0,
@@ -140850,7 +141183,9 @@
     18.0,
     0.0
    ],
-   "rank": 335
+   "rank": 335,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4776",
@@ -140893,7 +141228,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.8,
    "season_avg_min": 10.1,
    "last10_avg_fp": 3.8,
@@ -141289,7 +141623,9 @@
     4.0,
     10.0
    ],
-   "rank": 336
+   "rank": 336,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4767",
@@ -141330,7 +141666,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.62,
    "season_avg_min": 10.5,
    "last10_avg_fp": 6.65,
@@ -141726,7 +142061,9 @@
     13.0,
     12.0
    ],
-   "rank": 337
+   "rank": 337,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1671",
@@ -141767,7 +142104,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.74,
    "season_avg_min": 18.0,
    "last10_avg_fp": 6.15,
@@ -142163,7 +142499,9 @@
     16.0,
     3.0
    ],
-   "rank": 338
+   "rank": 338,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1534",
@@ -142207,7 +142545,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.77,
    "season_avg_min": 9.6,
    "last10_avg_fp": 5.6,
@@ -142603,7 +142940,9 @@
     0.5,
     5.5
    ],
-   "rank": 339
+   "rank": 339,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1660",
@@ -142646,7 +142985,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.9,
    "season_avg_min": 18.2,
    "last10_avg_fp": 10.5,
@@ -143042,7 +143380,9 @@
     3.0,
     9.0
    ],
-   "rank": 340
+   "rank": 340,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2833",
@@ -143085,7 +143425,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.77,
    "season_avg_min": 17.7,
    "last10_avg_fp": 4.75,
@@ -143481,7 +143820,9 @@
     5.0,
     1.0
    ],
-   "rank": 341
+   "rank": 341,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2784",
@@ -143522,7 +143863,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.94,
    "season_avg_min": 8.2,
    "last10_avg_fp": 3.94,
@@ -143844,7 +144184,9 @@
     6.0,
     7.0
    ],
-   "rank": 342
+   "rank": 342,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4878",
@@ -143884,7 +144226,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.65,
    "season_avg_min": 6.9,
    "last10_avg_fp": 5.25,
@@ -144280,7 +144621,9 @@
     1.0,
     3.0
    ],
-   "rank": 343
+   "rank": 343,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4884",
@@ -144323,7 +144666,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.64,
    "season_avg_min": 18.2,
    "last10_avg_fp": 6.7,
@@ -144719,7 +145061,9 @@
     5.0,
     2.0
    ],
-   "rank": 344
+   "rank": 344,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2155",
@@ -144763,7 +145107,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.2,
    "season_avg_min": 19.9,
    "last10_avg_fp": 7.1,
@@ -145159,7 +145502,9 @@
     11.5,
     2.0
    ],
-   "rank": 345
+   "rank": 345,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1920",
@@ -145203,7 +145548,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.25,
    "season_avg_min": 17.9,
    "last10_avg_fp": 7.0,
@@ -145599,7 +145943,9 @@
     3.0,
     9.0
    ],
-   "rank": 346
+   "rank": 346,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1932",
@@ -145639,7 +145985,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.21,
    "season_avg_min": 17.1,
    "last10_avg_fp": 9.15,
@@ -146035,7 +146380,9 @@
     9.5,
     1.0
    ],
-   "rank": 347
+   "rank": 347,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4792",
@@ -146078,7 +146425,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.65,
    "season_avg_min": 6.4,
    "last10_avg_fp": 4.65,
@@ -146474,7 +146820,9 @@
     1.0,
     3.0
    ],
-   "rank": 348
+   "rank": 348,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4913",
@@ -146517,7 +146865,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.71,
    "season_avg_min": 8.4,
    "last10_avg_fp": 6.15,
@@ -146913,7 +147260,9 @@
     5.0,
     11.5
    ],
-   "rank": 349
+   "rank": 349,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2268",
@@ -146953,7 +147302,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.59,
    "season_avg_min": 12.8,
    "last10_avg_fp": 5.85,
@@ -147349,7 +147697,9 @@
     2.0,
     2.0
    ],
-   "rank": 350
+   "rank": 350,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1092",
@@ -147392,7 +147742,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.0,
    "season_avg_min": 14.0,
    "last10_avg_fp": 5.0,
@@ -147788,7 +148137,9 @@
     6.5,
     3.0
    ],
-   "rank": 351
+   "rank": 351,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2779",
@@ -147831,7 +148182,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.5,
    "season_avg_min": 5.8,
    "last10_avg_fp": 3.8,
@@ -148227,7 +148577,9 @@
     0.0,
     5.0
    ],
-   "rank": 352
+   "rank": 352,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2084",
@@ -148268,7 +148620,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.88,
    "season_avg_min": 11.0,
    "last10_avg_fp": 4.88,
@@ -148442,7 +148793,9 @@
     7.5,
     5.0
    ],
-   "rank": 353
+   "rank": 353,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2490",
@@ -148485,7 +148838,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.28,
    "season_avg_min": 16.0,
    "last10_avg_fp": 4.55,
@@ -148881,7 +149233,9 @@
     0.0,
     3.5
    ],
-   "rank": 354
+   "rank": 354,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2037",
@@ -148922,7 +149276,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.0,
    "season_avg_min": 10.4,
    "last10_avg_fp": 6.8,
@@ -149318,7 +149671,9 @@
     1.0,
     5.0
    ],
-   "rank": 355
+   "rank": 355,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4759",
@@ -149361,7 +149716,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 10.19,
    "season_avg_min": 17.6,
    "last10_avg_fp": 10.2,
@@ -149757,7 +150111,9 @@
     1.0,
     9.0
    ],
-   "rank": 356
+   "rank": 356,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4739",
@@ -149803,7 +150159,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.97,
    "season_avg_min": 8.7,
    "last10_avg_fp": 4.3,
@@ -150199,7 +150554,9 @@
     2.0,
     7.0
    ],
-   "rank": 357
+   "rank": 357,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2497",
@@ -150242,7 +150599,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.68,
    "season_avg_min": 9.0,
    "last10_avg_fp": 4.95,
@@ -150638,7 +150994,9 @@
     7.0,
     2.0
    ],
-   "rank": 358
+   "rank": 358,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4865",
@@ -150681,7 +151039,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.53,
    "season_avg_min": 8.1,
    "last10_avg_fp": 4.3,
@@ -151077,7 +151434,9 @@
     2.0,
     9.0
    ],
-   "rank": 359
+   "rank": 359,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4786",
@@ -151123,7 +151482,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.53,
    "season_avg_min": 12.6,
    "last10_avg_fp": 4.9,
@@ -151519,7 +151877,9 @@
     0.0,
     14.0
    ],
-   "rank": 360
+   "rank": 360,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4877",
@@ -151562,7 +151922,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.3,
    "season_avg_min": 8.0,
    "last10_avg_fp": 4.3,
@@ -151958,7 +152317,9 @@
     5.0,
     6.0
    ],
-   "rank": 361
+   "rank": 361,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1974",
@@ -151998,7 +152359,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.48,
    "season_avg_min": 12.3,
    "last10_avg_fp": 4.2,
@@ -152394,7 +152754,9 @@
     3.0,
     4.0
    ],
-   "rank": 362
+   "rank": 362,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4855",
@@ -152435,7 +152797,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.73,
    "season_avg_min": 11.7,
    "last10_avg_fp": 5.1,
@@ -152831,7 +153192,9 @@
     4.0,
     4.0
    ],
-   "rank": 363
+   "rank": 363,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1987",
@@ -152874,7 +153237,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.09,
    "season_avg_min": 11.0,
    "last10_avg_fp": 5.95,
@@ -153270,7 +153632,9 @@
     7.0,
     3.0
    ],
-   "rank": 364
+   "rank": 364,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4781",
@@ -153313,7 +153677,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.71,
    "season_avg_min": 7.7,
    "last10_avg_fp": 4.71,
@@ -153598,7 +153961,9 @@
     4.0,
     4.0
    ],
-   "rank": 365
+   "rank": 365,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4904",
@@ -153641,7 +154006,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.38,
    "season_avg_min": 4.0,
    "last10_avg_fp": 1.55,
@@ -154037,7 +154401,9 @@
     0.0,
     4.0
    ],
-   "rank": 366
+   "rank": 366,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4874",
@@ -154080,7 +154446,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.25,
    "season_avg_min": 5.9,
    "last10_avg_fp": 2.25,
@@ -154402,7 +154767,9 @@
     6.0,
     4.0
    ],
-   "rank": 367
+   "rank": 367,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1378",
@@ -154445,7 +154812,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.93,
    "season_avg_min": 15.0,
    "last10_avg_fp": 5.45,
@@ -154841,7 +155207,9 @@
     9.0,
     1.0
    ],
-   "rank": 368
+   "rank": 368,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4741",
@@ -154885,7 +155253,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.44,
    "season_avg_min": 8.9,
    "last10_avg_fp": 3.44,
@@ -155244,7 +155611,9 @@
     2.0,
     4.0
    ],
-   "rank": 369
+   "rank": 369,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1841",
@@ -155287,7 +155656,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.58,
    "season_avg_min": 19.4,
    "last10_avg_fp": 7.55,
@@ -155683,7 +156051,9 @@
     9.0,
     2.0
    ],
-   "rank": 370
+   "rank": 370,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2742",
@@ -155726,7 +156096,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.5,
    "season_avg_min": 12.3,
    "last10_avg_fp": 5.75,
@@ -156122,7 +156491,9 @@
     4.0,
     3.0
    ],
-   "rank": 371
+   "rank": 371,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4908",
@@ -156165,7 +156536,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.8,
    "season_avg_min": 5.8,
    "last10_avg_fp": 2.8,
@@ -156376,7 +156746,9 @@
     1.0,
     0.0
    ],
-   "rank": 372
+   "rank": 372,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4813",
@@ -156419,7 +156791,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.47,
    "season_avg_min": 10.1,
    "last10_avg_fp": 6.1,
@@ -156815,7 +157186,9 @@
     2.0,
     8.0
    ],
-   "rank": 373
+   "rank": 373,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2514",
@@ -156858,7 +157231,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.57,
    "season_avg_min": 10.8,
    "last10_avg_fp": 3.0,
@@ -157254,7 +157626,9 @@
     5.0,
     5.0
    ],
-   "rank": 374
+   "rank": 374,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1982",
@@ -157298,7 +157672,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.0,
    "season_avg_min": 11.7,
    "last10_avg_fp": 5.0,
@@ -157694,7 +158067,9 @@
     0.0,
     7.0
    ],
-   "rank": 375
+   "rank": 375,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4934",
@@ -157737,7 +158112,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.29,
    "season_avg_min": 7.7,
    "last10_avg_fp": 2.29,
@@ -158022,7 +158396,9 @@
     3.0,
     6.0
    ],
-   "rank": 376
+   "rank": 376,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1614",
@@ -158063,7 +158439,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.41,
    "season_avg_min": 10.6,
    "last10_avg_fp": 4.2,
@@ -158459,7 +158834,9 @@
     4.0,
     5.0
    ],
-   "rank": 377
+   "rank": 377,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4822",
@@ -158499,7 +158876,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.58,
    "season_avg_min": 8.7,
    "last10_avg_fp": 2.58,
@@ -158747,7 +159123,9 @@
     4.0,
     -1.0
    ],
-   "rank": 378
+   "rank": 378,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2412",
@@ -158791,7 +159169,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.65,
    "season_avg_min": 7.9,
    "last10_avg_fp": 2.85,
@@ -159187,7 +159564,9 @@
     3.5,
     2.0
    ],
-   "rank": 379
+   "rank": 379,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4923",
@@ -159233,7 +159612,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.44,
    "season_avg_min": 13.4,
    "last10_avg_fp": 4.44,
@@ -159592,7 +159970,9 @@
     1.0,
     3.0
    ],
-   "rank": 380
+   "rank": 380,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2765",
@@ -159636,7 +160016,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.56,
    "season_avg_min": 4.7,
    "last10_avg_fp": 1.56,
@@ -159995,7 +160374,9 @@
     5.0,
     1.0
    ],
-   "rank": 381
+   "rank": 381,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4863",
@@ -160038,7 +160419,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.92,
    "season_avg_min": 7.0,
    "last10_avg_fp": 2.92,
@@ -160286,7 +160666,9 @@
     5.0,
     1.0
    ],
-   "rank": 382
+   "rank": 382,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4872",
@@ -160329,7 +160711,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.14,
    "season_avg_min": 3.1,
    "last10_avg_fp": 2.14,
@@ -160614,7 +160995,9 @@
     4.0,
     3.0
    ],
-   "rank": 383
+   "rank": 383,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2579",
@@ -160657,7 +161040,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.69,
    "season_avg_min": 11.6,
    "last10_avg_fp": 4.69,
@@ -160979,7 +161361,9 @@
     0.0,
     3.0
    ],
-   "rank": 384
+   "rank": 384,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1690",
@@ -161023,7 +161407,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.29,
    "season_avg_min": 9.4,
    "last10_avg_fp": 4.29,
@@ -161308,7 +161691,9 @@
     2.0,
     5.0
    ],
-   "rank": 385
+   "rank": 385,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2715",
@@ -161351,7 +161736,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.32,
    "season_avg_min": 15.4,
    "last10_avg_fp": 4.65,
@@ -161747,7 +162131,9 @@
     4.0,
     4.0
    ],
-   "rank": 386
+   "rank": 386,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4910",
@@ -161790,7 +162176,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.6,
    "season_avg_min": 5.6,
    "last10_avg_fp": 2.6,
@@ -162186,7 +162571,9 @@
     0.5,
     2.5
    ],
-   "rank": 387
+   "rank": 387,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4838",
@@ -162227,7 +162614,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.11,
    "season_avg_min": 11.4,
    "last10_avg_fp": 6.7,
@@ -162623,7 +163009,9 @@
     4.0,
     1.0
    ],
-   "rank": 388
+   "rank": 388,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4763",
@@ -162663,7 +163051,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.68,
    "season_avg_min": 8.5,
    "last10_avg_fp": 4.75,
@@ -163059,7 +163446,9 @@
     2.0,
     3.0
    ],
-   "rank": 389
+   "rank": 389,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2164",
@@ -163102,7 +163491,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.5,
    "season_avg_min": 3.6,
    "last10_avg_fp": 2.5,
@@ -163313,7 +163701,9 @@
     3.0,
     1.0
    ],
-   "rank": 390
+   "rank": 390,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2781",
@@ -163353,7 +163743,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.73,
    "season_avg_min": 8.5,
    "last10_avg_fp": 3.3,
@@ -163749,7 +164138,9 @@
     2.0,
     3.0
    ],
-   "rank": 391
+   "rank": 391,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2725",
@@ -163793,7 +164184,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.0,
    "season_avg_min": 5.1,
    "last10_avg_fp": 1.2,
@@ -164189,7 +164579,9 @@
     0.0,
     6.0
    ],
-   "rank": 392
+   "rank": 392,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2465",
@@ -164234,7 +164626,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.9,
    "season_avg_min": 7.5,
    "last10_avg_fp": 4.9,
@@ -164630,7 +165021,9 @@
     -1.0,
     5.0
    ],
-   "rank": 393
+   "rank": 393,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2632",
@@ -164670,7 +165063,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.79,
    "season_avg_min": 7.0,
    "last10_avg_fp": 5.1,
@@ -165066,7 +165458,9 @@
     11.0,
     2.0
    ],
-   "rank": 394
+   "rank": 394,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4791",
@@ -165107,7 +165501,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.83,
    "season_avg_min": 7.0,
    "last10_avg_fp": 2.83,
@@ -165355,7 +165748,9 @@
     1.0,
     2.0
    ],
-   "rank": 395
+   "rank": 395,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4831",
@@ -165398,7 +165793,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.0,
    "season_avg_min": 3.0,
    "last10_avg_fp": 2.0,
@@ -165461,7 +165855,9 @@
    "trend": [
     2.0
    ],
-   "rank": 396
+   "rank": 396,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1029",
@@ -165505,7 +165901,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 4.58,
    "season_avg_min": 13.8,
    "last10_avg_fp": 3.7,
@@ -165901,7 +166296,9 @@
     3.0,
     0.0
    ],
-   "rank": 397
+   "rank": 397,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2297",
@@ -165944,7 +166341,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.32,
    "season_avg_min": 4.8,
    "last10_avg_fp": 2.55,
@@ -166340,7 +166736,9 @@
     5.0,
     0.0
    ],
-   "rank": 398
+   "rank": 398,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2658",
@@ -166383,7 +166781,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.59,
    "season_avg_min": 10.2,
    "last10_avg_fp": 3.85,
@@ -166779,7 +167176,9 @@
     0.0,
     0.0
    ],
-   "rank": 399
+   "rank": 399,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2192",
@@ -166822,7 +167221,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.29,
    "season_avg_min": 3.9,
    "last10_avg_fp": 1.29,
@@ -167107,7 +167505,9 @@
     3.0,
     -1.0
    ],
-   "rank": 400
+   "rank": 400,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4830",
@@ -167150,7 +167550,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 5.71,
    "season_avg_min": 12.7,
    "last10_avg_fp": 5.71,
@@ -167435,7 +167834,9 @@
     8.0,
     1.0
    ],
-   "rank": 401
+   "rank": 401,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2640",
@@ -167478,7 +167879,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.47,
    "season_avg_min": 10.9,
    "last10_avg_fp": 6.2,
@@ -167874,7 +168274,9 @@
     0.0,
     2.0
    ],
-   "rank": 402
+   "rank": 402,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2730",
@@ -167914,7 +168316,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.33,
    "season_avg_min": 2.8,
    "last10_avg_fp": 1.33,
@@ -168162,7 +168563,9 @@
     2.0,
     0.0
    ],
-   "rank": 403
+   "rank": 403,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2818",
@@ -168205,7 +168608,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.17,
    "season_avg_min": 3.3,
    "last10_avg_fp": 1.17,
@@ -168453,7 +168855,9 @@
     1.0,
     1.0
    ],
-   "rank": 404
+   "rank": 404,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2729",
@@ -168496,7 +168900,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 8.0,
    "last10_avg_fp": 1.0,
@@ -168596,7 +168999,9 @@
     1.0,
     1.0
    ],
-   "rank": 405
+   "rank": 405,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2654",
@@ -168639,7 +169044,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.57,
    "season_avg_min": 5.1,
    "last10_avg_fp": 2.57,
@@ -168924,7 +169328,9 @@
     3.0,
     1.0
    ],
-   "rank": 406
+   "rank": 406,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4900",
@@ -168967,7 +169373,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 0.62,
    "season_avg_min": 3.2,
    "last10_avg_fp": 0.62,
@@ -169289,7 +169694,9 @@
     0.0,
     1.0
    ],
-   "rank": 407
+   "rank": 407,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2193",
@@ -169333,7 +169740,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.77,
    "season_avg_min": 3.8,
    "last10_avg_fp": 1.95,
@@ -169729,7 +170135,9 @@
     1.0,
     1.0
    ],
-   "rank": 408
+   "rank": 408,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4765",
@@ -169772,7 +170180,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.75,
    "season_avg_min": 17.8,
    "last10_avg_fp": 7.9,
@@ -170168,7 +170575,9 @@
     0.0,
     0.0
    ],
-   "rank": 409
+   "rank": 409,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4788",
@@ -170211,7 +170620,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.6,
    "season_avg_min": 4.4,
    "last10_avg_fp": 3.6,
@@ -170422,7 +170830,9 @@
     2.0,
     0.0
    ],
-   "rank": 410
+   "rank": 410,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4774",
@@ -170462,7 +170872,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 2.0,
    "last10_avg_fp": 1.0,
@@ -170525,7 +170934,9 @@
    "trend": [
     1.0
    ],
-   "rank": 411
+   "rank": 411,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4961",
@@ -170565,7 +170976,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 1.0,
    "last10_avg_fp": 1.0,
@@ -170628,7 +171038,9 @@
    "trend": [
     1.0
    ],
-   "rank": 412
+   "rank": 412,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4887",
@@ -170671,7 +171083,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.86,
    "season_avg_min": 4.1,
    "last10_avg_fp": 1.95,
@@ -171067,7 +171478,9 @@
     0.0,
     1.0
    ],
-   "rank": 413
+   "rank": 413,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4818",
@@ -171107,7 +171520,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.46,
    "season_avg_min": 3.8,
    "last10_avg_fp": 1.35,
@@ -171503,7 +171915,9 @@
     0.0,
     2.0
    ],
-   "rank": 414
+   "rank": 414,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2074",
@@ -171547,7 +171961,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 3.27,
    "season_avg_min": 11.1,
    "last10_avg_fp": 2.9,
@@ -171943,7 +172356,9 @@
     0.0,
     3.0
    ],
-   "rank": 415
+   "rank": 415,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4893",
@@ -171986,7 +172401,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 5.0,
    "last10_avg_fp": 1.0,
@@ -172086,7 +172500,9 @@
     3.0,
     -1.0
    ],
-   "rank": 416
+   "rank": 416,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4804",
@@ -172129,7 +172545,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.2,
    "season_avg_min": 5.4,
    "last10_avg_fp": 1.2,
@@ -172340,7 +172755,9 @@
     0.0,
     1.0
    ],
-   "rank": 417
+   "rank": 417,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2537",
@@ -172384,7 +172801,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.41,
    "season_avg_min": 14.6,
    "last10_avg_fp": 5.9,
@@ -172780,7 +173196,9 @@
     0.0,
     -1.0
    ],
-   "rank": 418
+   "rank": 418,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2738",
@@ -172823,7 +173241,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.79,
    "season_avg_min": 6.1,
    "last10_avg_fp": 1.79,
@@ -173108,7 +173525,9 @@
     1.0,
     0.0
    ],
-   "rank": 419
+   "rank": 419,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4890",
@@ -173151,7 +173570,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.83,
    "season_avg_min": 9.4,
    "last10_avg_fp": 1.83,
@@ -173510,7 +173928,9 @@
     0.0,
     0.0
    ],
-   "rank": 420
+   "rank": 420,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2435",
@@ -173554,7 +173974,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.19,
    "season_avg_min": 14.5,
    "last10_avg_fp": 4.0,
@@ -173950,7 +174369,9 @@
     -1.0,
     0.0
    ],
-   "rank": 421
+   "rank": 421,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2709",
@@ -173994,7 +174415,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.5,
    "season_avg_min": 8.0,
    "last10_avg_fp": 4.5,
@@ -174168,7 +174588,9 @@
     2.0,
     0.0
    ],
-   "rank": 422
+   "rank": 422,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2761",
@@ -174211,7 +174633,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 1.0,
    "last10_avg_fp": 0.0,
@@ -174274,7 +174695,9 @@
    "trend": [
     0.0
    ],
-   "rank": 423
+   "rank": 423,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2483",
@@ -174314,7 +174737,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 3.0,
    "last10_avg_fp": 0.0,
@@ -174377,7 +174799,9 @@
    "trend": [
     0.0
    ],
-   "rank": 424
+   "rank": 424,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2575",
@@ -174418,7 +174842,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 1.0,
    "last10_avg_fp": 0.0,
@@ -174481,7 +174904,9 @@
    "trend": [
     0.0
    ],
-   "rank": 425
+   "rank": 425,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2855",
@@ -174524,7 +174949,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.64,
    "season_avg_min": 6.0,
    "last10_avg_fp": 2.6,
@@ -174920,7 +175344,9 @@
     3.0,
     0.0
    ],
-   "rank": 426
+   "rank": 426,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4909",
@@ -174963,7 +175389,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.5,
    "season_avg_min": 1.0,
    "last10_avg_fp": 0.5,
@@ -175063,7 +175488,9 @@
     1.0,
     0.0
    ],
-   "rank": 427
+   "rank": 427,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2567",
@@ -175104,7 +175531,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 5.04,
    "season_avg_min": 13.8,
    "last10_avg_fp": 2.9,
@@ -175500,7 +175926,9 @@
     3.0,
     0.0
    ],
-   "rank": 428
+   "rank": 428,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4967",
@@ -175540,7 +175968,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 9.0,
    "last10_avg_fp": 0.0,
@@ -175603,7 +176030,9 @@
    "trend": [
     0.0
    ],
-   "rank": 429
+   "rank": 429,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2505",
@@ -175647,7 +176076,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.8,
    "season_avg_min": 4.0,
    "last10_avg_fp": 2.8,
@@ -175858,7 +176286,9 @@
     6.0,
     0.0
    ],
-   "rank": 430
+   "rank": 430,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2431",
@@ -175899,7 +176329,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.88,
    "season_avg_min": 4.9,
    "last10_avg_fp": 2.88,
@@ -176221,7 +176650,9 @@
     4.0,
     -1.0
    ],
-   "rank": 431
+   "rank": 431,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2591",
@@ -176265,7 +176696,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 1.25,
    "season_avg_min": 3.8,
    "last10_avg_fp": 1.25,
@@ -176587,7 +177017,9 @@
     2.0,
     -1.0
    ],
-   "rank": 432
+   "rank": 432,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2860",
@@ -176628,7 +177060,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 7.5,
    "season_avg_min": 9.0,
    "last10_avg_fp": 7.5,
@@ -176839,7 +177270,9 @@
     12.0,
     -1.0
    ],
-   "rank": 433
+   "rank": 433,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4749",
@@ -176882,7 +177315,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 5.6,
    "season_avg_min": 11.0,
    "last10_avg_fp": 5.6,
@@ -177093,7 +177525,9 @@
     7.0,
     6.0
    ],
-   "rank": 434
+   "rank": 434,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2562",
@@ -177137,7 +177571,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.0,
    "season_avg_min": 12.0,
    "last10_avg_fp": 3.0,
@@ -177200,7 +177633,9 @@
    "trend": [
     3.0
    ],
-   "rank": 435
+   "rank": 435,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4789",
@@ -177243,7 +177678,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.67,
    "season_avg_min": 4.3,
    "last10_avg_fp": 1.67,
@@ -177380,7 +177814,9 @@
     3.0,
     0.0
    ],
-   "rank": 436
+   "rank": 436,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2755",
@@ -177423,7 +177859,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.57,
    "season_avg_min": 2.6,
    "last10_avg_fp": 0.57,
@@ -177708,7 +178143,9 @@
     2.0,
     0.0
    ],
-   "rank": 437
+   "rank": 437,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4930",
@@ -177748,7 +178185,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.0,
    "season_avg_min": 7.7,
    "last10_avg_fp": 4.0,
@@ -177885,7 +178321,9 @@
     7.5,
     2.0
    ],
-   "rank": 438
+   "rank": 438,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2586",
@@ -177931,7 +178369,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 11.33,
    "season_avg_min": 16.3,
    "last10_avg_fp": 11.33,
@@ -178068,7 +178505,9 @@
     17.0,
     8.0
    ],
-   "rank": 439
+   "rank": 439,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4812",
@@ -178112,7 +178551,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 3.5,
    "last10_avg_fp": 1.0,
@@ -178212,7 +178650,9 @@
     2.0,
     0.0
    ],
-   "rank": 440
+   "rank": 440,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2642",
@@ -178255,7 +178695,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.88,
    "season_avg_min": 3.5,
    "last10_avg_fp": 2.88,
@@ -178429,7 +178868,9 @@
     1.0,
     0.0
    ],
-   "rank": 441
+   "rank": 441,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1713",
@@ -178472,7 +178913,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.83,
    "season_avg_min": 31.4,
    "last10_avg_fp": 17.83,
@@ -178831,7 +179271,9 @@
     8.0,
     9.0
    ],
-   "rank": 442
+   "rank": 442,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1254",
@@ -178874,7 +179316,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 12.28,
    "season_avg_min": 30.0,
    "last10_avg_fp": 12.28,
@@ -179233,7 +179674,9 @@
     2.5,
     12.0
    ],
-   "rank": 443
+   "rank": 443,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4907",
@@ -179276,7 +179719,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 2.0,
    "last10_avg_fp": 0.0,
@@ -179339,7 +179781,9 @@
    "trend": [
     0.0
    ],
-   "rank": 444
+   "rank": 444,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4745",
@@ -179385,7 +179829,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.5,
    "season_avg_min": 7.2,
    "last10_avg_fp": 2.5,
@@ -179596,7 +180039,9 @@
     3.5,
     1.0
    ],
-   "rank": 445
+   "rank": 445,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2360",
@@ -179639,7 +180084,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.57,
    "season_avg_min": 8.1,
    "last10_avg_fp": 3.57,
@@ -179924,7 +180368,9 @@
     0.0,
     1.0
    ],
-   "rank": 446
+   "rank": 446,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4867",
@@ -179967,7 +180413,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.1,
    "season_avg_min": 4.2,
    "last10_avg_fp": 2.1,
@@ -180178,7 +180623,9 @@
     7.0,
     2.5
    ],
-   "rank": 447
+   "rank": 447,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4898",
@@ -180221,7 +180668,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.17,
    "season_avg_min": 2.0,
    "last10_avg_fp": 1.17,
@@ -180358,7 +180804,9 @@
     1.0,
     2.0
    ],
-   "rank": 448
+   "rank": 448,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2603",
@@ -180401,7 +180849,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 8.29,
    "season_avg_min": 15.0,
    "last10_avg_fp": 7.95,
@@ -180797,7 +181244,9 @@
     23.5,
     2.0
    ],
-   "rank": 449
+   "rank": 449,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4949",
@@ -180840,7 +181289,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.04,
    "season_avg_min": 9.5,
    "last10_avg_fp": 4.9,
@@ -181236,7 +181684,9 @@
     10.0,
     1.5
    ],
-   "rank": 450
+   "rank": 450,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2780",
@@ -181277,7 +181727,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.2,
    "season_avg_min": 3.2,
    "last10_avg_fp": 2.2,
@@ -181488,7 +181937,9 @@
     0.0,
     1.0
    ],
-   "rank": 451
+   "rank": 451,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4966",
@@ -181531,7 +181982,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 2.0,
    "last10_avg_fp": 0.0,
@@ -181594,7 +182044,9 @@
    "trend": [
     0.0
    ],
-   "rank": 452
+   "rank": 452,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2485",
@@ -181640,7 +182092,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.19,
    "season_avg_min": 3.2,
    "last10_avg_fp": 2.19,
@@ -181962,7 +182413,9 @@
     3.0,
     1.0
    ],
-   "rank": 453
+   "rank": 453,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2438",
@@ -182002,7 +182455,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 19.0,
    "season_avg_min": 19.0,
    "last10_avg_fp": 19.0,
@@ -182102,7 +182554,9 @@
     24.0,
     14.0
    ],
-   "rank": 454
+   "rank": 454,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2619",
@@ -182145,7 +182599,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.0,
    "season_avg_min": 4.5,
    "last10_avg_fp": 3.0,
@@ -182393,7 +182846,9 @@
     6.0,
     0.0
    ],
-   "rank": 455
+   "rank": 455,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2453",
@@ -182439,7 +182894,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 17.33,
    "season_avg_min": 31.7,
    "last10_avg_fp": 17.33,
@@ -182576,7 +183030,9 @@
     20.5,
     14.0
    ],
-   "rank": 456
+   "rank": 456,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2602",
@@ -182620,7 +183076,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 7.12,
    "season_avg_min": 13.6,
    "last10_avg_fp": 8.0,
@@ -183016,7 +183471,9 @@
     13.0,
     2.0
    ],
-   "rank": 457
+   "rank": 457,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2475",
@@ -183059,7 +183516,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 6.61,
    "season_avg_min": 17.1,
    "last10_avg_fp": 6.61,
@@ -183418,7 +183874,9 @@
     4.0,
     4.0
    ],
-   "rank": 458
+   "rank": 458,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1512",
@@ -183461,7 +183919,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 11.17,
    "season_avg_min": 22.1,
    "last10_avg_fp": 11.15,
@@ -183857,7 +184314,9 @@
     5.5,
     1.0
    ],
-   "rank": 459
+   "rank": 459,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2257",
@@ -183900,7 +184359,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.55,
    "season_avg_min": 10.2,
    "last10_avg_fp": 2.8,
@@ -184296,7 +184754,9 @@
     8.0,
     5.0
    ],
-   "rank": 460
+   "rank": 460,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2317",
@@ -184336,7 +184796,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 9.56,
    "season_avg_min": 15.4,
    "last10_avg_fp": 9.56,
@@ -184695,7 +185154,9 @@
     9.0,
     9.5
    ],
-   "rank": 461
+   "rank": 461,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2763",
@@ -184738,7 +185199,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 6.4,
    "season_avg_min": 14.2,
    "last10_avg_fp": 6.4,
@@ -184949,7 +185409,9 @@
     15.0,
     0.0
    ],
-   "rank": 462
+   "rank": 462,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4870",
@@ -184992,7 +185454,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 4.0,
    "last10_avg_fp": 0.0,
@@ -185055,7 +185516,9 @@
    "trend": [
     0.0
    ],
-   "rank": 463
+   "rank": 463,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4851",
@@ -185095,7 +185558,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.83,
    "season_avg_min": 5.2,
    "last10_avg_fp": 1.83,
@@ -185343,7 +185805,9 @@
     2.0,
     1.0
    ],
-   "rank": 464
+   "rank": 464,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2324",
@@ -185384,7 +185848,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 14.88,
    "season_avg_min": 18.5,
    "last10_avg_fp": 14.88,
@@ -185558,7 +186021,9 @@
     27.0,
     3.0
    ],
-   "rank": 465
+   "rank": 465,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2767",
@@ -185601,7 +186066,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 1.0,
    "season_avg_min": 2.0,
    "last10_avg_fp": 1.0,
@@ -185701,7 +186165,9 @@
     0.0,
     2.0
    ],
-   "rank": 466
+   "rank": 466,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1598",
@@ -185741,7 +186207,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.17,
    "season_avg_min": 8.5,
    "last10_avg_fp": 4.17,
@@ -185989,7 +186454,9 @@
     2.0,
     10.0
    ],
-   "rank": 467
+   "rank": 467,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4740",
@@ -186033,7 +186500,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": -0.5,
    "season_avg_min": 6.0,
    "last10_avg_fp": -0.5,
@@ -186096,7 +186562,9 @@
    "trend": [
     -0.5
    ],
-   "rank": 468
+   "rank": 468,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4937",
@@ -186139,7 +186607,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.0,
    "season_avg_min": 4.5,
    "last10_avg_fp": 2.0,
@@ -186239,7 +186706,9 @@
     0.0,
     4.0
    ],
-   "rank": 469
+   "rank": 469,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1175",
@@ -186279,7 +186748,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.5,
    "season_avg_min": 4.5,
    "last10_avg_fp": 2.5,
@@ -186379,7 +186847,9 @@
     1.0,
     4.0
    ],
-   "rank": 470
+   "rank": 470,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4911",
@@ -186422,7 +186892,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 2.92,
    "season_avg_min": 4.2,
    "last10_avg_fp": 2.92,
@@ -186670,7 +187139,9 @@
     1.0,
     1.0
    ],
-   "rank": 471
+   "rank": 471,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2141",
@@ -186710,7 +187181,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.86,
    "season_avg_min": 2.0,
    "last10_avg_fp": 0.86,
@@ -186995,7 +187465,9 @@
     0.0,
     0.0
    ],
-   "rank": 472
+   "rank": 472,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2734",
@@ -187036,7 +187508,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.67,
    "season_avg_min": 11.3,
    "last10_avg_fp": 3.67,
@@ -187173,7 +187644,9 @@
     2.0,
     0.0
    ],
-   "rank": 473
+   "rank": 473,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4742",
@@ -187214,7 +187687,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 13.25,
    "season_avg_min": 22.3,
    "last10_avg_fp": 14.7,
@@ -187610,7 +188082,9 @@
     11.0,
     4.0
    ],
-   "rank": 474
+   "rank": 474,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1637",
@@ -187654,7 +188128,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 17.88,
    "season_avg_min": 29.5,
    "last10_avg_fp": 17.8,
@@ -188050,7 +188523,9 @@
     20.0,
     14.5
    ],
-   "rank": 475
+   "rank": 475,
+   "small_sample": false,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2773",
@@ -188090,7 +188565,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.5,
    "season_avg_min": 6.0,
    "last10_avg_fp": 3.5,
@@ -188190,7 +188664,9 @@
     6.0,
     1.0
    ],
-   "rank": 476
+   "rank": 476,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2775",
@@ -188231,7 +188707,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 1.0,
    "last10_avg_fp": 0.0,
@@ -188294,7 +188769,9 @@
    "trend": [
     0.0
    ],
-   "rank": 477
+   "rank": 477,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4779",
@@ -188334,7 +188811,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 0.0,
    "season_avg_min": 2.0,
    "last10_avg_fp": 0.0,
@@ -188397,7 +188873,9 @@
    "trend": [
     0.0
    ],
-   "rank": 478
+   "rank": 478,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2416",
@@ -188438,7 +188916,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 8.2,
    "season_avg_min": 16.2,
    "last10_avg_fp": 8.2,
@@ -188649,7 +189126,9 @@
     10.0,
     1.0
    ],
-   "rank": 479
+   "rank": 479,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4886",
@@ -188692,7 +189171,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 5.25,
    "season_avg_min": 11.8,
    "last10_avg_fp": 5.25,
@@ -188866,7 +189344,9 @@
     17.0,
     1.0
    ],
-   "rank": 480
+   "rank": 480,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "1704",
@@ -188909,7 +189389,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 3.5,
    "season_avg_min": 7.0,
    "last10_avg_fp": 3.5,
@@ -189046,7 +189525,9 @@
     2.5,
     2.0
    ],
-   "rank": 481
+   "rank": 481,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4927",
@@ -189089,7 +189570,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 8.5,
    "season_avg_min": 10.0,
    "last10_avg_fp": 8.5,
@@ -189263,7 +189743,9 @@
     9.0,
     3.0
    ],
-   "rank": 482
+   "rank": 482,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4917",
@@ -189306,7 +189788,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": false,
    "season_avg_fp": 2.5,
    "season_avg_min": 4.6,
    "last10_avg_fp": 2.5,
@@ -189628,7 +190109,9 @@
     7.0,
     3.0
    ],
-   "rank": 483
+   "rank": 483,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "4914",
@@ -189671,7 +190154,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": -0.33,
    "season_avg_min": 1.7,
    "last10_avg_fp": -0.33,
@@ -189808,7 +190290,9 @@
     0.0,
     -1.0
    ],
-   "rank": 484
+   "rank": 484,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   },
   {
    "id": "2185",
@@ -189854,7 +190338,6 @@
    "hit40": 0.0,
    "prob30": 0.0,
    "prob40": 0.0,
-   "small_sample": true,
    "season_avg_fp": 4.86,
    "season_avg_min": 10.3,
    "last10_avg_fp": 4.86,
@@ -190139,7 +190622,9 @@
     1.0,
     8.0
    ],
-   "rank": 485
+   "rank": 485,
+   "small_sample": true,
+   "small_sample_threshold": 9.2
   }
  ]
 }
