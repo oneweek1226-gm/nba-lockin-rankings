@@ -1,0 +1,4 @@
+{
+  "_comment": "Manual TF/FF corrections applied after ESPN parsing. Key by game id, then ESPN id or exact player name. Example: {\"games\": {\"401910086\": {\"Andrew Wiggins\": {\"ff\": 1}}}}. Set the full count, not an increment.",
+  "games": {}
+}

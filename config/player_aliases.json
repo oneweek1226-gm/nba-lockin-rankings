@@ -1,0 +1,4 @@
+{
+  "_comment": "Map an ESPN display name (normalised key, optional |TEAM suffix) to a Sleeper player_id. Example: \"nic claxton|BKN\": \"1045\". Run the update once and inspect data/cache/unmatched_players.json to find gaps.",
+  "aliases": {}
+}

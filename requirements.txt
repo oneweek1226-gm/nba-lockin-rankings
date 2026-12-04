@@ -1,0 +1,4 @@
+# Runtime dependencies for the NBA Lock-In data pipeline.
+# Verified with Python 3.12 on 2026-12-04.
+requests==2.34.2
+urllib3==2.8.0

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-04T08:10:27+00:00",
+  "generated_at_hkt": "2026-12-04 16:10 HKT",
+  "league": {
+    "id": "1417917808020361216",
+    "name": "26-27 NBA cup",
+    "season": "2026",
+    "week": 7,
+    "season_type": "regular",
+    "status": "in_season",
+    "teams": 6,
+    "median": true,
+    "roster_positions": [
+      "PG",
+      "SG",
+      "G",
+      "SF",
+      "PF",
+      "F",
+      "C",
+      "UTIL",
+      "UTIL",
+      "BN",
+      "BN",
+      "BN",
+      "BN",
+      "BN"
+    ],
+    "season_start": "2026-10-20",
+    "scoring_settings": {
+      "ast": 1.0,
+      "blk": 2.0,
+      "bonus_ast_15p": 2.0,
+      "bonus_pt_40p": 2.0,
+      "bonus_pt_50p": 2.0,
+      "bonus_reb_20p": 2.0,
+      "dd": 1.0,
+      "ff": -2.0,
+      "pts": 0.5,
+      "reb": 1.0,
+      "stl": 2.0,
+      "td": 2.0,
+      "tf": -2.0,
+      "to": -1.0,
+      "tpm": 0.5
+    }
+  },
+  "teams": [
+    {
+      "id": 1,
+      "name": "Team iamgm",
+      "owner": "iamgm",
+      "owner_id": "1149628123789529088",
+      "is_iamgm": true,
+      "record": null,
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "fpts": 1643,
+      "players_count": 15
+    },
+    {
+      "id": 2,
+      "name": "SkyTree1202",
+      "owner": "SkyTree1202",
+      "owner_id": "1417330443912577024",
+      "is_iamgm": false,
+      "record": null,
+      "wins": 10,
+      "losses": 2,
+      "ties": 0,
+      "fpts": 1765,
+      "players_count": 15
+    },
+    {
+      "id": 3,
+      "name": "pokerkt",
+      "owner": "pokerkt",
+      "owner_id": "646342603578642432",
+      "is_iamgm": false,
+      "record": null,
+      "wins": 5,
+      "losses": 7,
+      "ties": 0,
+      "fpts": 1682,
+      "players_count": 15
+    },
+    {
+      "id": 4,
+      "name": "WhyKTcantwinwithJokic",
+      "owner": "KennethLoo",
+      "owner_id": "1407057688105345024",
+      "is_iamgm": false,
+      "record": null,
+      "wins": 3,
+      "losses": 9,
+      "ties": 0,
+      "fpts": 1572,
+      "players_count": 15
+    },
+    {
+      "id": 5,
+      "name": "TeamTitan",
+      "owner": "Ben1113",
+      "owner_id": "760507190980313088",
+      "is_iamgm": false,
+      "record": null,
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "fpts": 1721,
+      "players_count": 15
+    },
+    {
+      "id": 6,
+      "name": "Lock又串唔lock又串 DLLM",
+      "owner": "NemoJai",
+      "owner_id": "676447561002876928",
+      "is_iamgm": false,
+      "record": null,
+      "wins": 0,
+      "losses": 12,
+      "ties": 0,
+      "fpts": 1413,
+      "players_count": 15
+    }
+  ],
+  "counts": {
+    "players": 485,
+    "free_agents": 395,
+    "rostered": 90,
+    "games": 325,
+    "matched_espn_players": 490,
+    "unmatched_espn_players": 0
+  },
+  "window": {
+    "hit_rate_games": 20,
+    "small_sample_threshold": 8,
+    "weekly_games": 3.5,
+    "recent_days": [
+      7,
+      14
+    ],
+    "detail_games": 10
+  },
+  "scoring": {
+    "pts": 0.5,
+    "tpm": 0.5,
+    "reb": 1.0,
+    "ast": 1.0,
+    "stl": 2.0,
+    "blk": 2.0,
+    "to": -1.0,
+    "tf": -2.0,
+    "ff": -2.0,
+    "dd": 1.0,
+    "td": 2.0,
+    "bonus_pt_40p": 2.0,
+    "bonus_pt_50p": 2.0,
+    "bonus_ast_15p": 2.0,
+    "bonus_reb_20p": 2.0
+  },
+  "zero_weight": [
+    "FGM",
+    "FGA",
+    "FG Missed",
+    "FTM",
+    "FTA",
+    "FT Missed",
+    "3PA",
+    "3P Missed",
+    "OREB",
+    "DREB",
+    "Personal Foul",
+    "Plus/Minus"
+  ],
+  "data_sources": [
+    "Sleeper API（聯盟、名單、球員位置資格）",
+    "ESPN NBA scoreboard / summary（逐場 Box Score、play-by-play）"
+  ],
+  "notes": [
+    "Hit Rate 使用球員最近 20 場有出賽紀錄；少於 8 場標示小樣本。",
+    "3.5 場達標機率為 1-(1-hit_rate)^3.5，屬規劃參考，非實際保證。",
+    "TF/FF 由 ESPN play-by-play 解析；教練與團隊技術犯規不計入球員。",
+    "Usage Proxy = 場均（FGA + 0.44×FTA + TO + AST），為球權參與代理，不是官方 USG%。"
+  ],
+  "cache": {
+    "season": "2026",
+    "file": "data/cache/games_2026.jsonl",
+    "games": 325,
+    "new_or_updated_this_run": 0,
+    "missing_games": 0,
+    "latest_game_date": "2026-12-03"
+  },
+  "latest_game_date": "2026-12-03",
+  "warnings": [],
+  "last_success_hkt": "2026-12-04 16:10 HKT"
+}

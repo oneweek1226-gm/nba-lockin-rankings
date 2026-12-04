@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NBA Lock-In Lab · 26-27 NBA cup</title>
+  <meta name="description" content="6 人 Sleeper Lock-In NBA Fantasy 即時排名、30+ 命中率、3.5 場達標機率與自由市場分析。">
+  <meta name="theme-color" content="#080b10">
+  <meta property="og:title" content="NBA Lock-In Lab">
+  <meta property="og:description" content="6 人 Sleeper Lock-In 排名、Hit Rate 與 FA 分析。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./" aria-label="NBA Lock-In Lab 首頁">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" role="img"><circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 16h26M16 3c5 5 5 21 0 26M16 3c-5 5-5 21 0 26" fill="none" stroke="currentColor" stroke-width="1.4" opacity=".85"/></svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">LOCK-IN <em>LAB</em></span>
+          <span class="brand-sub">NBA Fantasy · 6-team Lock-In</span>
+        </span>
+      </a>
+
+      <div class="league-head">
+        <div class="league-name" id="league-name">26-27 NBA cup</div>
+        <div class="league-tags" id="league-tags">
+          <span class="tag">Season 2026</span>
+          <span class="tag">Week 7</span>
+          <span class="tag tag-accent">Median ON</span>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <span class="status-pill" id="freshness"><span class="dot"></span><span id="freshness-text">載入中</span></span>
+        <a class="btn btn-ghost" href="data/fantasy_rankings.csv" download>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 15.5h12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          下載 CSV
+        </a>
+        <button class="btn btn-primary" id="copy-csv" type="button">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          複製 CSV 連結
+        </button>
+      </div>
+    </div>
+
+    <div class="wrap statusbar">
+      <div class="status-item">
+        <span class="status-label">最後成功更新</span>
+        <strong id="last-updated">—</strong>
+        <span class="status-note" id="latest-game">最新賽事 —</span>
+      </div>
+      <div class="status-item">
+        <span class="status-label">League ID</span>
+        <code id="league-id">1417917808020361216</code>
+      </div>
+      <div class="status-item status-item-wide">
+        <span class="status-label">資料源</span>
+        <span>Sleeper API · ESPN NBA</span>
+        <span class="status-note" id="cache-count">— 場已快取</span>
+      </div>
+      <div class="status-item status-warning" id="warning-item" hidden>
+        <span class="dot dot-warn"></span>
+        <span id="warning-text"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section class="kpis" aria-label="聯盟概況">
+      <article class="kpi card">
+        <span class="kpi-label">追蹤球員</span>
+        <strong class="kpi-value" id="kpi-players">—</strong>
+        <span class="kpi-sub" id="kpi-players-sub">6 隊 · 90 人名單</span>
+      </article>
+      <article class="kpi card">
+        <span class="kpi-label">FA / WAIVERS</span>
+        <strong class="kpi-value" id="kpi-fa">—</strong>
+        <span class="kpi-sub">可撿自由市場</span>
+      </article>
+      <article class="kpi card kpi-mine">
+        <span class="kpi-label">TEAM IAMGM</span>
+        <strong class="kpi-value" id="kpi-mine">—</strong>
+        <span class="kpi-sub">9 先發 · 5 BN · 1 IR</span>
+      </article>
+      <article class="kpi card">
+        <span class="kpi-label">已快取賽事</span>
+        <strong class="kpi-value" id="kpi-games">—</strong>
+        <span class="kpi-sub" id="kpi-games-sub">本季逐場 Box Score</span>
+      </article>
+    </section>
+
+    <section class="controls card" aria-label="篩選與排序">
+      <div class="control-row">
+        <label class="searchbox" for="search">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="搜尋球員、球隊、位置…" autocomplete="off" spellcheck="false">
+          <button type="button" class="search-clear" id="clear-search" aria-label="清除搜尋" hidden>×</button>
+        </label>
+
+        <div class="selectbox">
+          <label for="sort-select">排序</label>
+          <select id="sort-select">
+            <option value="hit30">30+ Hit%</option>
+            <option value="hit40">40+ Hit%</option>
+            <option value="hit24">24+ Hit%</option>
+            <option value="prob30">3.5G 30+ 機率</option>
+            <option value="prob40">3.5G 40+ 機率</option>
+            <option value="last14">近 14 日均分</option>
+            <option value="last7">近 7 日均分</option>
+            <option value="max">單場最高分</option>
+            <option value="avg">本季平均</option>
+            <option value="gp">出賽場數</option>
+            <option value="min">場均上場時間</option>
+            <option value="usage">球權參與</option>
+            <option value="name">球員姓名</option>
+          </select>
+          <button type="button" class="icon-btn" id="sort-dir" aria-label="切換排序方向" title="切換升冪／降冪">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <label class="switch">
+          <input type="checkbox" id="hide-small">
+          <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          <span>隱藏小樣本 <small>(&lt;8 場)</small></span>
+        </label>
+      </div>
+
+      <div class="filter-row">
+        <span class="filter-label">歸屬</span>
+        <div class="chip-scroll" id="ownership-chips" role="group" aria-label="歸屬篩選"></div>
+      </div>
+
+      <div class="filter-row position-row">
+        <span class="filter-label">位置</span>
+        <div class="tabs" id="position-tabs" role="tablist" aria-label="位置分頁"></div>
+        <span class="result-count" id="result-count" aria-live="polite">—</span>
+      </div>
+    </section>
+
+    <section class="table-card card" aria-label="球員排名">
+      <div class="table-head">
+        <div>
+          <h1>球員排名 <span class="title-dot">/</span> <span class="title-sub">Lock-In 決策台</span></h1>
+          <p>以最近 20 場計算 Hit Rate；30+ 為核心 Lock-In 目標線，24+ 為地板線，40+ 為天花板線。</p>
+        </div>
+        <div class="table-legend">
+          <span><i class="legend-dot good"></i>30+</span>
+          <span><i class="legend-dot elite"></i>40+</span>
+          <span><i class="legend-dot floor"></i>24+</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="players-table">
+          <thead>
+            <tr>
+              <th class="col-rank sortable" data-sort="rank" scope="col">#</th>
+              <th class="col-player" scope="col">球員</th>
+              <th class="col-roster" scope="col">歸屬</th>
+              <th class="col-gp sortable" data-sort="gp" scope="col">GP</th>
+              <th class="col-l14 sortable" data-sort="last14" scope="col" title="近 14 天平均 Fantasy Points">L14 平均</th>
+              <th class="col-max sortable" data-sort="max" scope="col" title="本季單場最高 Fantasy Points">最高</th>
+              <th class="col-rate col-rate-24 sortable" data-sort="hit24" scope="col" title="最近 20 場中 FP ≥ 24 的比例">24+</th>
+              <th class="col-rate col-rate-30 col-key sortable" data-sort="hit30" scope="col" title="最近 20 場中 FP ≥ 30 的比例">30+</th>
+              <th class="col-rate col-rate-40 sortable" data-sort="hit40" scope="col" title="最近 20 場中 FP ≥ 40 的比例">40+</th>
+              <th class="col-prob col-key sortable" data-sort="prob30" scope="col" title="1-(1-30+ Hit%)^3.5">3.5G 30+</th>
+              <th class="col-prob col-prob40 sortable" data-sort="prob40" scope="col" title="1-(1-40+ Hit%)^3.5">3.5G 40+</th>
+              <th class="col-min sortable" data-sort="min" scope="col" title="近 10 場平均上場時間">MIN</th>
+              <th class="col-usage sortable" data-sort="usage" scope="col" title="FGA + 0.44×FTA + TO + AST，近 10 場平均">USG-P</th>
+              <th class="col-trend" scope="col">近 10 場</th>
+              <th class="col-expand" scope="col"><span class="sr-only">展開</span></th>
+            </tr>
+          </thead>
+          <tbody id="players-body">
+            <tr class="loading-row"><td colspan="15"><div class="loading"><span class="spinner"></span>正在載入排名資料…</div></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-foot">
+        <span id="table-foot-count">—</span>
+        <span>點擊任一列展開最近 10 場逐場明細</span>
+      </div>
+    </section>
+
+    <section class="legend card" aria-label="計分與指標說明">
+      <details>
+        <summary>
+          <span>計分與指標說明</span>
+          <span class="summary-hint">FP 公式 · Hit Rate · 3.5G 模型</span>
+        </summary>
+        <div class="legend-grid">
+          <div>
+            <h2>單場 FP 公式</h2>
+            <div class="formula">
+              <span>PTS × 0.5</span><span>3PM × 0.5</span><span>REB × 1</span><span>AST × 1</span><span>STL × 2</span><span>BLK × 2</span><span class="neg">TO × −1</span><span class="neg">TF × −2</span><span class="neg">FF × −2</span>
+            </div>
+            <p class="legend-note">Bonus 全部疊加：DD +1、TD +2（大三元合計 +3）、40+ +2、50+ +2（50+ 合計 +4）、15+ AST +2、20+ REB +2。FGM/FGA/FTM/FTA/3PA/OREB/DREB/PF/± 均為 0 分。</p>
+          </div>
+          <div>
+            <h2>核心指標</h2>
+            <ul class="legend-list">
+              <li><strong>Hit Rate</strong>：最近 20 場有出賽紀錄中，FP 達門檻的比例；少於 8 場標示小樣本。</li>
+              <li><strong>3.5G 機率</strong>：<code>1 − (1 − Hit Rate)<sup>3.5</sup></code>，以單週 3.5 場獨立出賽估算，僅供規劃參考。</li>
+              <li><strong>L7 / L14</strong>：以 ET 比賽日期回推 7 / 14 個日曆天內的平均 FP。</li>
+              <li><strong>USG-P</strong>：<code>FGA + 0.44×FTA + TO + AST</code> 的近 10 場平均，是球權參與代理指標，不是官方 USG%。</li>
+            </ul>
+          </div>
+          <div>
+            <h2>資料限制</h2>
+            <ul class="legend-list">
+              <li>ESPN 為公開但非官方端點；若個別日期或欄位缺失，系統保留既有快取並於下次重試。</li>
+              <li>TF/FF 由 ESPN play-by-play 解析；防守三秒屬團隊技術犯規，不計入球員 TF。教練與團隊技術犯規亦不計。</li>
+              <li>傷病、輪休、交易與 Sleeper 名單變動以抓取當下為準；數據可能與 Sleeper 最終結算有時間差。</li>
+              <li>本頁為個人研究工具，不構成投注或交易建議。</li>
+            </ul>
+          </div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div>
+      <span class="footer-brand">NBA LOCK-IN LAB</span>
+      <span> · 非官方球迷專案</span>
+    </div>
+    <div class="footer-meta">
+      <span id="footer-updated">—</span>
+      <span>League Median ON</span>
+      <span>Sleeper + ESPN</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="detail-modal" id="detail-modal" hidden>
+    <div class="detail-modal-backdrop" data-close-detail></div>
+    <div class="detail-modal-panel" id="detail-modal-panel" role="dialog" aria-modal="true" aria-label="球員明細"></div>
+  </div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
