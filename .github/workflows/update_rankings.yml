@@ -1,0 +1,79 @@
+name: Update NBA Lock-In rankings
+
+# HKT 15:30 = UTC 07:30.  GitHub cron is always UTC.
+# The schedule runs every day; the script itself handles off-days and an empty
+# scoreboard without overwriting the existing public data.
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+    inputs:
+      full_backfill:
+        description: "Rebuild the whole season from ESPN box scores"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-lockin-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUNBUFFERED: "1"
+      TZ: Asia/Hong_Kong
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Update rankings data
+        shell: bash
+        run: |
+          if [ "${{ github.event.inputs.full_backfill }}" = "true" ]; then
+            python -m scripts.update_data --full-backfill
+          else
+            python -m scripts.update_data
+          fi
+
+      - name: Commit updated data
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/players.json data/meta.json data/fantasy_rankings.csv data/cache
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update NBA Lock-In rankings ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
+
+      - name: Upload update log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nba-lockin-update-log
+          path: logs/update.log
+          if-no-files-found: ignore
+          retention-days: 14
