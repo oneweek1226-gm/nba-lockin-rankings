@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T16:57:35+00:00",
+ "fetched_at": "2026-12-05T08:31:38+00:00",
  "league": {
   "avatar": null,
   "bracket_id": null,
@@ -1723,7 +1723,7 @@
   },
   "1085": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -5133,7 +5133,7 @@
    ],
    "first_name": "Jrue",
    "full_name": "Jrue Holiday",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Holiday",
    "number": 5,
    "player_id": "1265",
@@ -5941,12 +5941,13 @@
    "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
+    "PF",
     "SF",
     "SG"
    ],
    "first_name": "Kawhi",
    "full_name": "Kawhi Leonard",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Leonard",
    "number": 2,
    "player_id": "1308",
@@ -8512,7 +8513,7 @@
    ],
    "first_name": "Damian",
    "full_name": "Damian Lillard",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Lillard",
    "number": 0,
    "player_id": "1444",
@@ -13657,7 +13658,7 @@
    ],
    "first_name": "Fred",
    "full_name": "Fred VanVleet",
-   "injury_status": "DTD",
+   "injury_status": null,
    "last_name": "VanVleet",
    "number": 5,
    "player_id": "1717",
@@ -14780,7 +14781,7 @@
   },
   "1777": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -18060,7 +18061,7 @@
    ],
    "first_name": "Robert",
    "full_name": "Robert Williams III",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "last_name": "Williams III",
    "number": 35,
    "player_id": "1950",
@@ -18464,7 +18465,7 @@
   },
   "1972": {
    "active": true,
-   "depth_chart_order": 1,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -19520,11 +19521,12 @@
    "espn_id": null,
    "fantasy_positions": [
     "PF",
-    "SF"
+    "SF",
+    "SG"
    ],
    "first_name": "Caleb",
    "full_name": "Caleb Martin",
-   "injury_status": "GTD",
+   "injury_status": "Out",
    "last_name": "Martin",
    "number": 16,
    "player_id": "2028",
@@ -20798,7 +20800,7 @@
    ],
    "first_name": "Luguentz",
    "full_name": "Luguentz Dort",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Dort",
    "number": 0,
    "player_id": "2095",
@@ -24048,7 +24050,7 @@
    ],
    "first_name": "Cade",
    "full_name": "Cade Cunningham",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Cunningham",
    "number": 2,
    "player_id": "2267",
@@ -26481,7 +26483,7 @@
   },
   "2397": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -26952,7 +26954,7 @@
   },
   "2422": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -27643,7 +27645,7 @@
    ],
    "first_name": "Paolo",
    "full_name": "Paolo Banchero",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Banchero",
    "number": 5,
    "player_id": "2458",
@@ -27734,7 +27736,8 @@
    "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
-    "PG"
+    "PG",
+    "SG"
    ],
    "first_name": "Ryan",
    "full_name": "Ryan Rollins",
@@ -27941,7 +27944,8 @@
    "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
-    "C"
+    "C",
+    "PF"
    ],
    "first_name": "Moussa",
    "full_name": "Moussa Diabaté",
@@ -28279,7 +28283,7 @@
   },
   "2492": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -28840,7 +28844,7 @@
    ],
    "first_name": "Quenton",
    "full_name": "Quenton Jackson",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Jackson",
    "number": 29,
    "player_id": "2521",
@@ -29681,6 +29685,7 @@
    "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
+    "PF",
     "SF",
     "SG"
    ],
@@ -29704,7 +29709,7 @@
    ],
    "first_name": "Marcus",
    "full_name": "Marcus Sasser",
-   "injury_status": "GTD",
+   "injury_status": "Out",
    "last_name": "Sasser",
    "number": 8,
    "player_id": "2567",
@@ -30463,7 +30468,7 @@
    ],
    "first_name": "Seth",
    "full_name": "Seth Lundy",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "last_name": "Lundy",
    "number": null,
    "player_id": "2607",
@@ -31013,7 +31018,7 @@
    ],
    "first_name": "Markquis",
    "full_name": "Markquis Nowell",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Nowell",
    "number": null,
    "player_id": "2636",
@@ -31848,7 +31853,7 @@
    ],
    "first_name": "Liam",
    "full_name": "Liam Robbins",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Robbins",
    "number": null,
    "player_id": "2680",
@@ -33129,7 +33134,7 @@
   },
   "2749": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -33265,7 +33270,7 @@
    ],
    "first_name": "N'Faly",
    "full_name": "N'Faly Dante",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Dante",
    "number": null,
    "player_id": "2756",
@@ -33699,7 +33704,7 @@
    ],
    "first_name": "Isaiah",
    "full_name": "Isaiah Crawford",
-   "injury_status": "DTD",
+   "injury_status": null,
    "last_name": "Crawford",
    "number": 27,
    "player_id": "2779",
@@ -34563,7 +34568,7 @@
    ],
    "first_name": "Isaiah",
    "full_name": "Isaiah Stevens",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Stevens",
    "number": null,
    "player_id": "2825",
@@ -35092,7 +35097,7 @@
    ],
    "first_name": "Keion",
    "full_name": "Keion Brooks Jr.",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Brooks Jr.",
    "number": null,
    "player_id": "2853",
@@ -35112,7 +35117,7 @@
    ],
    "first_name": "Emanuel",
    "full_name": "Emanuel Miller",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "last_name": "Miller",
    "number": null,
    "player_id": "2854",
@@ -35150,7 +35155,7 @@
    ],
    "first_name": "Cormac",
    "full_name": "Cormac Ryan",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "last_name": "Ryan",
    "number": 30,
    "player_id": "2856",
@@ -35909,7 +35914,7 @@
    ],
    "first_name": "Yanic Konan",
    "full_name": "Yanic Konan Niederhäuser",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Niederhäuser",
    "number": 14,
    "player_id": "4756",
@@ -36040,7 +36045,7 @@
    ],
    "first_name": "Yang",
    "full_name": "Yang Hansen",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Hansen",
    "number": 16,
    "player_id": "4763",
@@ -37458,7 +37463,7 @@
   },
   "4838": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -37635,7 +37640,7 @@
    ],
    "first_name": "Kadary",
    "full_name": "Kadary Richmond",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Richmond",
    "number": null,
    "player_id": "4847",
@@ -37710,7 +37715,7 @@
    ],
    "first_name": "Julian",
    "full_name": "Julian Reese",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Reese",
    "number": 13,
    "player_id": "4851",
@@ -37990,7 +37995,8 @@
    "espn_id": null,
    "fantasy_positions": [
     "PF",
-    "SF"
+    "SF",
+    "SG"
    ],
    "first_name": "AJ",
    "full_name": "AJ Dybantsa",
@@ -38013,7 +38019,7 @@
    ],
    "first_name": "Ebuka",
    "full_name": "Ebuka Okorie",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Okorie",
    "number": 23,
    "player_id": "4867",
@@ -38254,6 +38260,7 @@
    "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
+    "C",
     "PF",
     "SF"
    ],
@@ -38960,7 +38967,7 @@
    ],
    "first_name": "Tobi",
    "full_name": "Tobi Lawal",
-   "injury_status": "GTD",
+   "injury_status": null,
    "last_name": "Lawal",
    "number": 33,
    "player_id": "4917",
@@ -41311,8 +41318,8 @@
     "4866",
     "1362",
     "2577",
-    "1054",
-    "4754"
+    "4754",
+    "2308"
    ],
    "taxi": null
   },
@@ -41486,7 +41493,7 @@
     "1380",
     "2726",
     "4883",
-    "2267"
+    "1913"
    ],
    "taxi": null
   },
@@ -41541,9 +41548,9 @@
     "4882",
     "2722",
     "2181",
-    "1739",
-    "2275",
     "2574",
+    "2275",
+    "2086",
     "2776"
    ],
    "taxi": null
