@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T09:05:56+00:00",
-  "generated_at_hkt": "2026-12-07 17:05 HKT",
+  "generated_at_utc": "2026-12-07T10:49:03+00:00",
+  "generated_at_hkt": "2026-12-07 18:49 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -123,13 +123,13 @@
       "losses": 13,
       "ties": 0,
       "fpts": 1659,
-      "players_count": 14
+      "players_count": 15
     }
   ],
   "counts": {
     "players": 486,
-    "free_agents": 397,
-    "rostered": 89,
+    "free_agents": 396,
+    "rostered": 90,
     "games": 336,
     "matched_espn_players": 491,
     "unmatched_espn_players": 0
@@ -192,11 +192,11 @@
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
     "games": 336,
-    "new_or_updated_this_run": 11,
+    "new_or_updated_this_run": 9,
     "missing_games": 0,
     "latest_game_date": "2026-12-06"
   },
   "latest_game_date": "2026-12-06",
   "warnings": [],
-  "last_success_hkt": "2026-12-07 17:05 HKT"
+  "last_success_hkt": "2026-12-07 18:49 HKT"
 }

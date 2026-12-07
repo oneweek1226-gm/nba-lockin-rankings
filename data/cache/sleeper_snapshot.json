@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T09:05:55+00:00",
+ "fetched_at": "2026-12-07T10:49:02+00:00",
  "league": {
   "avatar": null,
   "bracket_id": null,
@@ -12,9 +12,9 @@
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
-  "last_message_id": "1435500863010381824",
+  "last_message_id": "1435592982806933504",
   "last_message_text_map": null,
-  "last_message_time": 1796612585359,
+  "last_message_time": 1796634548430,
   "last_pinned_message_id": null,
   "last_read_id": null,
   "league_id": "1417917808020361216",
@@ -68,7 +68,7 @@
    "daily_waivers": 1,
    "daily_waivers_days": 5461,
    "daily_waivers_hour": 1,
-   "daily_waivers_last_ran": 6,
+   "daily_waivers_last_ran": 7,
    "disable_adds": 0,
    "draft_rounds": 3,
    "game_mode": 1,
@@ -41365,7 +41365,7 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 5,
+    "waiver_position": 3,
     "wins": 7
    },
    "starters": [
@@ -41423,19 +41423,19 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 6,
+    "waiver_position": 4,
     "wins": 4
    },
    "starters": [
     "2126",
-    "1698",
-    "1845",
-    "2566",
-    "2304",
-    "2135",
-    "2728",
+    "2313",
+    "2090",
+    "2284",
+    "1535",
     "1433",
-    "2316"
+    "2728",
+    "2304",
+    "1845"
    ],
    "taxi": null
   },
@@ -41458,8 +41458,8 @@
     "1272",
     "1350",
     "1380",
+    "1697",
     "1913",
-    "2040",
     "2179",
     "2259",
     "2267",
@@ -41467,8 +41467,8 @@
     "2590",
     "2726",
     "4748",
-    "4760",
-    "4883"
+    "4758",
+    "4760"
    ],
    "reserve": [
     "2259"
@@ -41485,12 +41485,12 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 4,
+    "waiver_position": 6,
     "wins": 9
    },
    "starters": [
     "2267",
-    "2040",
+    "0",
     "1074",
     "2568",
     "1272",
@@ -41518,6 +41518,7 @@
     "1957",
     "2036",
     "2086",
+    "2157",
     "2181",
     "2275",
     "2438",
@@ -41542,19 +41543,19 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 3,
+    "waiver_position": 5,
     "wins": 1
    },
    "starters": [
-    "1957",
+    "2157",
     "4737",
     "4882",
     "2722",
-    "2181",
+    "2036",
     "1803",
-    "1739",
     "2275",
-    "2776"
+    "1739",
+    "2181"
    ],
    "taxi": null
   }
