@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T10:49:03+00:00",
-  "generated_at_hkt": "2026-12-07 18:49 HKT",
+  "generated_at_utc": "2026-12-08T08:45:10+00:00",
+  "generated_at_hkt": "2026-12-08 16:45 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -88,7 +88,7 @@
     },
     {
       "id": 4,
-      "name": "WhyKTcantwinwithJokic",
+      "name": "禁煙大使",
       "owner": "KennethLoo",
       "owner_id": "1407057688105345024",
       "is_iamgm": false,
@@ -101,7 +101,7 @@
     },
     {
       "id": 5,
-      "name": "TeamTitan",
+      "name": "五條煙！",
       "owner": "Ben1113",
       "owner_id": "760507190980313088",
       "is_iamgm": false,
@@ -114,7 +114,7 @@
     },
     {
       "id": 6,
-      "name": "Lock又串唔lock又串 DLLM",
+      "name": "Toronto Raptors ",
       "owner": "NemoJai",
       "owner_id": "676447561002876928",
       "is_iamgm": false,
@@ -123,15 +123,15 @@
       "losses": 13,
       "ties": 0,
       "fpts": 1659,
-      "players_count": 15
+      "players_count": 14
     }
   ],
   "counts": {
     "players": 486,
-    "free_agents": 396,
-    "rostered": 90,
-    "games": 336,
-    "matched_espn_players": 491,
+    "free_agents": 397,
+    "rostered": 89,
+    "games": 340,
+    "matched_espn_players": 492,
     "unmatched_espn_players": 0
   },
   "window": {
@@ -191,12 +191,12 @@
   "cache": {
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
-    "games": 336,
-    "new_or_updated_this_run": 9,
+    "games": 340,
+    "new_or_updated_this_run": 13,
     "missing_games": 0,
-    "latest_game_date": "2026-12-06"
+    "latest_game_date": "2026-12-07"
   },
-  "latest_game_date": "2026-12-06",
+  "latest_game_date": "2026-12-07",
   "warnings": [],
-  "last_success_hkt": "2026-12-07 18:49 HKT"
+  "last_success_hkt": "2026-12-08 16:45 HKT"
 }
