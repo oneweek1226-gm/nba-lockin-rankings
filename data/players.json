@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-09T09:35:17+00:00",
+ "generated_at_utc": "2026-12-10T01:34:13+00:00",
  "season": "2026",
  "players": [
   {
@@ -896,7 +896,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+   "injury_detail": "Day-To-Day — Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "active": true,
    "number": 7,
    "depth_chart_order": 1,
@@ -1333,8 +1333,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
    "active": true,
    "number": 77,
    "depth_chart_order": 1,
@@ -3327,7 +3327,7 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "SG",
+    "slot": "PG",
     "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
@@ -3761,7 +3761,7 @@
    ],
    "status": "ACT",
    "injury_status": "Out",
-   "injury_detail": "Out — Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "injury_detail": "Out — Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports.",
    "active": true,
    "number": 2,
    "depth_chart_order": 8,
@@ -5362,8 +5362,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Cunningham (knee) won't play Saturday against the Celtics.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Cunningham (knee) is out for Thursday's matchup against the 76ers, Hunter Patterson of The Athletic reports.",
    "active": true,
    "number": 2,
    "depth_chart_order": 1,
@@ -5372,9 +5372,9 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "PG",
-    "is_starter": true,
-    "is_ir": false,
+    "slot": "IR",
+    "is_starter": false,
+    "is_ir": true,
     "is_free_agent": false,
     "is_iamgm": false
    },
@@ -7117,8 +7117,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 27,
    "depth_chart_order": 1,
@@ -10455,7 +10455,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+   "injury_detail": "Day-To-Day — Giddey (hamstring) is probable for Thursday's game against Orlando.",
    "active": true,
    "number": 3,
    "depth_chart_order": 1,
@@ -20251,8 +20251,8 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "G",
-    "is_starter": true,
+    "slot": "BN",
+    "is_starter": false,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": false
@@ -20685,7 +20685,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Out — Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+   "injury_detail": "Out — Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
    "active": true,
    "number": 9,
    "depth_chart_order": 1,
@@ -21127,8 +21127,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Brown (hamstring) has been ruled out for Thursday's game against the Pistons, Derek Bodner of AllPHLY.com reports.",
    "active": true,
    "number": 7,
    "depth_chart_order": 1,
@@ -21946,7 +21946,7 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "UTIL",
+    "slot": "SG",
     "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
@@ -22809,13 +22809,15 @@
    "team_name": "New York Knicks",
    "positions": [
     "SG",
-    "SF"
+    "SF",
+    "PF"
    ],
-   "position_label": "SG/SF",
+   "position_label": "SG/SF/PF",
    "tabs": [
     "SG",
     "G",
     "SF",
+    "PF",
     "F",
     "U"
    ],
@@ -24156,7 +24158,7 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "SF",
+    "slot": "G",
     "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
@@ -28556,8 +28558,8 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "BN",
-    "is_starter": false,
+    "slot": "SF",
+    "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": false
@@ -30747,7 +30749,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Out — Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.",
+   "injury_detail": "Out — Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
    "active": true,
    "number": 4,
    "depth_chart_order": 1,
@@ -30756,9 +30758,9 @@
     "team_id": 5,
     "team_name": "五條煙！",
     "owner": "Ben1113",
-    "slot": "IR",
-    "is_starter": false,
-    "is_ir": true,
+    "slot": "UTIL",
+    "is_starter": true,
+    "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": false
    },
@@ -32506,8 +32508,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "DTD",
+   "injury_detail": "Day-To-Day — Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
    "active": true,
    "number": 30,
    "depth_chart_order": 2,
@@ -32947,7 +32949,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+   "injury_detail": "",
    "active": true,
    "number": 15,
    "depth_chart_order": 1,
@@ -33824,7 +33826,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+   "injury_detail": "Day-To-Day — Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
    "active": true,
    "number": 8,
    "depth_chart_order": 1,
@@ -44797,10 +44799,13 @@
    "team": "OKC",
    "team_name": "Oklahoma City Thunder",
    "positions": [
+    "PF",
     "C"
    ],
-   "position_label": "C",
+   "position_label": "PF/C",
    "tabs": [
+    "PF",
+    "F",
     "C",
     "U"
    ],
@@ -46566,8 +46571,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Holiday (shoulder) is out for Thursday's game in Dallas.",
    "active": true,
    "number": 5,
    "depth_chart_order": 2,
@@ -66967,8 +66972,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "DTD",
+   "injury_detail": "Day-To-Day — Washington (illness) is questionable for Thursday's game against Portland.",
    "active": true,
    "number": 25,
    "depth_chart_order": 1,
@@ -68656,8 +68661,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Reed (ankle) has been ruled out for Thursday's game against the 76ers.",
    "active": true,
    "number": 7,
    "depth_chart_order": 2,
@@ -72028,7 +72033,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+   "injury_detail": "Day-To-Day — Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "active": true,
    "number": 11,
    "depth_chart_order": 1,
@@ -86112,7 +86117,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+   "injury_detail": "Day-To-Day — Thomas (illness) is questionable for Thursday's game in Miami.",
    "active": true,
    "number": 15,
    "depth_chart_order": 2,
@@ -93164,8 +93169,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 16,
    "depth_chart_order": 3,
@@ -102592,8 +102597,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Green (groin) has been ruled out for Thursday's game against the 76ers.",
    "active": true,
    "number": 31,
    "depth_chart_order": 3,
@@ -134656,7 +134661,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Payton (knee) has been ruled out for Monday's game against the Pelicans.",
+   "injury_detail": "Day-To-Day — Payton (knee) is questionable for Thursday's game against the Nuggets.",
    "active": true,
    "number": 0,
    "depth_chart_order": 3,
@@ -140589,8 +140594,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
    "active": true,
    "number": 0,
    "depth_chart_order": 4,
@@ -142350,8 +142355,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 8,
    "depth_chart_order": 2,
@@ -145792,8 +145797,8 @@
     "U"
    ],
    "status": "TWO-WAY",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "DTD",
+   "injury_detail": "Day-To-Day — Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
    "active": true,
    "number": 1,
    "depth_chart_order": 2,
@@ -150405,7 +150410,7 @@
    ],
    "status": "ACT",
    "injury_status": null,
-   "injury_detail": "",
+   "injury_detail": "Day-To-Day — Thiero totaled zero points (0-2 FG, 0-1 3Pt), one assist and one steal over six minutes during Tuesday's 118-114 overtime win over the Hornets.",
    "active": true,
    "number": 1,
    "depth_chart_order": 6,
@@ -162918,7 +162923,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Out — Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "injury_detail": "Out — Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
    "active": true,
    "number": 14,
    "depth_chart_order": 3,
@@ -163428,7 +163433,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+   "injury_detail": "Day-To-Day — Matkovic (Achilles) is probable for Thursday's game against the Nets.",
    "active": true,
    "number": 17,
    "depth_chart_order": 6,
@@ -167300,8 +167305,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "Out",
+   "injury_detail": "Out — Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "active": true,
    "number": 9,
    "depth_chart_order": 4,
@@ -169860,7 +169865,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+   "injury_detail": "Day-To-Day — Mathurin (foot) is questionable for Thursday's game against the Nets.",
    "active": true,
    "number": 24,
    "depth_chart_order": 6,
@@ -171573,8 +171578,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — Sasser (leg) won't play Friday against the Spurs.",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 8,
    "depth_chart_order": 3,
@@ -178069,8 +178074,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Lillard (calf) is out for Thursday's game against Dallas.",
    "active": true,
    "number": 0,
    "depth_chart_order": 1,
@@ -178510,7 +178515,7 @@
    ],
    "status": "ACT",
    "injury_status": "DTD",
-   "injury_detail": "Out — Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "injury_detail": "Out — Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
    "active": true,
    "number": 45,
    "depth_chart_order": 2,
@@ -178949,8 +178954,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 4,
    "depth_chart_order": 1,
@@ -181936,8 +181941,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
    "active": true,
    "number": 0,
    "depth_chart_order": 6,
@@ -183326,8 +183331,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Williams (back) is listed as out for Wednesday's game against Brooklyn.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Williams (back) has been ruled out for Thursday's game against the Suns.",
    "active": true,
    "number": 6,
    "depth_chart_order": 3,
@@ -187274,8 +187279,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Wagner (knee) has been ruled out for Monday's game against the Bulls.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Wagner (knee) has been ruled out for Thursday's game against the Pelicans.",
    "active": true,
    "number": 13,
    "depth_chart_order": 2,
@@ -188953,8 +188958,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 24,
    "depth_chart_order": 1,
@@ -189517,111 +189522,6 @@
    "small_sample_threshold": 10.0
   },
   {
-   "id": "2775",
-   "espn_id": "4432187",
-   "name": "Reece Beekman",
-   "team": "WAS",
-   "team_name": "Washington Wizards",
-   "positions": [
-    "PG"
-   ],
-   "position_label": "PG",
-   "tabs": [
-    "PG",
-    "G",
-    "U"
-   ],
-   "status": "TWO-WAY",
-   "injury_status": null,
-   "injury_detail": "",
-   "active": true,
-   "number": 26,
-   "depth_chart_order": 5,
-   "headshot": "https://sleepercdn.com/content/nba/players/2775.jpg",
-   "roster": {
-    "team_id": null,
-    "team_name": "FA / Waivers",
-    "owner": null,
-    "slot": "FA",
-    "is_starter": false,
-    "is_ir": false,
-    "is_free_agent": true,
-    "is_iamgm": false
-   },
-   "gp": 1,
-   "sample": 1,
-   "hit24": 0.0,
-   "hit30": 0.0,
-   "hit40": 0.0,
-   "prob30": 0.0,
-   "prob40": 0.0,
-   "season_avg_fp": 0.0,
-   "season_avg_min": 1.0,
-   "last10_avg_fp": 0.0,
-   "fp_per_min_l10": 0.0,
-   "max_fp": 0.0,
-   "last10_max_fp": 0.0,
-   "avg_min": 1.0,
-   "usage_proxy": 0.0,
-   "last7": {
-    "games": 0,
-    "avg_fp": null,
-    "max_fp": null,
-    "avg_min": null
-   },
-   "last14": {
-    "games": 0,
-    "avg_fp": null,
-    "max_fp": null,
-    "avg_min": null
-   },
-   "last_game_date": "2026-10-23",
-   "last10": [
-    {
-     "game_id": "401909846",
-     "date": "2026-10-23",
-     "team": "WAS",
-     "opp": "TOR",
-     "home": true,
-     "result": "L 102-112",
-     "min": 1.0,
-     "pts": 0,
-     "fgm": 0,
-     "fga": 0,
-     "tpm": 0,
-     "tpa": 0,
-     "ftm": 0,
-     "fta": 0,
-     "reb": 0,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "pf": 0,
-     "plus_minus": 1,
-     "tf": 0,
-     "ff": 0,
-     "dd": 0,
-     "td": 0,
-     "bonus": {
-      "dd": 0.0,
-      "td": 0.0,
-      "b40": 0.0,
-      "b50": 0.0,
-      "b15ast": 0.0,
-      "b20reb": 0.0
-     },
-     "fp": 0.0
-    }
-   ],
-   "trend": [
-    0.0
-   ],
-   "rank": 477,
-   "small_sample": true,
-   "small_sample_threshold": 10.0
-  },
-  {
    "id": "4779",
    "espn_id": "5157587",
    "name": "Rocco Zikarsky",
@@ -189721,7 +189621,7 @@
    "trend": [
     0.0
    ],
-   "rank": 478,
+   "rank": 477,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -189939,7 +189839,7 @@
     17.0,
     1.0
    ],
-   "rank": 479,
+   "rank": 478,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -190120,7 +190020,7 @@
     2.5,
     2.0
    ],
-   "rank": 480,
+   "rank": 479,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -190338,7 +190238,7 @@
     9.0,
     3.0
    ],
-   "rank": 481,
+   "rank": 480,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -190704,7 +190604,7 @@
     7.0,
     3.0
    ],
-   "rank": 482,
+   "rank": 481,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -190885,7 +190785,7 @@
     0.0,
     -1.0
    ],
-   "rank": 483,
+   "rank": 482,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -191217,7 +191117,7 @@
     1.0,
     8.0
    ],
-   "rank": 484,
+   "rank": 483,
    "small_sample": true,
    "small_sample_threshold": 10.0
   },
@@ -191654,7 +191554,7 @@
     2.0,
     3.0
    ],
-   "rank": 485,
+   "rank": 484,
    "small_sample": false,
    "small_sample_threshold": 10.0
   },
@@ -192095,7 +191995,7 @@
     11.5,
     19.0
    ],
-   "rank": 486,
+   "rank": 485,
    "small_sample": false,
    "small_sample_threshold": 10.0
   }
