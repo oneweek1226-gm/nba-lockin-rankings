@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T01:34:13+00:00",
-  "generated_at_hkt": "2026-12-10 09:34 HKT",
+  "generated_at_utc": "2026-12-10T09:39:50+00:00",
+  "generated_at_hkt": "2026-12-10 17:39 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -198,5 +198,5 @@
   },
   "latest_game_date": "2026-12-08",
   "warnings": [],
-  "last_success_hkt": "2026-12-10 09:34 HKT"
+  "last_success_hkt": "2026-12-10 17:39 HKT"
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-10T01:34:13+00:00",
+ "generated_at_utc": "2026-12-10T09:39:50+00:00",
  "season": "2026",
  "players": [
   {
@@ -895,7 +895,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "active": true,
    "number": 7,
@@ -927,10 +927,10 @@
    "avg_min": 32.0,
    "usage_proxy": 29.2,
    "last7": {
-    "games": 1,
-    "avg_fp": 32.0,
-    "max_fp": 32.0,
-    "avg_min": 34.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 4,
@@ -1343,8 +1343,8 @@
     "team_id": 1,
     "team_name": "Team iamgm",
     "owner": "iamgm",
-    "slot": "G",
-    "is_starter": true,
+    "slot": "BN",
+    "is_starter": false,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": true
@@ -2688,10 +2688,10 @@
    "avg_min": 36.3,
    "usage_proxy": 25.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 39.0,
+    "games": 1,
+    "avg_fp": 43.5,
     "max_fp": 43.5,
-    "avg_min": 38.5
+    "avg_min": 40.0
    },
    "last14": {
     "games": 3,
@@ -7127,8 +7127,8 @@
     "team_id": 2,
     "team_name": "SkyTree1202",
     "owner": "SkyTree1202",
-    "slot": "BN",
-    "is_starter": false,
+    "slot": "UTIL",
+    "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": false
@@ -8483,8 +8483,8 @@
     "team_id": 1,
     "team_name": "Team iamgm",
     "owner": "iamgm",
-    "slot": "BN",
-    "is_starter": false,
+    "slot": "UTIL",
+    "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": true
@@ -8505,10 +8505,10 @@
    "avg_min": 32.6,
    "usage_proxy": 28.4,
    "last7": {
-    "games": 2,
-    "avg_fp": 29.25,
-    "max_fp": 31.0,
-    "avg_min": 36.0
+    "games": 1,
+    "avg_fp": 27.5,
+    "max_fp": 27.5,
+    "avg_min": 39.0
    },
    "last14": {
     "games": 5,
@@ -8945,10 +8945,10 @@
    "avg_min": 34.8,
    "usage_proxy": 32.2,
    "last7": {
-    "games": 2,
-    "avg_fp": 28.25,
+    "games": 1,
+    "avg_fp": 28.5,
     "max_fp": 28.5,
-    "avg_min": 36.5
+    "avg_min": 37.0
    },
    "last14": {
     "games": 4,
@@ -9603,10 +9603,10 @@
    "avg_min": 33.4,
    "usage_proxy": 21.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 26.0,
-    "max_fp": 37.5,
-    "avg_min": 34.5
+    "games": 1,
+    "avg_fp": 14.5,
+    "max_fp": 14.5,
+    "avg_min": 34.0
    },
    "last14": {
     "games": 5,
@@ -10454,7 +10454,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Giddey (hamstring) is probable for Thursday's game against Orlando.",
    "active": true,
    "number": 3,
@@ -10486,10 +10486,10 @@
    "avg_min": 29.4,
    "usage_proxy": 24.0,
    "last7": {
-    "games": 1,
-    "avg_fp": 19.0,
-    "max_fp": 19.0,
-    "avg_min": 26.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 2,
@@ -11366,10 +11366,10 @@
    "avg_min": 30.0,
    "usage_proxy": 14.4,
    "last7": {
-    "games": 2,
-    "avg_fp": 21.75,
-    "max_fp": 24.5,
-    "avg_min": 29.5
+    "games": 1,
+    "avg_fp": 19.0,
+    "max_fp": 19.0,
+    "avg_min": 28.0
    },
    "last14": {
     "games": 5,
@@ -13566,10 +13566,10 @@
    "avg_min": 20.0,
    "usage_proxy": 16.6,
    "last7": {
-    "games": 2,
-    "avg_fp": 13.25,
+    "games": 1,
+    "avg_fp": 19.0,
     "max_fp": 19.0,
-    "avg_min": 20.5
+    "avg_min": 19.0
    },
    "last14": {
     "games": 5,
@@ -18513,10 +18513,10 @@
    "avg_min": 36.2,
    "usage_proxy": 26.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 16.75,
+    "games": 1,
+    "avg_fp": 20.5,
     "max_fp": 20.5,
-    "avg_min": 38.0
+    "avg_min": 36.0
    },
    "last14": {
     "games": 5,
@@ -20684,7 +20684,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
    "active": true,
    "number": 9,
@@ -20694,8 +20694,8 @@
     "team_id": 1,
     "team_name": "Team iamgm",
     "owner": "iamgm",
-    "slot": "UTIL",
-    "is_starter": true,
+    "slot": "BN",
+    "is_starter": false,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": true
@@ -21137,8 +21137,8 @@
     "team_id": 2,
     "team_name": "SkyTree1202",
     "owner": "SkyTree1202",
-    "slot": "F",
-    "is_starter": true,
+    "slot": "BN",
+    "is_starter": false,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": false
@@ -21567,20 +21567,20 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "Out",
-   "injury_detail": "Out — Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+   "injury_status": "GTD",
+   "injury_detail": "Out — Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
    "active": true,
    "number": 23,
    "depth_chart_order": 6,
    "headshot": "https://sleepercdn.com/content/nba/players/1752.jpg",
    "roster": {
-    "team_id": null,
-    "team_name": "FA / Waivers",
-    "owner": null,
-    "slot": "FA",
+    "team_id": 2,
+    "team_name": "SkyTree1202",
+    "owner": "SkyTree1202",
+    "slot": "BN",
     "is_starter": false,
     "is_ir": false,
-    "is_free_agent": true,
+    "is_free_agent": false,
     "is_iamgm": false
    },
    "gp": 8,
@@ -23297,9 +23297,9 @@
    "avg_min": 35.0,
    "usage_proxy": 24.2,
    "last7": {
-    "games": 2,
-    "avg_fp": 27.0,
-    "max_fp": 30.0,
+    "games": 1,
+    "avg_fp": 24.0,
+    "max_fp": 24.0,
     "avg_min": 35.0
    },
    "last14": {
@@ -23737,10 +23737,10 @@
    "avg_min": 27.5,
    "usage_proxy": 16.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.25,
-    "max_fp": 22.5,
-    "avg_min": 22.0
+    "games": 1,
+    "avg_fp": 6.0,
+    "max_fp": 6.0,
+    "avg_min": 18.0
    },
    "last14": {
     "games": 4,
@@ -24595,13 +24595,13 @@
    "depth_chart_order": 1,
    "headshot": "https://sleepercdn.com/content/nba/players/4750.jpg",
    "roster": {
-    "team_id": 2,
-    "team_name": "SkyTree1202",
-    "owner": "SkyTree1202",
-    "slot": "G",
-    "is_starter": true,
+    "team_id": null,
+    "team_name": "FA / Waivers",
+    "owner": null,
+    "slot": "FA",
+    "is_starter": false,
     "is_ir": false,
-    "is_free_agent": false,
+    "is_free_agent": true,
     "is_iamgm": false
    },
    "gp": 24,
@@ -25058,10 +25058,10 @@
    "avg_min": 35.2,
    "usage_proxy": 28.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 19.75,
-    "max_fp": 22.5,
-    "avg_min": 33.5
+    "games": 1,
+    "avg_fp": 17.0,
+    "max_fp": 17.0,
+    "avg_min": 35.0
    },
    "last14": {
     "games": 3,
@@ -27230,8 +27230,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Day-To-Day — McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+   "injury_status": null,
+   "injury_detail": "",
    "active": true,
    "number": 3,
    "depth_chart_order": 1,
@@ -27700,10 +27700,10 @@
    "avg_min": 35.6,
    "usage_proxy": 23.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 20.0,
-    "max_fp": 28.0,
-    "avg_min": 35.5
+    "games": 1,
+    "avg_fp": 12.0,
+    "max_fp": 12.0,
+    "avg_min": 34.0
    },
    "last14": {
     "games": 5,
@@ -29462,10 +29462,10 @@
    "avg_min": 24.8,
    "usage_proxy": 9.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 9.75,
-    "max_fp": 12.5,
-    "avg_min": 24.0
+    "games": 1,
+    "avg_fp": 7.0,
+    "max_fp": 7.0,
+    "avg_min": 19.0
    },
    "last14": {
     "games": 4,
@@ -30748,7 +30748,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
    "active": true,
    "number": 4,
@@ -32508,7 +32508,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
    "active": true,
    "number": 30,
@@ -32948,7 +32948,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": null,
    "injury_detail": "",
    "active": true,
    "number": 15,
@@ -33825,7 +33825,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Anunoby (hamstring) is doubtful for Thursday's game against the Hornets.",
    "active": true,
    "number": 8,
@@ -36897,8 +36897,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Ball (ankle) will remain on the inactive list for Thursday's game in Sacramento.",
    "active": true,
    "number": 1,
    "depth_chart_order": 1,
@@ -37809,10 +37809,10 @@
    "avg_min": 25.1,
    "usage_proxy": 16.0,
    "last7": {
-    "games": 2,
+    "games": 1,
     "avg_fp": 17.0,
     "max_fp": 17.0,
-    "avg_min": 31.0
+    "avg_min": 34.0
    },
    "last14": {
     "games": 5,
@@ -38246,9 +38246,9 @@
    "avg_min": 31.3,
    "usage_proxy": 14.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 27.5,
-    "max_fp": 29.0,
+    "games": 1,
+    "avg_fp": 26.0,
+    "max_fp": 26.0,
     "avg_min": 32.0
    },
    "last14": {
@@ -38686,10 +38686,10 @@
    "avg_min": 31.0,
    "usage_proxy": 21.2,
    "last7": {
-    "games": 2,
-    "avg_fp": 26.0,
-    "max_fp": 28.5,
-    "avg_min": 33.5
+    "games": 1,
+    "avg_fp": 23.5,
+    "max_fp": 23.5,
+    "avg_min": 30.0
    },
    "last14": {
     "games": 5,
@@ -39102,8 +39102,8 @@
     "team_id": 1,
     "team_name": "Team iamgm",
     "owner": "iamgm",
-    "slot": "BN",
-    "is_starter": false,
+    "slot": "G",
+    "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
     "is_iamgm": true
@@ -39124,10 +39124,10 @@
    "avg_min": 31.6,
    "usage_proxy": 23.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 20.5,
+    "games": 1,
+    "avg_fp": 21.5,
     "max_fp": 21.5,
-    "avg_min": 32.5
+    "avg_min": 35.0
    },
    "last14": {
     "games": 4,
@@ -40423,7 +40423,7 @@
     "team_id": 2,
     "team_name": "SkyTree1202",
     "owner": "SkyTree1202",
-    "slot": "UTIL",
+    "slot": "F",
     "is_starter": true,
     "is_ir": false,
     "is_free_agent": false,
@@ -40445,10 +40445,10 @@
    "avg_min": 34.8,
    "usage_proxy": 21.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 23.5,
-    "max_fp": 25.5,
-    "avg_min": 34.0
+    "games": 1,
+    "avg_fp": 21.5,
+    "max_fp": 21.5,
+    "avg_min": 38.0
    },
    "last14": {
     "games": 4,
@@ -43930,8 +43930,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "GTD",
+   "injury_detail": "Day-To-Day — Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
    "active": true,
    "number": 19,
    "depth_chart_order": 2,
@@ -46603,10 +46603,10 @@
    "avg_min": 30.3,
    "usage_proxy": 21.9,
    "last7": {
-    "games": 1,
-    "avg_fp": 11.0,
-    "max_fp": 11.0,
-    "avg_min": 27.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 4,
@@ -47484,10 +47484,10 @@
    "avg_min": 25.0,
    "usage_proxy": 13.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.5,
-    "max_fp": 20.0,
-    "avg_min": 23.0
+    "games": 1,
+    "avg_fp": 9.0,
+    "max_fp": 9.0,
+    "avg_min": 16.0
    },
    "last14": {
     "games": 4,
@@ -52326,10 +52326,10 @@
    "avg_min": 22.7,
    "usage_proxy": 12.0,
    "last7": {
-    "games": 2,
-    "avg_fp": 4.25,
+    "games": 1,
+    "avg_fp": 6.5,
     "max_fp": 6.5,
-    "avg_min": 20.5
+    "avg_min": 20.0
    },
    "last14": {
     "games": 4,
@@ -54087,10 +54087,10 @@
    "avg_min": 30.2,
    "usage_proxy": 17.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 25.25,
+    "games": 1,
+    "avg_fp": 25.5,
     "max_fp": 25.5,
-    "avg_min": 35.0
+    "avg_min": 32.0
    },
    "last14": {
     "games": 5,
@@ -57028,10 +57028,10 @@
    "avg_min": 33.8,
    "usage_proxy": 15.0,
    "last7": {
-    "games": 2,
-    "avg_fp": 18.5,
-    "max_fp": 27.0,
-    "avg_min": 35.5
+    "games": 1,
+    "avg_fp": 10.0,
+    "max_fp": 10.0,
+    "avg_min": 37.0
    },
    "last14": {
     "games": 5,
@@ -58351,10 +58351,10 @@
    "avg_min": 28.8,
    "usage_proxy": 18.2,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.5,
-    "max_fp": 17.0,
-    "avg_min": 33.5
+    "games": 1,
+    "avg_fp": 12.0,
+    "max_fp": 12.0,
+    "avg_min": 34.0
    },
    "last14": {
     "games": 5,
@@ -59669,10 +59669,10 @@
    "avg_min": 30.3,
    "usage_proxy": 18.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.75,
-    "max_fp": 18.5,
-    "avg_min": 25.5
+    "games": 1,
+    "avg_fp": 11.0,
+    "max_fp": 11.0,
+    "avg_min": 21.0
    },
    "last14": {
     "games": 4,
@@ -60992,10 +60992,10 @@
    "avg_min": 22.2,
    "usage_proxy": 19.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 17.25,
+    "games": 1,
+    "avg_fp": 21.0,
     "max_fp": 21.0,
-    "avg_min": 21.5
+    "avg_min": 24.0
    },
    "last14": {
     "games": 4,
@@ -62675,10 +62675,10 @@
    "avg_min": 22.9,
    "usage_proxy": 10.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 26.5,
-    "max_fp": 28.0,
-    "avg_min": 25.5
+    "games": 1,
+    "avg_fp": 25.0,
+    "max_fp": 25.0,
+    "avg_min": 26.0
    },
    "last14": {
     "games": 5,
@@ -66562,10 +66562,10 @@
    "avg_min": 28.1,
    "usage_proxy": 14.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 21.75,
+    "games": 1,
+    "avg_fp": 22.0,
     "max_fp": 22.0,
-    "avg_min": 29.5
+    "avg_min": 31.0
    },
    "last14": {
     "games": 4,
@@ -66972,7 +66972,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Washington (illness) is questionable for Thursday's game against Portland.",
    "active": true,
    "number": 25,
@@ -67884,10 +67884,10 @@
    "avg_min": 27.5,
    "usage_proxy": 22.6,
    "last7": {
-    "games": 2,
-    "avg_fp": 15.0,
+    "games": 1,
+    "avg_fp": 21.0,
     "max_fp": 21.0,
-    "avg_min": 29.5
+    "avg_min": 33.0
    },
    "last14": {
     "games": 4,
@@ -69104,8 +69104,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "",
+   "injury_status": "GTD",
+   "injury_detail": "Day-To-Day — Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
    "active": true,
    "number": 4,
    "depth_chart_order": 2,
@@ -72032,7 +72032,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
    "active": true,
    "number": 11,
@@ -72064,10 +72064,10 @@
    "avg_min": 24.6,
    "usage_proxy": 15.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 11.75,
-    "max_fp": 14.5,
-    "avg_min": 24.0
+    "games": 1,
+    "avg_fp": 9.0,
+    "max_fp": 9.0,
+    "avg_min": 19.0
    },
    "last14": {
     "games": 5,
@@ -76468,10 +76468,10 @@
    "avg_min": 23.5,
    "usage_proxy": 9.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 15.0,
-    "max_fp": 20.0,
-    "avg_min": 24.5
+    "games": 1,
+    "avg_fp": 10.0,
+    "max_fp": 10.0,
+    "avg_min": 26.0
    },
    "last14": {
     "games": 4,
@@ -83944,10 +83944,10 @@
    "avg_min": 17.5,
    "usage_proxy": 9.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.5,
-    "max_fp": 15.0,
-    "avg_min": 15.5
+    "games": 1,
+    "avg_fp": 14.0,
+    "max_fp": 14.0,
+    "avg_min": 17.0
    },
    "last14": {
     "games": 5,
@@ -86116,7 +86116,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Thomas (illness) is questionable for Thursday's game in Miami.",
    "active": true,
    "number": 15,
@@ -86148,10 +86148,10 @@
    "avg_min": 22.7,
    "usage_proxy": 13.6,
    "last7": {
-    "games": 1,
-    "avg_fp": 8.0,
-    "max_fp": 8.0,
-    "avg_min": 16.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 3,
@@ -87471,10 +87471,10 @@
    "avg_min": 24.2,
    "usage_proxy": 11.0,
    "last7": {
-    "games": 2,
-    "avg_fp": 12.5,
-    "max_fp": 16.0,
-    "avg_min": 23.5
+    "games": 1,
+    "avg_fp": 9.0,
+    "max_fp": 9.0,
+    "avg_min": 20.0
    },
    "last14": {
     "games": 5,
@@ -87914,10 +87914,10 @@
    "avg_min": 23.7,
    "usage_proxy": 9.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 12.25,
+    "games": 1,
+    "avg_fp": 15.0,
     "max_fp": 15.0,
-    "avg_min": 19.5
+    "avg_min": 21.0
    },
    "last14": {
     "games": 5,
@@ -94524,10 +94524,10 @@
    "avg_min": 26.1,
    "usage_proxy": 13.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 11.0,
+    "games": 1,
+    "avg_fp": 18.0,
     "max_fp": 18.0,
-    "avg_min": 23.0
+    "avg_min": 29.0
    },
    "last14": {
     "games": 5,
@@ -94933,8 +94933,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
    "active": true,
    "number": 10,
    "depth_chart_order": 2,
@@ -96904,10 +96904,10 @@
    "avg_min": 12.9,
    "usage_proxy": 8.4,
    "last7": {
-    "games": 2,
-    "avg_fp": 8.25,
+    "games": 1,
+    "avg_fp": 12.5,
     "max_fp": 12.5,
-    "avg_min": 14.5
+    "avg_min": 16.0
    },
    "last14": {
     "games": 5,
@@ -101304,10 +101304,10 @@
    "avg_min": 25.4,
    "usage_proxy": 11.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 6.0,
-    "max_fp": 12.0,
-    "avg_min": 26.0
+    "games": 1,
+    "avg_fp": 0.0,
+    "max_fp": 0.0,
+    "avg_min": 24.0
    },
    "last14": {
     "games": 4,
@@ -104392,10 +104392,10 @@
    "avg_min": 14.4,
    "usage_proxy": 7.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 9.0,
-    "max_fp": 13.0,
-    "avg_min": 22.0
+    "games": 1,
+    "avg_fp": 5.0,
+    "max_fp": 5.0,
+    "avg_min": 19.0
    },
    "last14": {
     "games": 4,
@@ -105275,10 +105275,10 @@
    "avg_min": 13.1,
    "usage_proxy": 7.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 14.0,
+    "games": 1,
+    "avg_fp": 21.0,
     "max_fp": 21.0,
-    "avg_min": 20.0
+    "avg_min": 27.0
    },
    "last14": {
     "games": 3,
@@ -107477,10 +107477,10 @@
    "avg_min": 16.3,
    "usage_proxy": 11.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 11.0,
-    "max_fp": 12.5,
-    "avg_min": 16.5
+    "games": 1,
+    "avg_fp": 9.5,
+    "max_fp": 9.5,
+    "avg_min": 14.0
    },
    "last14": {
     "games": 3,
@@ -107661,10 +107661,10 @@
    "avg_min": 28.0,
    "usage_proxy": 10.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 7.5,
-    "max_fp": 9.0,
-    "avg_min": 24.5
+    "games": 1,
+    "avg_fp": 6.0,
+    "max_fp": 6.0,
+    "avg_min": 21.0
    },
    "last14": {
     "games": 5,
@@ -108982,10 +108982,10 @@
    "avg_min": 17.8,
    "usage_proxy": 9.6,
    "last7": {
-    "games": 2,
-    "avg_fp": 3.75,
+    "games": 1,
+    "avg_fp": 5.5,
     "max_fp": 5.5,
-    "avg_min": 16.5
+    "avg_min": 12.0
    },
    "last14": {
     "games": 4,
@@ -111953,10 +111953,10 @@
    "avg_min": 9.8,
    "usage_proxy": 4.1,
    "last7": {
-    "games": 2,
-    "avg_fp": 7.75,
-    "max_fp": 10.5,
-    "avg_min": 13.0
+    "games": 1,
+    "avg_fp": 5.0,
+    "max_fp": 5.0,
+    "avg_min": 10.0
    },
    "last14": {
     "games": 5,
@@ -115692,10 +115692,10 @@
    "avg_min": 23.0,
    "usage_proxy": 7.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 8.0,
+    "games": 1,
+    "avg_fp": 11.0,
     "max_fp": 11.0,
-    "avg_min": 21.5
+    "avg_min": 24.0
    },
    "last14": {
     "games": 4,
@@ -116569,9 +116569,9 @@
    "avg_min": 15.7,
    "usage_proxy": 6.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 9.25,
-    "max_fp": 12.0,
+    "games": 1,
+    "avg_fp": 6.5,
+    "max_fp": 6.5,
     "avg_min": 16.0
    },
    "last14": {
@@ -117009,10 +117009,10 @@
    "avg_min": 15.5,
    "usage_proxy": 8.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 9.0,
-    "max_fp": 17.0,
-    "avg_min": 19.5
+    "games": 1,
+    "avg_fp": 1.0,
+    "max_fp": 1.0,
+    "avg_min": 15.0
    },
    "last14": {
     "games": 4,
@@ -119210,10 +119210,10 @@
    "avg_min": 21.2,
    "usage_proxy": 8.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 6.75,
+    "games": 1,
+    "avg_fp": 8.5,
     "max_fp": 8.5,
-    "avg_min": 17.5
+    "avg_min": 18.0
    },
    "last14": {
     "games": 4,
@@ -123423,10 +123423,10 @@
    "avg_min": 17.2,
    "usage_proxy": 7.8,
    "last7": {
-    "games": 2,
-    "avg_fp": 5.0,
+    "games": 1,
+    "avg_fp": 6.0,
     "max_fp": 6.0,
-    "avg_min": 16.0
+    "avg_min": 18.0
    },
    "last14": {
     "games": 4,
@@ -126018,10 +126018,10 @@
    "avg_min": 27.4,
    "usage_proxy": 9.8,
    "last7": {
-    "games": 2,
-    "avg_fp": 6.75,
-    "max_fp": 7.0,
-    "avg_min": 18.5
+    "games": 1,
+    "avg_fp": 6.5,
+    "max_fp": 6.5,
+    "avg_min": 19.0
    },
    "last14": {
     "games": 4,
@@ -127962,10 +127962,10 @@
    "avg_min": 12.4,
    "usage_proxy": 5.7,
    "last7": {
-    "games": 2,
-    "avg_fp": 11.25,
+    "games": 1,
+    "avg_fp": 15.5,
     "max_fp": 15.5,
-    "avg_min": 21.5
+    "avg_min": 22.0
    },
    "last14": {
     "games": 4,
@@ -128843,10 +128843,10 @@
    "avg_min": 10.4,
    "usage_proxy": 5.0,
    "last7": {
-    "games": 2,
-    "avg_fp": 7.25,
-    "max_fp": 8.5,
-    "avg_min": 10.5
+    "games": 1,
+    "avg_fp": 6.0,
+    "max_fp": 6.0,
+    "avg_min": 12.0
    },
    "last14": {
     "games": 2,
@@ -133003,10 +133003,10 @@
    "avg_min": 15.5,
    "usage_proxy": 6.4,
    "last7": {
-    "games": 2,
+    "games": 1,
     "avg_fp": 9.0,
     "max_fp": 9.0,
-    "avg_min": 15.0
+    "avg_min": 13.0
    },
    "last14": {
     "games": 5,
@@ -134660,7 +134660,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Payton (knee) is questionable for Thursday's game against the Nuggets.",
    "active": true,
    "number": 0,
@@ -139415,10 +139415,10 @@
    "avg_min": 9.4,
    "usage_proxy": 5.3,
    "last7": {
-    "games": 2,
-    "avg_fp": 6.0,
+    "games": 1,
+    "avg_fp": 11.0,
     "max_fp": 11.0,
-    "avg_min": 13.5
+    "avg_min": 24.0
    },
    "last14": {
     "games": 3,
@@ -142387,10 +142387,10 @@
    "avg_min": 9.8,
    "usage_proxy": 2.6,
    "last7": {
-    "games": 1,
-    "avg_fp": 4.0,
-    "max_fp": 4.0,
-    "avg_min": 10.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 3,
@@ -145797,7 +145797,7 @@
     "U"
    ],
    "status": "TWO-WAY",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
    "active": true,
    "number": 1,
@@ -146266,10 +146266,10 @@
    "avg_min": 13.2,
    "usage_proxy": 6.7,
    "last7": {
-    "games": 2,
+    "games": 1,
     "avg_fp": 5.0,
     "max_fp": 5.0,
-    "avg_min": 7.5
+    "avg_min": 12.0
    },
    "last14": {
     "games": 2,
@@ -149121,9 +149121,9 @@
    "avg_min": 14.6,
    "usage_proxy": 5.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 7.0,
-    "max_fp": 8.0,
+    "games": 1,
+    "avg_fp": 6.0,
+    "max_fp": 6.0,
     "avg_min": 15.0
    },
    "last14": {
@@ -150409,8 +150409,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": null,
-   "injury_detail": "Day-To-Day — Thiero totaled zero points (0-2 FG, 0-1 3Pt), one assist and one steal over six minutes during Tuesday's 118-114 overtime win over the Hornets.",
+   "injury_status": "GTD",
+   "injury_detail": "Day-To-Day — Thiero (illness) is listed as questionable for Thursday's game against Utah.",
    "active": true,
    "number": 1,
    "depth_chart_order": 6,
@@ -153006,10 +153006,10 @@
    "avg_min": 15.3,
    "usage_proxy": 5.8,
    "last7": {
-    "games": 2,
-    "avg_fp": 2.0,
+    "games": 1,
+    "avg_fp": 3.0,
     "max_fp": 3.0,
-    "avg_min": 7.5
+    "avg_min": 12.0
    },
    "last14": {
     "games": 4,
@@ -155163,10 +155163,10 @@
    "avg_min": 11.7,
    "usage_proxy": 3.9,
    "last7": {
-    "games": 2,
-    "avg_fp": 2.0,
-    "max_fp": 4.0,
-    "avg_min": 6.5
+    "games": 1,
+    "avg_fp": 0.0,
+    "max_fp": 0.0,
+    "avg_min": 7.0
    },
    "last14": {
     "games": 3,
@@ -157726,10 +157726,10 @@
    "avg_min": 5.2,
    "usage_proxy": 2.3,
    "last7": {
-    "games": 1,
-    "avg_fp": 0.0,
-    "max_fp": 0.0,
-    "avg_min": 2.0
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
    },
    "last14": {
     "games": 2,
@@ -160291,8 +160291,8 @@
    "avg_min": 12.1,
    "usage_proxy": 6.2,
    "last7": {
-    "games": 2,
-    "avg_fp": 2.0,
+    "games": 1,
+    "avg_fp": 3.0,
     "max_fp": 3.0,
     "avg_min": 8.0
    },
@@ -162922,7 +162922,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
    "active": true,
    "number": 14,
@@ -163432,7 +163432,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Matkovic (Achilles) is probable for Thursday's game against the Nets.",
    "active": true,
    "number": 17,
@@ -165109,10 +165109,10 @@
    "avg_min": 3.5,
    "usage_proxy": 1.5,
    "last7": {
-    "games": 2,
-    "avg_fp": 1.5,
-    "max_fp": 2.0,
-    "avg_min": 3.5
+    "games": 1,
+    "avg_fp": 1.0,
+    "max_fp": 1.0,
+    "avg_min": 4.0
    },
    "last14": {
     "games": 2,
@@ -167337,10 +167337,10 @@
    "avg_min": 11.0,
    "usage_proxy": 4.8,
    "last7": {
-    "games": 2,
-    "avg_fp": 1.0,
-    "max_fp": 2.0,
-    "avg_min": 2.0
+    "games": 1,
+    "avg_fp": 0.0,
+    "max_fp": 0.0,
+    "avg_min": 1.0
    },
    "last14": {
     "games": 3,
@@ -169311,10 +169311,10 @@
    "avg_min": 2.0,
    "usage_proxy": 1.4,
    "last7": {
-    "games": 2,
-    "avg_fp": 0.25,
+    "games": 1,
+    "avg_fp": 0.5,
     "max_fp": 0.5,
-    "avg_min": 2.0
+    "avg_min": 1.0
    },
    "last14": {
     "games": 2,
@@ -169864,7 +169864,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Mathurin (foot) is questionable for Thursday's game against the Nets.",
    "active": true,
    "number": 24,
@@ -178514,7 +178514,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "injury_detail": "Out — Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
    "active": true,
    "number": 45,
@@ -182891,8 +182891,8 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
-   "injury_detail": "Out — Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "injury_status": "Out",
+   "injury_detail": "Out — Clark (hamstring) is out for Thursday's game in Sacramento.",
    "active": true,
    "number": 7,
    "depth_chart_order": 7,
