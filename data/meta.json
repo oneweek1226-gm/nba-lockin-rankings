@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-12T09:00:14+00:00",
-  "generated_at_hkt": "2026-12-12 17:00 HKT",
+  "generated_at_utc": "2026-12-13T09:18:43+00:00",
+  "generated_at_hkt": "2026-12-13 17:18 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -88,7 +88,7 @@
     },
     {
       "id": 4,
-      "name": "對面支煙熄咗😢",
+      "name": "4條J",
       "owner": "KennethLoo",
       "owner_id": "1407057688105345024",
       "is_iamgm": false,
@@ -127,11 +127,11 @@
     }
   ],
   "counts": {
-    "players": 484,
-    "free_agents": 394,
+    "players": 485,
+    "free_agents": 395,
     "rostered": 90,
-    "games": 356,
-    "matched_espn_players": 492,
+    "games": 364,
+    "matched_espn_players": 493,
     "unmatched_espn_players": 0
   },
   "window": {
@@ -191,12 +191,12 @@
   "cache": {
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
-    "games": 356,
-    "new_or_updated_this_run": 14,
+    "games": 364,
+    "new_or_updated_this_run": 22,
     "missing_games": 0,
-    "latest_game_date": "2026-12-11"
+    "latest_game_date": "2026-12-12"
   },
-  "latest_game_date": "2026-12-11",
+  "latest_game_date": "2026-12-12",
   "warnings": [],
-  "last_success_hkt": "2026-12-12 17:00 HKT"
+  "last_success_hkt": "2026-12-13 17:18 HKT"
 }
