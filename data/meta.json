@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:45:13+00:00",
-  "generated_at_hkt": "2026-12-14 17:45 HKT",
+  "generated_at_utc": "2026-12-14T09:57:45+00:00",
+  "generated_at_hkt": "2026-12-14 17:57 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -192,11 +192,11 @@
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
     "games": 370,
-    "new_or_updated_this_run": 15,
+    "new_or_updated_this_run": 14,
     "missing_games": 0,
     "latest_game_date": "2026-12-13"
   },
   "latest_game_date": "2026-12-13",
   "warnings": [],
-  "last_success_hkt": "2026-12-14 17:45 HKT"
+  "last_success_hkt": "2026-12-14 17:57 HKT"
 }
