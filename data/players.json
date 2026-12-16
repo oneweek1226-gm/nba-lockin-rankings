@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-16T07:32:11+00:00",
+ "generated_at_utc": "2026-12-16T08:25:43+00:00",
  "season": "2026",
  "players": [
   {
@@ -896,7 +896,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Doncic (calf) is questionable for Wednesday's game in Minnesota.",
    "active": true,
    "number": 77,
@@ -4046,7 +4046,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
    "active": true,
    "number": 28,
@@ -8180,7 +8180,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Haliburton (calf) is questionable for Wednesday's game against the Warriors.",
    "active": true,
    "number": 0,
@@ -15377,7 +15377,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Irving (thumb) is questionable for Wednesday's game against the Nets.",
    "active": true,
    "number": 11,
@@ -16254,7 +16254,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
    "active": true,
    "number": 20,
@@ -29758,7 +29758,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Sarr (foot) is questionable for Wednesday's game against the Celtics.",
    "active": true,
    "number": 20,
@@ -40755,7 +40755,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
    "active": true,
    "number": 55,
@@ -53080,7 +53080,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Beringer (knee) is questionable to play Wednesday against the Lakers.",
    "active": true,
    "number": 19,
@@ -54844,7 +54844,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
    "active": true,
    "number": 13,
@@ -57053,7 +57053,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
    "active": true,
    "number": 9,
@@ -62782,7 +62782,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Washington (finger) is doubtful for Wednesday's game against the Nets.",
    "active": true,
    "number": 25,
@@ -69315,7 +69315,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Green (shoulder) is listed as questionable for Wednesday's game against the Pacers.",
    "active": true,
    "number": 23,
@@ -70196,7 +70196,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
    "active": true,
    "number": 11,
@@ -73717,7 +73717,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Murray-Boyles (leg) is questionable for Wednesday against the Spurs, per Vivek Jacob of the Raptors' official site.",
    "active": true,
    "number": 30,
@@ -83582,7 +83582,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
    "active": true,
    "number": 4,
@@ -89411,7 +89411,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
    "active": true,
    "number": 5,
@@ -103961,7 +103961,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
    "active": true,
    "number": 15,
@@ -119309,7 +119309,7 @@
   {
    "id": "4868",
    "espn_id": "5060701",
-   "name": "Christian Anderson Jr.",
+   "name": "Christian Anderson",
    "team": "CHA",
    "team_name": "Charlotte Hornets",
    "positions": [
@@ -120130,7 +120130,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Miller (illness) is questionable for Wednesday's game against the Jazz.",
    "active": true,
    "number": 11,
@@ -133865,7 +133865,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
    "active": true,
    "number": 18,
@@ -152769,7 +152769,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
    "active": true,
    "number": 8,
@@ -162500,6 +162500,113 @@
    "small_sample_threshold": 11.2
   },
   {
+   "id": "4972",
+   "espn_id": "5106708",
+   "name": "John Ukomadu",
+   "team": "WAS",
+   "team_name": "Washington Wizards",
+   "positions": [
+    "SF",
+    "PF"
+   ],
+   "position_label": "SF/PF",
+   "tabs": [
+    "SF",
+    "PF",
+    "F",
+    "U"
+   ],
+   "status": "TWO-WAY",
+   "injury_status": null,
+   "injury_detail": "",
+   "active": true,
+   "number": 14,
+   "depth_chart_order": 7,
+   "headshot": "https://sleepercdn.com/content/nba/players/4972.jpg",
+   "roster": {
+    "team_id": null,
+    "team_name": "FA / Waivers",
+    "owner": null,
+    "slot": "FA",
+    "is_starter": false,
+    "is_ir": false,
+    "is_free_agent": true,
+    "is_iamgm": false
+   },
+   "gp": 1,
+   "sample": 1,
+   "hit24": 0.0,
+   "hit30": 0.0,
+   "hit40": 0.0,
+   "prob30": 0.0,
+   "prob40": 0.0,
+   "season_avg_fp": 1.5,
+   "season_avg_min": 3.0,
+   "last10_avg_fp": 1.5,
+   "fp_per_min_l10": 0.5,
+   "max_fp": 1.5,
+   "last10_max_fp": 1.5,
+   "avg_min": 3.0,
+   "usage_proxy": 0.9,
+   "last7": {
+    "games": 1,
+    "avg_fp": 1.5,
+    "max_fp": 1.5,
+    "avg_min": 3.0
+   },
+   "last14": {
+    "games": 1,
+    "avg_fp": 1.5,
+    "max_fp": 1.5,
+    "avg_min": 3.0
+   },
+   "last_game_date": "2026-12-14",
+   "last10": [
+    {
+     "game_id": "401910107",
+     "date": "2026-12-14",
+     "team": "WAS",
+     "opp": "BOS",
+     "home": false,
+     "result": "L 103-134",
+     "min": 3.0,
+     "pts": 1,
+     "fgm": 0,
+     "fga": 0,
+     "tpm": 0,
+     "tpa": 0,
+     "ftm": 1,
+     "fta": 2,
+     "reb": 1,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "pf": 0,
+     "plus_minus": -3,
+     "tf": 0,
+     "ff": 0,
+     "dd": 0,
+     "td": 0,
+     "bonus": {
+      "dd": 0.0,
+      "td": 0.0,
+      "b40": 0.0,
+      "b50": 0.0,
+      "b15ast": 0.0,
+      "b20reb": 0.0
+     },
+     "fp": 1.5
+    }
+   ],
+   "trend": [
+    1.5
+   ],
+   "rank": 386,
+   "small_sample": true,
+   "small_sample_threshold": 11.2
+  },
+  {
    "id": "1779",
    "espn_id": "4066262",
    "name": "Malik Monk",
@@ -162935,7 +163042,7 @@
     4.0,
     -1.0
    ],
-   "rank": 386,
+   "rank": 387,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -163372,7 +163479,7 @@
     1.0,
     2.0
    ],
-   "rank": 387,
+   "rank": 388,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -163812,7 +163919,7 @@
     0.0,
     1.0
    ],
-   "rank": 388,
+   "rank": 389,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -164252,7 +164359,7 @@
     3.0,
     1.0
    ],
-   "rank": 389,
+   "rank": 390,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -164692,7 +164799,7 @@
     1.0,
     2.0
    ],
-   "rank": 390,
+   "rank": 391,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -164947,7 +165054,7 @@
     0.0,
     1.0
    ],
-   "rank": 391,
+   "rank": 392,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -165387,7 +165494,7 @@
     2.0,
     0.0
    ],
-   "rank": 392,
+   "rank": 393,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -165716,7 +165823,7 @@
     1.0,
     1.0
    ],
-   "rank": 393,
+   "rank": 394,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -166157,7 +166264,7 @@
     0.0,
     3.0
    ],
-   "rank": 394,
+   "rank": 395,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -166600,7 +166707,7 @@
     3.0,
     1.0
    ],
-   "rank": 395,
+   "rank": 396,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -166781,7 +166888,7 @@
     2.0,
     1.0
    ],
-   "rank": 396,
+   "rank": 397,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -167218,7 +167325,7 @@
     1.0,
     1.0
    ],
-   "rank": 397,
+   "rank": 398,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -167659,7 +167766,7 @@
     3.0,
     1.0
    ],
-   "rank": 398,
+   "rank": 399,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -168099,7 +168206,7 @@
     0.0,
     2.0
    ],
-   "rank": 399,
+   "rank": 400,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -168392,7 +168499,7 @@
     0.0,
     1.0
    ],
-   "rank": 400,
+   "rank": 401,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -168832,7 +168939,7 @@
     1.0,
     0.0
    ],
-   "rank": 401,
+   "rank": 402,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -169273,7 +169380,7 @@
     1.0,
     0.0
    ],
-   "rank": 402,
+   "rank": 403,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -169711,7 +169818,7 @@
     1.0,
     0.0
    ],
-   "rank": 403,
+   "rank": 404,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -170151,7 +170258,7 @@
     0.0,
     1.0
    ],
-   "rank": 404,
+   "rank": 405,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -170292,7 +170399,7 @@
     0.0,
     0.5
    ],
-   "rank": 405,
+   "rank": 406,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -170732,7 +170839,7 @@
     0.0,
     0.0
    ],
-   "rank": 406,
+   "rank": 407,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -171173,7 +171280,7 @@
     0.0,
     0.0
    ],
-   "rank": 407,
+   "rank": 408,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -171280,7 +171387,7 @@
    "trend": [
     0.0
    ],
-   "rank": 408,
+   "rank": 409,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -171683,7 +171790,7 @@
     1.0,
     0.0
    ],
-   "rank": 409,
+   "rank": 410,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -172124,7 +172231,7 @@
     0.0,
     0.0
    ],
-   "rank": 410,
+   "rank": 411,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -172231,7 +172338,7 @@
    "trend": [
     0.0
    ],
-   "rank": 411,
+   "rank": 412,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -172669,7 +172776,7 @@
     0.0,
     0.0
    ],
-   "rank": 412,
+   "rank": 413,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -173112,7 +173219,7 @@
     0.0,
     0.0
    ],
-   "rank": 413,
+   "rank": 414,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -173293,7 +173400,7 @@
     -1.0,
     0.0
    ],
-   "rank": 414,
+   "rank": 415,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -173731,7 +173838,7 @@
     0.0,
     0.0
    ],
-   "rank": 415,
+   "rank": 416,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -173835,7 +173942,7 @@
    "trend": [
     -1.0
    ],
-   "rank": 416,
+   "rank": 417,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -174164,7 +174271,7 @@
     6.0,
     -1.0
    ],
-   "rank": 417,
+   "rank": 418,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -174604,7 +174711,7 @@
     2.5,
     -1.0
    ],
-   "rank": 418,
+   "rank": 419,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -174933,7 +175040,7 @@
     1.0,
     0.0
    ],
-   "rank": 419,
+   "rank": 420,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -175336,7 +175443,7 @@
     0.0,
     0.0
    ],
-   "rank": 420,
+   "rank": 421,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -175665,7 +175772,7 @@
     3.0,
     -1.0
    ],
-   "rank": 421,
+   "rank": 422,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -175920,7 +176027,7 @@
     7.0,
     6.0
    ],
-   "rank": 422,
+   "rank": 423,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -176062,7 +176169,7 @@
     2.0,
     7.0
    ],
-   "rank": 423,
+   "rank": 424,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -176170,7 +176277,7 @@
    "trend": [
     3.0
    ],
-   "rank": 424,
+   "rank": 425,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -176611,8 +176718,152 @@
     -1.0,
     0.0
    ],
-   "rank": 425,
+   "rank": 426,
    "small_sample": false,
+   "small_sample_threshold": 11.2
+  },
+  {
+   "id": "2450",
+   "espn_id": "4683935",
+   "name": "Blake Wesley",
+   "team": "LAC",
+   "team_name": "LA Clippers",
+   "positions": [
+    "PG",
+    "SG"
+   ],
+   "position_label": "PG/SG",
+   "tabs": [
+    "PG",
+    "SG",
+    "G",
+    "U"
+   ],
+   "status": "ACT",
+   "injury_status": null,
+   "injury_detail": "",
+   "active": true,
+   "number": 20,
+   "depth_chart_order": 5,
+   "headshot": "https://sleepercdn.com/content/nba/players/2450.jpg",
+   "roster": {
+    "team_id": null,
+    "team_name": "FA / Waivers",
+    "owner": null,
+    "slot": "FA",
+    "is_starter": false,
+    "is_ir": false,
+    "is_free_agent": true,
+    "is_iamgm": false
+   },
+   "gp": 2,
+   "sample": 2,
+   "hit24": 0.0,
+   "hit30": 0.0,
+   "hit40": 0.0,
+   "prob30": 0.0,
+   "prob40": 0.0,
+   "season_avg_fp": 2.5,
+   "season_avg_min": 4.5,
+   "last10_avg_fp": 2.5,
+   "fp_per_min_l10": 0.556,
+   "max_fp": 4.0,
+   "last10_max_fp": 4.0,
+   "avg_min": 4.5,
+   "usage_proxy": 2.4,
+   "last7": {
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
+   },
+   "last14": {
+    "games": 0,
+    "avg_fp": null,
+    "max_fp": null,
+    "avg_min": null
+   },
+   "last_game_date": "2026-11-01",
+   "last10": [
+    {
+     "game_id": "401909905",
+     "date": "2026-11-01",
+     "team": "LAC",
+     "opp": "GSW",
+     "home": false,
+     "result": "L 112-124",
+     "min": 4.0,
+     "pts": 2,
+     "fgm": 0,
+     "fga": 0,
+     "tpm": 0,
+     "tpa": 0,
+     "ftm": 2,
+     "fta": 2,
+     "reb": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "pf": 0,
+     "plus_minus": 7,
+     "tf": 0,
+     "ff": 0,
+     "dd": 0,
+     "td": 0,
+     "bonus": {
+      "dd": 0.0,
+      "td": 0.0,
+      "b40": 0.0,
+      "b50": 0.0,
+      "b15ast": 0.0,
+      "b20reb": 0.0
+     },
+     "fp": 1.0
+    },
+    {
+     "game_id": "401909284",
+     "date": "2026-10-30",
+     "team": "LAC",
+     "opp": "MIN",
+     "home": false,
+     "result": "L 101-127",
+     "min": 5.0,
+     "pts": 0,
+     "fgm": 0,
+     "fga": 4,
+     "tpm": 0,
+     "tpa": 2,
+     "ftm": 0,
+     "fta": 0,
+     "reb": 4,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "pf": 1,
+     "plus_minus": -4,
+     "tf": 0,
+     "ff": 0,
+     "dd": 0,
+     "td": 0,
+     "bonus": {
+      "dd": 0.0,
+      "td": 0.0,
+      "b40": 0.0,
+      "b50": 0.0,
+      "b15ast": 0.0,
+      "b20reb": 0.0
+     },
+     "fp": 4.0
+    }
+   ],
+   "trend": [
+    4.0,
+    1.0
+   ],
+   "rank": 427,
+   "small_sample": true,
    "small_sample_threshold": 11.2
   },
   {
@@ -176792,7 +177043,7 @@
     3.0,
     0.0
    ],
-   "rank": 426,
+   "rank": 428,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -177121,7 +177372,7 @@
     2.0,
     0.0
    ],
-   "rank": 427,
+   "rank": 429,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -177527,7 +177778,7 @@
     1.0,
     3.0
    ],
-   "rank": 428,
+   "rank": 430,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -177931,7 +178182,7 @@
     5.0,
     1.0
    ],
-   "rank": 429,
+   "rank": 431,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -178112,7 +178363,7 @@
     2.0,
     6.5
    ],
-   "rank": 430,
+   "rank": 432,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -178478,7 +178729,7 @@
     6.0,
     4.0
    ],
-   "rank": 431,
+   "rank": 433,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -178662,7 +178913,7 @@
     17.0,
     8.0
    ],
-   "rank": 432,
+   "rank": 434,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -179102,7 +179353,7 @@
     5.0,
     6.0
    ],
-   "rank": 433,
+   "rank": 435,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -179247,7 +179498,7 @@
     2.0,
     0.0
    ],
-   "rank": 434,
+   "rank": 436,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -179536,7 +179787,7 @@
     2.0,
     0.0
    ],
-   "rank": 435,
+   "rank": 437,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -179976,7 +180227,7 @@
     19.5,
     29.0
    ],
-   "rank": 436,
+   "rank": 438,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -180265,7 +180516,7 @@
     7.0,
     15.5
    ],
-   "rank": 437,
+   "rank": 439,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -180705,7 +180956,7 @@
     3.0,
     11.0
    ],
-   "rank": 438,
+   "rank": 440,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -180963,7 +181214,7 @@
     3.5,
     1.0
    ],
-   "rank": 439,
+   "rank": 441,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -181403,7 +181654,7 @@
     23.5,
     2.0
    ],
-   "rank": 440,
+   "rank": 442,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -181844,7 +182095,7 @@
     0.0,
     7.0
    ],
-   "rank": 441,
+   "rank": 443,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -182285,7 +182536,7 @@
     3.0,
     5.0
    ],
-   "rank": 442,
+   "rank": 444,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -182651,7 +182902,7 @@
     5.5,
     18.0
    ],
-   "rank": 443,
+   "rank": 445,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -182758,7 +183009,7 @@
    "trend": [
     0.0
    ],
-   "rank": 444,
+   "rank": 446,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -182865,7 +183116,7 @@
    "trend": [
     0.0
    ],
-   "rank": 445,
+   "rank": 447,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -183234,7 +183485,7 @@
     3.0,
     1.0
    ],
-   "rank": 446,
+   "rank": 448,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -183253,7 +183504,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Duren (ankle/hamstring) is listed as questionable for Wednesday's game against the Suns.",
    "active": true,
    "number": 0,
@@ -183375,7 +183626,7 @@
     24.0,
     14.0
    ],
-   "rank": 447,
+   "rank": 449,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -183667,7 +183918,7 @@
     6.0,
     0.0
    ],
-   "rank": 448,
+   "rank": 450,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -183851,7 +184102,7 @@
     20.5,
     14.0
    ],
-   "rank": 449,
+   "rank": 451,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -184180,7 +184431,7 @@
     4.0,
     6.0
    ],
-   "rank": 450,
+   "rank": 452,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -184203,7 +184454,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — Clark (hamstring) is questionable to play Wednesday against the Lakers.",
    "active": true,
    "number": 7,
@@ -184621,7 +184872,7 @@
     13.0,
     2.0
    ],
-   "rank": 451,
+   "rank": 453,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -184644,7 +184895,7 @@
     "U"
    ],
    "status": "TWO-WAY",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Day-To-Day — Howard (calf) is available for Saturday's game against the Spurs.",
    "active": true,
    "number": 9,
@@ -184988,7 +185239,7 @@
     2.0,
     -1.0
    ],
-   "rank": 452,
+   "rank": 454,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -185092,7 +185343,7 @@
    "trend": [
     1.0
    ],
-   "rank": 453,
+   "rank": 455,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -185347,7 +185598,7 @@
     15.0,
     0.0
    ],
-   "rank": 454,
+   "rank": 456,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -185788,7 +186039,7 @@
     0.5,
     5.5
    ],
-   "rank": 455,
+   "rank": 457,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -186228,7 +186479,7 @@
     4.0,
     3.0
    ],
-   "rank": 456,
+   "rank": 458,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -186669,7 +186920,7 @@
     11.5,
     2.0
    ],
-   "rank": 457,
+   "rank": 459,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -186776,7 +187027,7 @@
    "trend": [
     0.0
    ],
-   "rank": 458,
+   "rank": 460,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -187065,7 +187316,7 @@
     2.0,
     1.0
    ],
-   "rank": 459,
+   "rank": 461,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -187281,7 +187532,7 @@
     27.0,
     3.0
    ],
-   "rank": 460,
+   "rank": 462,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -187610,7 +187861,7 @@
     4.0,
     3.0
    ],
-   "rank": 461,
+   "rank": 463,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -188050,7 +188301,7 @@
     0.0,
     3.5
    ],
-   "rank": 462,
+   "rank": 464,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -188339,7 +188590,7 @@
     2.0,
     10.0
    ],
-   "rank": 463,
+   "rank": 465,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -188705,7 +188956,7 @@
     0.0,
     3.0
    ],
-   "rank": 464,
+   "rank": 466,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -188810,7 +189061,7 @@
    "trend": [
     0.0
    ],
-   "rank": 465,
+   "rank": 467,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -188918,7 +189169,7 @@
    "trend": [
     -0.5
    ],
-   "rank": 466,
+   "rank": 468,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -189322,7 +189573,7 @@
     2.0,
     4.0
    ],
-   "rank": 467,
+   "rank": 469,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -189466,7 +189717,7 @@
     0.0,
     4.0
    ],
-   "rank": 468,
+   "rank": 470,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -189610,7 +189861,7 @@
     1.0,
     0.0
    ],
-   "rank": 469,
+   "rank": 471,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -190047,7 +190298,7 @@
     9.5,
     1.0
    ],
-   "rank": 470,
+   "rank": 472,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -190339,7 +190590,7 @@
     1.0,
     1.0
    ],
-   "rank": 471,
+   "rank": 473,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -190777,7 +191028,7 @@
     11.0,
     4.0
    ],
-   "rank": 472,
+   "rank": 474,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -191214,7 +191465,7 @@
     11.0,
     2.0
    ],
-   "rank": 473,
+   "rank": 475,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -191355,7 +191606,7 @@
     6.0,
     1.0
    ],
-   "rank": 474,
+   "rank": 476,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -191795,7 +192046,7 @@
     9.0,
     17.0
    ],
-   "rank": 475,
+   "rank": 477,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -192014,7 +192265,7 @@
     13.5,
     4.0
    ],
-   "rank": 476,
+   "rank": 478,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -192118,7 +192369,7 @@
    "trend": [
     0.0
    ],
-   "rank": 477,
+   "rank": 479,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -192558,7 +192809,7 @@
     9.0,
     2.0
    ],
-   "rank": 478,
+   "rank": 480,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -192580,7 +192831,7 @@
     "U"
    ],
    "status": "ACT",
-   "injury_status": "DTD",
+   "injury_status": "GTD",
    "injury_detail": "Out — De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
    "active": true,
    "number": 55,
@@ -192776,7 +193027,7 @@
     17.0,
     1.0
    ],
-   "rank": 479,
+   "rank": 481,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -193216,7 +193467,7 @@
     5.0,
     1.0
    ],
-   "rank": 480,
+   "rank": 482,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -193397,7 +193648,7 @@
     2.5,
     2.0
    ],
-   "rank": 481,
+   "rank": 483,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -193838,7 +194089,7 @@
     3.0,
     0.0
    ],
-   "rank": 482,
+   "rank": 484,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -194056,7 +194307,7 @@
     9.0,
     3.0
    ],
-   "rank": 483,
+   "rank": 485,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -194422,7 +194673,7 @@
     7.0,
     3.0
    ],
-   "rank": 484,
+   "rank": 486,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -194859,7 +195110,7 @@
     6.5,
     5.0
    ],
-   "rank": 485,
+   "rank": 487,
    "small_sample": false,
    "small_sample_threshold": 11.2
   },
@@ -195040,7 +195291,7 @@
     0.0,
     -1.0
    ],
-   "rank": 486,
+   "rank": 488,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -195372,7 +195623,7 @@
     1.0,
     8.0
    ],
-   "rank": 487,
+   "rank": 489,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -195809,7 +196060,7 @@
     2.0,
     3.0
    ],
-   "rank": 488,
+   "rank": 490,
    "small_sample": true,
    "small_sample_threshold": 11.2
   },
@@ -196061,7 +196312,7 @@
     6.0,
     2.0
    ],
-   "rank": 489,
+   "rank": 491,
    "small_sample": true,
    "small_sample_threshold": 11.2
   }
