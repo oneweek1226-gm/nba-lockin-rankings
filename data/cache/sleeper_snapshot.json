@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T08:22:46+00:00",
+ "fetched_at": "2026-12-18T08:22:55+00:00",
  "league": {
   "avatar": null,
   "bracket_id": null,
@@ -12,9 +12,9 @@
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
-  "last_message_id": "1438492115238678528",
+  "last_message_id": "1439216735524769792",
   "last_message_text_map": null,
-  "last_message_time": 1797325755466,
+  "last_message_time": 1797498518404,
   "last_pinned_message_id": null,
   "last_read_id": null,
   "league_id": "1417917808020361216",
@@ -68,7 +68,7 @@
    "daily_waivers": 1,
    "daily_waivers_days": 5461,
    "daily_waivers_hour": 1,
-   "daily_waivers_last_ran": 16,
+   "daily_waivers_last_ran": 17,
    "disable_adds": 0,
    "draft_rounds": 3,
    "game_mode": 1,
@@ -1141,7 +1141,7 @@
    ],
    "first_name": "Kyrie",
    "full_name": "Kyrie Irving",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Irving",
    "number": 11,
    "player_id": "1054",
@@ -1524,7 +1524,7 @@
    ],
    "first_name": "Paul",
    "full_name": "Paul George",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "George",
    "number": 13,
    "player_id": "1074",
@@ -1674,7 +1674,7 @@
    ],
    "first_name": "Draymond",
    "full_name": "Draymond Green",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Green",
    "number": 23,
    "player_id": "1082",
@@ -1730,7 +1730,7 @@
    ],
    "first_name": "Stephen",
    "full_name": "Stephen Curry",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Curry",
    "number": 30,
    "player_id": "1085",
@@ -1855,7 +1855,7 @@
   },
   "1092": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -2536,7 +2536,7 @@
   },
   "1128": {
    "active": true,
-   "depth_chart_order": 9,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -2593,7 +2593,7 @@
   },
   "1131": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -3480,7 +3480,7 @@
   },
   "1178": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -5133,7 +5133,7 @@
    ],
    "first_name": "Jrue",
    "full_name": "Jrue Holiday",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Holiday",
    "number": 5,
    "player_id": "1265",
@@ -6186,7 +6186,7 @@
   },
   "1321": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -8290,7 +8290,7 @@
    ],
    "first_name": "Steven",
    "full_name": "Steven Adams",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Adams",
    "number": 12,
    "player_id": "1432",
@@ -9323,7 +9323,7 @@
    ],
    "first_name": "Tobias",
    "full_name": "Tobias Harris",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Harris",
    "number": 23,
    "player_id": "1487",
@@ -10055,7 +10055,7 @@
   },
   "1526": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -11168,7 +11168,7 @@
   },
   "1585": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -11176,7 +11176,7 @@
    ],
    "first_name": "Aaron",
    "full_name": "Aaron Gordon",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Gordon",
    "number": null,
    "player_id": "1585",
@@ -11711,7 +11711,7 @@
   },
   "1614": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -12539,7 +12539,7 @@
   },
   "1658": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -13139,7 +13139,7 @@
   },
   "1690": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -13158,7 +13158,7 @@
   },
   "1691": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -13166,9 +13166,9 @@
    ],
    "first_name": "Kris",
    "full_name": "Kris Dunn",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Dunn",
-   "number": null,
+   "number": 22,
    "player_id": "1691",
    "position": "SG",
    "search_rank": 221,
@@ -13290,7 +13290,7 @@
   },
   "1698": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -13544,7 +13544,7 @@
    ],
    "first_name": "Jaylen",
    "full_name": "Jaylen Brown",
-   "injury_status": "GTD",
+   "injury_status": null,
    "last_name": "Brown",
    "number": 7,
    "player_id": "1711",
@@ -14010,7 +14010,7 @@
   },
   "1736": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -14018,9 +14018,9 @@
    ],
    "first_name": "Derrick",
    "full_name": "Derrick Jones Jr.",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Jones Jr.",
-   "number": null,
+   "number": 24,
    "player_id": "1736",
    "position": "PF",
    "search_rank": 213,
@@ -14217,7 +14217,7 @@
   },
   "1747": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -14450,7 +14450,7 @@
    ],
    "first_name": "Luke",
    "full_name": "Luke Kornet",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Kornet",
    "number": 7,
    "player_id": "1759",
@@ -14822,7 +14822,7 @@
   },
   "1779": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -15209,7 +15209,7 @@
    ],
    "first_name": "Kyle",
    "full_name": "Kyle Kuzma",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Kuzma",
    "number": 18,
    "player_id": "1799",
@@ -15247,7 +15247,7 @@
    ],
    "first_name": "Alex",
    "full_name": "Alex Caruso",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Caruso",
    "number": 9,
    "player_id": "1801",
@@ -15392,7 +15392,7 @@
   },
   "1809": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -15796,7 +15796,7 @@
    ],
    "first_name": "Derrick",
    "full_name": "Derrick White",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "White",
    "number": 9,
    "player_id": "1830",
@@ -15996,7 +15996,7 @@
   },
   "1841": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -17493,7 +17493,7 @@
   },
   "1920": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -17722,14 +17722,14 @@
   },
   "1932": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C"
    ],
    "first_name": "Moritz",
    "full_name": "Moritz Wagner",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Wagner",
    "number": 13,
    "player_id": "1932",
@@ -17766,7 +17766,7 @@
    ],
    "first_name": "Isaiah",
    "full_name": "Isaiah Hartenstein",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Hartenstein",
    "number": 55,
    "player_id": "1934",
@@ -18442,7 +18442,7 @@
    ],
    "first_name": "Luka",
    "full_name": "Luka Dončić",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Dončić",
    "number": 77,
    "player_id": "1970",
@@ -18480,7 +18480,7 @@
    ],
    "first_name": "De'Anthony",
    "full_name": "De'Anthony Melton",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Melton",
    "number": 8,
    "player_id": "1972",
@@ -18510,7 +18510,7 @@
   },
   "1974": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -18660,7 +18660,7 @@
   },
   "1982": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -18737,7 +18737,7 @@
   },
   "1986": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -18755,7 +18755,7 @@
   },
   "1987": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -18967,7 +18967,7 @@
    ],
    "first_name": "Coby",
    "full_name": "Coby White",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "White",
    "number": 3,
    "player_id": "1998",
@@ -18978,7 +18978,7 @@
   },
   "1999": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -19132,7 +19132,7 @@
   },
   "2007": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -19158,7 +19158,7 @@
    ],
    "first_name": "Dean",
    "full_name": "Dean Wade",
-   "injury_status": "GTD",
+   "injury_status": null,
    "last_name": "Wade",
    "number": 45,
    "player_id": "2008",
@@ -19374,7 +19374,7 @@
   },
   "2020": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -19382,9 +19382,9 @@
    ],
    "first_name": "Rui",
    "full_name": "Rui Hachimura",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Hachimura",
-   "number": null,
+   "number": 8,
    "player_id": "2020",
    "position": "PF",
    "search_rank": 173,
@@ -20124,7 +20124,7 @@
    ],
    "first_name": "Javonte",
    "full_name": "Javonte Green",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Green",
    "number": 31,
    "player_id": "2059",
@@ -20400,7 +20400,7 @@
   },
   "2074": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -20636,7 +20636,7 @@
    ],
    "first_name": "Tyler",
    "full_name": "Tyler Herro",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Herro",
    "number": 11,
    "player_id": "2086",
@@ -20723,7 +20723,7 @@
   },
   "2091": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -21310,7 +21310,7 @@
   },
   "2122": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -21366,7 +21366,7 @@
   },
   "2125": {
    "active": true,
-   "depth_chart_order": 1,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -21374,7 +21374,7 @@
    ],
    "first_name": "Isaiah",
    "full_name": "Isaiah Joe",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Joe",
    "number": 17,
    "player_id": "2125",
@@ -21431,7 +21431,7 @@
    ],
    "first_name": "Paul",
    "full_name": "Paul Reed",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Reed",
    "number": 7,
    "player_id": "2128",
@@ -21478,7 +21478,7 @@
   },
   "2131": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -21632,7 +21632,7 @@
   },
   "2139": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -21695,7 +21695,7 @@
    ],
    "first_name": "Payton",
    "full_name": "Payton Pritchard",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Pritchard",
    "number": 11,
    "player_id": "2142",
@@ -21877,7 +21877,7 @@
   },
   "2152": {
    "active": true,
-   "depth_chart_order": 1,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -21935,7 +21935,7 @@
   },
   "2155": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -22058,7 +22058,7 @@
    ],
    "first_name": "Tyrese",
    "full_name": "Tyrese Haliburton",
-   "injury_status": "GTD",
+   "injury_status": "DTD",
    "last_name": "Haliburton",
    "number": 0,
    "player_id": "2161",
@@ -22107,7 +22107,7 @@
   },
   "2164": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -22115,7 +22115,7 @@
    ],
    "first_name": "Zeke",
    "full_name": "Zeke Nnaji",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Nnaji",
    "number": null,
    "player_id": "2164",
@@ -23854,7 +23854,7 @@
    ],
    "first_name": "Miles",
    "full_name": "Miles McBride",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "McBride",
    "number": 2,
    "player_id": "2256",
@@ -23922,7 +23922,7 @@
   },
   "2260": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -24473,7 +24473,7 @@
    ],
    "first_name": "Scottie",
    "full_name": "Scottie Barnes",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Barnes",
    "number": 4,
    "player_id": "2289",
@@ -24662,7 +24662,7 @@
    ],
    "first_name": "Aaron",
    "full_name": "Aaron Wiggins",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Wiggins",
    "number": 2,
    "player_id": "2299",
@@ -24737,7 +24737,7 @@
    ],
    "first_name": "Bones",
    "full_name": "Bones Hyland",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Hyland",
    "number": 8,
    "player_id": "2303",
@@ -24794,7 +24794,7 @@
    ],
    "first_name": "Jonathan",
    "full_name": "Jonathan Kuminga",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Kuminga",
    "number": 24,
    "player_id": "2306",
@@ -25089,7 +25089,7 @@
   },
   "2322": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -25796,7 +25796,7 @@
   },
   "2360": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -26853,7 +26853,7 @@
   },
   "2416": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -27495,7 +27495,7 @@
   },
   "2450": {
    "active": true,
-   "depth_chart_order": 8,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -27505,7 +27505,7 @@
    "full_name": "Blake Wesley",
    "injury_status": null,
    "last_name": "Wesley",
-   "number": 20,
+   "number": null,
    "player_id": "2450",
    "position": "PG",
    "search_rank": 999,
@@ -27620,7 +27620,7 @@
    ],
    "first_name": "Keegan",
    "full_name": "Keegan Murray",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Murray",
    "number": 13,
    "player_id": "2456",
@@ -27631,7 +27631,7 @@
   },
   "2457": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -27734,7 +27734,7 @@
    ],
    "first_name": "Kendall",
    "full_name": "Kendall Brown",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Brown",
    "number": null,
    "player_id": "2462",
@@ -27772,7 +27772,7 @@
    ],
    "first_name": "Bryce",
    "full_name": "Bryce McGowens",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "McGowens",
    "number": 11,
    "player_id": "2464",
@@ -28010,7 +28010,7 @@
   },
   "2477": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -28018,7 +28018,7 @@
    ],
    "first_name": "Jabari",
    "full_name": "Jabari Walker",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Walker",
    "number": 33,
    "player_id": "2477",
@@ -28067,7 +28067,7 @@
   },
   "2480": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -28295,7 +28295,7 @@
   },
   "2492": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -28391,7 +28391,7 @@
   },
   "2497": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -28715,7 +28715,7 @@
   },
   "2514": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -29714,7 +29714,7 @@
   },
   "2567": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -29830,7 +29830,7 @@
   },
   "2573": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -29887,7 +29887,7 @@
   },
   "2576": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -29924,7 +29924,7 @@
   },
   "2578": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -29981,7 +29981,7 @@
   },
   "2581": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -30134,7 +30134,7 @@
   },
   "2589": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -30182,7 +30182,7 @@
    ],
    "first_name": "Jett",
    "full_name": "Jett Howard",
-   "injury_status": "Out",
+   "injury_status": "DTD",
    "last_name": "Howard",
    "number": 9,
    "player_id": "2591",
@@ -30480,7 +30480,7 @@
    ],
    "first_name": "Seth",
    "full_name": "Seth Lundy",
-   "injury_status": "DTD",
+   "injury_status": null,
    "last_name": "Lundy",
    "number": null,
    "player_id": "2607",
@@ -30526,7 +30526,7 @@
   },
   "2610": {
    "active": true,
-   "depth_chart_order": 10,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -30699,7 +30699,7 @@
   },
   "2619": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -30756,7 +30756,7 @@
   },
   "2622": {
    "active": true,
-   "depth_chart_order": 1,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -31174,7 +31174,7 @@
   },
   "2644": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -32291,7 +32291,7 @@
   },
   "2703": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -32403,7 +32403,7 @@
   },
   "2709": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -32546,7 +32546,7 @@
    ],
    "first_name": "Terrence",
    "full_name": "Terrence Shannon Jr.",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Shannon Jr.",
    "number": 4,
    "player_id": "2716",
@@ -32640,7 +32640,7 @@
    ],
    "first_name": "Baylor",
    "full_name": "Baylor Scheierman",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Scheierman",
    "number": 55,
    "player_id": "2721",
@@ -32803,7 +32803,7 @@
   },
   "2730": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -32876,7 +32876,7 @@
   },
   "2734": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -32947,7 +32947,7 @@
   },
   "2738": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -33007,7 +33007,7 @@
    ],
    "first_name": "Kevin",
    "full_name": "Kevin McCullar Jr.",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "McCullar Jr.",
    "number": 11,
    "player_id": "2741",
@@ -33018,7 +33018,7 @@
   },
   "2742": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -33063,7 +33063,7 @@
    ],
    "first_name": "Johnny",
    "full_name": "Johnny Furphy",
-   "injury_status": "Out",
+   "injury_status": "DTD",
    "last_name": "Furphy",
    "number": 12,
    "player_id": "2744",
@@ -33117,7 +33117,7 @@
    ],
    "first_name": "Quinten",
    "full_name": "Quinten Post",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Post",
    "number": 41,
    "player_id": "2747",
@@ -33128,7 +33128,7 @@
   },
   "2748": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -33445,7 +33445,7 @@
   },
   "2765": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -33464,7 +33464,7 @@
   },
   "2766": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C",
@@ -33799,7 +33799,7 @@
   },
   "2784": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -34695,7 +34695,7 @@
    ],
    "first_name": "Jamison",
    "full_name": "Jamison Battle",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Battle",
    "number": 77,
    "player_id": "2831",
@@ -34725,7 +34725,7 @@
   },
   "2833": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -34781,7 +34781,7 @@
   },
   "2836": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -35160,7 +35160,7 @@
   },
   "2856": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -35291,7 +35291,7 @@
   },
   "2863": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C"
@@ -35547,7 +35547,7 @@
    ],
    "first_name": "Noa",
    "full_name": "Noa Essengue",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Essengue",
    "number": 2,
    "player_id": "4736",
@@ -35692,7 +35692,7 @@
   },
   "4744": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -35909,7 +35909,7 @@
    ],
    "first_name": "Collin",
    "full_name": "Collin Murray-Boyles",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Murray-Boyles",
    "number": 30,
    "player_id": "4755",
@@ -35920,14 +35920,14 @@
   },
   "4756": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "C"
    ],
    "first_name": "Yanic Konan",
    "full_name": "Yanic Konan Niederhäuser",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Niederhäuser",
    "number": 14,
    "player_id": "4756",
@@ -35984,7 +35984,7 @@
    ],
    "first_name": "Kasparas",
    "full_name": "Kasparas Jakučionis",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Jakučionis",
    "number": 25,
    "player_id": "4759",
@@ -36059,7 +36059,7 @@
    ],
    "first_name": "Yang",
    "full_name": "Yang Hansen",
-   "injury_status": "Out",
+   "injury_status": "DTD",
    "last_name": "Hansen",
    "number": 16,
    "player_id": "4763",
@@ -36070,7 +36070,7 @@
   },
   "4764": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -36134,7 +36134,7 @@
    ],
    "first_name": "Mohamed",
    "full_name": "Mohamed Diawara",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Diawara",
    "number": 51,
    "player_id": "4767",
@@ -36300,7 +36300,7 @@
   },
   "4776": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -36337,7 +36337,7 @@
   },
   "4778": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -36374,7 +36374,7 @@
   },
   "4780": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -36393,7 +36393,7 @@
   },
   "4781": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -36432,7 +36432,7 @@
   },
   "4783": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -36508,7 +36508,7 @@
   },
   "4787": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -36905,7 +36905,7 @@
   },
   "4808": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -37002,7 +37002,7 @@
   },
   "4813": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -37503,7 +37503,7 @@
    ],
    "first_name": "Dain",
    "full_name": "Dain Dainja",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Dainja",
    "number": null,
    "player_id": "4839",
@@ -37758,7 +37758,7 @@
   },
   "4853": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -37797,7 +37797,7 @@
   },
   "4855": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 1,
    "espn_id": null,
    "fantasy_positions": [
     "SF"
@@ -37948,7 +37948,7 @@
   },
   "4863": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -37995,7 +37995,7 @@
    ],
    "first_name": "Labaron",
    "full_name": "Labaron Philon Jr.",
-   "injury_status": "GTD",
+   "injury_status": null,
    "last_name": "Philon Jr.",
    "number": 0,
    "player_id": "4865",
@@ -38045,7 +38045,7 @@
   },
   "4868": {
    "active": true,
-   "depth_chart_order": 3,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -38167,7 +38167,7 @@
    ],
    "first_name": "Cameron",
    "full_name": "Cameron Carr",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Carr",
    "number": 43,
    "player_id": "4874",
@@ -38292,7 +38292,7 @@
   },
   "4881": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -38357,7 +38357,7 @@
    ],
    "first_name": "Nate",
    "full_name": "Nate Ament",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Ament",
    "number": 15,
    "player_id": "4884",
@@ -38395,7 +38395,7 @@
    ],
    "first_name": "Sergio",
    "full_name": "Sergio De Larrea",
-   "injury_status": "Out",
+   "injury_status": "DTD",
    "last_name": "De Larrea",
    "number": 55,
    "player_id": "4886",
@@ -38463,7 +38463,7 @@
   },
   "4890": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -38520,7 +38520,7 @@
   },
   "4893": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -38557,7 +38557,7 @@
   },
   "4895": {
    "active": true,
-   "depth_chart_order": 1,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -38577,7 +38577,7 @@
   },
   "4896": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -38842,7 +38842,7 @@
   },
   "4910": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -38861,7 +38861,7 @@
   },
   "4911": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -38898,7 +38898,7 @@
   },
   "4913": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -38982,7 +38982,7 @@
    ],
    "first_name": "Tobi",
    "full_name": "Tobi Lawal",
-   "injury_status": "Out",
+   "injury_status": "DTD",
    "last_name": "Lawal",
    "number": 33,
    "player_id": "4917",
@@ -39069,7 +39069,7 @@
   },
   "4922": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -39088,7 +39088,7 @@
   },
   "4923": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -39295,7 +39295,7 @@
   },
   "4934": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -41268,15 +41268,15 @@
     "wins": 13
    },
    "starters": [
-    "2301",
-    "2722",
     "1970",
+    "2722",
+    "2301",
     "2752",
-    "1822",
     "2136",
+    "1822",
     "2441",
     "1997",
-    "2181"
+    "2566"
    ],
    "taxi": null
   },
@@ -41327,14 +41327,14 @@
    },
    "starters": [
     "1085",
-    "1054",
     "1747",
-    "1711",
-    "2308",
+    "2580",
+    "4866",
+    "4864",
     "1362",
     "2577",
-    "2161",
-    "0"
+    "2714",
+    "1752"
    ],
    "taxi": null
   },
@@ -41356,13 +41356,13 @@
     "1658",
     "1716",
     "1787",
-    "1934",
     "1967",
     "2054",
     "2133",
     "2146",
     "2449",
     "2458",
+    "4888",
     "4891"
    ],
    "reserve": [
@@ -41380,7 +41380,7 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 3,
+    "waiver_position": 6,
     "wins": 7
    },
    "starters": [
@@ -41438,19 +41438,19 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 6,
+    "waiver_position": 5,
     "wins": 4
    },
    "starters": [
-    "2126",
+    "2313",
     "2316",
-    "0",
+    "1845",
     "2135",
-    "2284",
-    "0",
-    "2728",
-    "0",
-    "0"
+    "1846",
+    "1433",
+    "1535",
+    "1945",
+    "2305"
    ],
    "taxi": null
   },
@@ -41500,7 +41500,7 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 4,
+    "waiver_position": 3,
     "wins": 11
    },
    "starters": [
@@ -41512,7 +41512,7 @@
     "2259",
     "1272",
     "2055",
-    "1697"
+    "1074"
    ],
    "taxi": null
   },
@@ -41558,18 +41558,18 @@
     "ties": 0,
     "total_moves": 0,
     "waiver_budget_used": 0,
-    "waiver_position": 5,
+    "waiver_position": 4,
     "wins": 1
    },
    "starters": [
+    "4737",
     "1957",
     "2157",
-    "2086",
     "2574",
     "1831",
-    "1739",
+    "2036",
     "2474",
-    "4737",
+    "2143",
     "2275"
    ],
    "taxi": null
