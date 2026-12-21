@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T08:38:48+00:00",
-  "generated_at_hkt": "2026-12-21 16:38 HKT",
+  "generated_at_utc": "2026-12-21T09:45:28+00:00",
+  "generated_at_hkt": "2026-12-21 17:45 HKT",
   "league": {
     "id": "1417917808020361216",
     "name": "26-27 NBA cup",
@@ -54,10 +54,10 @@
       "owner_id": "1149628123789529088",
       "is_iamgm": true,
       "record": null,
-      "wins": 13,
-      "losses": 3,
+      "wins": 14,
+      "losses": 4,
       "ties": 0,
-      "fpts": 2223,
+      "fpts": 2510,
       "players_count": 15
     },
     {
@@ -67,10 +67,10 @@
       "owner_id": "1417330443912577024",
       "is_iamgm": false,
       "record": null,
-      "wins": 12,
+      "wins": 14,
       "losses": 4,
       "ties": 0,
-      "fpts": 2301,
+      "fpts": 2569,
       "players_count": 15
     },
     {
@@ -81,9 +81,9 @@
       "is_iamgm": false,
       "record": null,
       "wins": 7,
-      "losses": 9,
+      "losses": 11,
       "ties": 0,
-      "fpts": 2196,
+      "fpts": 2436,
       "players_count": 15
     },
     {
@@ -94,9 +94,9 @@
       "is_iamgm": false,
       "record": null,
       "wins": 4,
-      "losses": 12,
+      "losses": 14,
       "ties": 0,
-      "fpts": 2069,
+      "fpts": 2319,
       "players_count": 15
     },
     {
@@ -106,10 +106,10 @@
       "owner_id": "760507190980313088",
       "is_iamgm": false,
       "record": null,
-      "wins": 11,
+      "wins": 13,
       "losses": 5,
       "ties": 0,
-      "fpts": 2240,
+      "fpts": 2549,
       "players_count": 15
     },
     {
@@ -119,17 +119,17 @@
       "owner_id": "676447561002876928",
       "is_iamgm": false,
       "record": null,
-      "wins": 1,
-      "losses": 15,
+      "wins": 2,
+      "losses": 16,
       "ties": 0,
-      "fpts": 1894,
-      "players_count": 14
+      "fpts": 2150,
+      "players_count": 15
     }
   ],
   "counts": {
     "players": 493,
-    "free_agents": 404,
-    "rostered": 89,
+    "free_agents": 403,
+    "rostered": 90,
     "games": 425,
     "matched_espn_players": 500,
     "unmatched_espn_players": 0
@@ -192,11 +192,11 @@
     "season": "2026",
     "file": "data/cache/games_2026.jsonl",
     "games": 425,
-    "new_or_updated_this_run": 26,
+    "new_or_updated_this_run": 14,
     "missing_games": 0,
     "latest_game_date": "2026-12-20"
   },
   "latest_game_date": "2026-12-20",
   "warnings": [],
-  "last_success_hkt": "2026-12-21 16:38 HKT"
+  "last_success_hkt": "2026-12-21 17:45 HKT"
 }
