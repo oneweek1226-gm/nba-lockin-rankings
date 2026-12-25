@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T08:30:34+00:00",
+ "fetched_at": "2026-12-25T08:26:59+00:00",
  "league": {
   "avatar": null,
   "bracket_id": null,
@@ -12,9 +12,9 @@
   "last_author_id": "166666666666666666",
   "last_author_is_bot": true,
   "last_message_attachment": null,
-  "last_message_id": "1441696305385586688",
+  "last_message_id": "1441818839871426560",
   "last_message_text_map": null,
-  "last_message_time": 1798089693927,
+  "last_message_time": 1798118908426,
   "last_pinned_message_id": null,
   "last_read_id": null,
   "league_id": "1417917808020361216",
@@ -68,7 +68,7 @@
    "daily_waivers": 1,
    "daily_waivers_days": 5461,
    "daily_waivers_hour": 1,
-   "daily_waivers_last_ran": 23,
+   "daily_waivers_last_ran": 24,
    "disable_adds": 0,
    "draft_rounds": 3,
    "game_mode": 1,
@@ -1674,7 +1674,7 @@
    ],
    "first_name": "Draymond",
    "full_name": "Draymond Green",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Green",
    "number": 23,
    "player_id": "1082",
@@ -1730,7 +1730,7 @@
    ],
    "first_name": "Stephen",
    "full_name": "Stephen Curry",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Curry",
    "number": 30,
    "player_id": "1085",
@@ -6187,7 +6187,7 @@
   },
   "1321": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -6196,7 +6196,7 @@
    ],
    "first_name": "DeMar",
    "full_name": "DeMar DeRozan",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "DeRozan",
    "number": 10,
    "player_id": "1321",
@@ -6972,7 +6972,7 @@
    ],
    "first_name": "LeBron",
    "full_name": "LeBron James",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "James",
    "number": 23,
    "player_id": "1362",
@@ -10215,7 +10215,7 @@
    ],
    "first_name": "Jordan",
    "full_name": "Jordan Clarkson",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "Clarkson",
    "number": 0,
    "player_id": "1534",
@@ -15248,7 +15248,7 @@
    ],
    "first_name": "Alex",
    "full_name": "Alex Caruso",
-   "injury_status": "Out",
+   "injury_status": null,
    "last_name": "Caruso",
    "number": 9,
    "player_id": "1801",
@@ -18324,7 +18324,7 @@
   },
   "1964": {
    "active": true,
-   "depth_chart_order": 7,
+   "depth_chart_order": 2,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -18332,7 +18332,7 @@
    ],
    "first_name": "Donte",
    "full_name": "Donte DiVincenzo",
-   "injury_status": "Out",
+   "injury_status": "GTD",
    "last_name": "DiVincenzo",
    "number": 0,
    "player_id": "1964",
@@ -18444,7 +18444,7 @@
    ],
    "first_name": "Luka",
    "full_name": "Luka Dončić",
-   "injury_status": "DTD",
+   "injury_status": "Out",
    "last_name": "Dončić",
    "number": 77,
    "player_id": "1970",
@@ -19141,7 +19141,7 @@
    ],
    "first_name": "Darius",
    "full_name": "Darius Garland",
-   "injury_status": null,
+   "injury_status": "DTD",
    "last_name": "Garland",
    "number": 10,
    "player_id": "2007",
@@ -21517,7 +21517,7 @@
   },
   "2133": {
    "active": true,
-   "depth_chart_order": 8,
+   "depth_chart_order": 9,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -24739,7 +24739,7 @@
    ],
    "first_name": "Bones",
    "full_name": "Bones Hyland",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Hyland",
    "number": 8,
    "player_id": "2303",
@@ -24796,7 +24796,7 @@
    ],
    "first_name": "Jonathan",
    "full_name": "Jonathan Kuminga",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Kuminga",
    "number": 24,
    "player_id": "2306",
@@ -29872,7 +29872,7 @@
   },
   "2575": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": null,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -29890,7 +29890,7 @@
   },
   "2576": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -30378,7 +30378,7 @@
   },
   "2602": {
    "active": true,
-   "depth_chart_order": 4,
+   "depth_chart_order": 5,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -31558,7 +31558,7 @@
   },
   "2664": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": null,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -32711,7 +32711,7 @@
   },
   "2725": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": 6,
    "espn_id": null,
    "fantasy_positions": [
     "SF",
@@ -33157,7 +33157,7 @@
    ],
    "first_name": "Adem",
    "full_name": "Adem Bona",
-   "injury_status": null,
+   "injury_status": "GTD",
    "last_name": "Bona",
    "number": 30,
    "player_id": "2749",
@@ -33802,7 +33802,7 @@
   },
   "2784": {
    "active": true,
-   "depth_chart_order": 2,
+   "depth_chart_order": 3,
    "espn_id": null,
    "fantasy_positions": [
     "PG"
@@ -34728,7 +34728,7 @@
   },
   "2833": {
    "active": true,
-   "depth_chart_order": 5,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PF",
@@ -34736,7 +34736,7 @@
    ],
    "first_name": "Spencer",
    "full_name": "Spencer Jones",
-   "injury_status": null,
+   "injury_status": "Out",
    "last_name": "Jones",
    "number": 21,
    "player_id": "2833",
@@ -36796,7 +36796,7 @@
   },
   "4802": {
    "active": true,
-   "depth_chart_order": null,
+   "depth_chart_order": 4,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -36804,7 +36804,7 @@
    ],
    "first_name": "Chucky",
    "full_name": "Chucky Hepburn",
-   "injury_status": "DTD",
+   "injury_status": null,
    "last_name": "Hepburn",
    "number": null,
    "player_id": "4802",
@@ -38657,7 +38657,7 @@
   },
   "4900": {
    "active": true,
-   "depth_chart_order": 6,
+   "depth_chart_order": 7,
    "espn_id": null,
    "fantasy_positions": [
     "PG",
@@ -41333,7 +41333,7 @@
     "1085",
     "2580",
     "4754",
-    "4864",
+    "1362",
     "1822",
     "1711",
     "2441",
@@ -41571,10 +41571,10 @@
     "2143",
     "1831",
     "2036",
-    "1739",
+    "4737",
     "1350",
     "1698",
-    "4737"
+    "2275"
    ],
    "taxi": null
   }
